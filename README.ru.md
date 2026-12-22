@@ -27,6 +27,8 @@
 
 ## Статьи
 
+- [Как распечатать выкройку в натуральную величину](ru/articles/print-pattern-to-scale.md)
+- [Какие бывают кошельки из кожи: виды и названия](ru/articles/types-of-leather-wallets.md)
 - [Первые инструменты для первого изделия из кожи](ru/articles/leather-tools-for-beginners.md)
 
 ## Данные

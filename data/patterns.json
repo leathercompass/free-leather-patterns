@@ -460,23 +460,31 @@
         "A4": "https://www.leathercompass.com/en/design/dopp-kit-a4.pdf",
         "Letter": "https://www.leathercompass.com/en/design/dopp-kit-letter.pdf"
       },
-      "default_result": "Finished dopp kit: 9.95 × 4 × 3.5 in (252.7 × 101.6 × 88.9 mm) along the stitch lines, 9.85 × 3.91 × 3.41 in (250.3 × 99.2 × 86.5 mm) inside. Pieces: 4, stitching holes across all pieces: 452, thread: 9 yd, leather: 1.41 sq ft (13.12 dm²).",
+      "default_result": "Finished dopp kit: 9.95 × 4 × 3.5 in (252.7 × 101.6 × 88.9 mm) along the stitch lines, 9.85 × 3.91 × 3.41 in (250.3 × 99.2 × 86.5 mm) inside. Pieces: 4, stitching holes across all pieces: 594, thread: 12.5 yd, leather: 1.42 sq ft (13.21 dm²).",
       "pieces": [
         {
           "Piece": "Dopp kit body",
-          "Size, mm": "352 × 386.8",
-          "Size, in": "13.86 × 15.23",
+          "Size, mm": "352 × 377.2",
+          "Size, in": "13.86 × 14.85",
           "Leather thickness": "3 oz (1.2 mm)",
           "Cut": "1",
-          "Holes": "410"
+          "Holes": "406"
         },
         {
           "Piece": "Handle",
-          "Size, mm": "20.5 × 225.8",
-          "Size, in": "0.81 × 8.89",
-          "Leather thickness": "3 oz (1.2 mm)",
-          "Cut": "2",
-          "Holes": "8"
+          "Size, mm": "40.2 × 226",
+          "Size, in": "1.58 × 8.9",
+          "Leather thickness": "2 oz (0.8 mm)",
+          "Cut": "1",
+          "Holes": "114"
+        },
+        {
+          "Piece": "Finger loop",
+          "Size, mm": "52.5 × 84",
+          "Size, in": "2.07 × 3.31",
+          "Leather thickness": "2 oz (0.8 mm)",
+          "Cut": "1",
+          "Holes": "48"
         },
         {
           "Piece": "Zipper pull",
@@ -504,9 +512,9 @@
           "Default": "88.9 mm"
         },
         {
-          "Parameter": "Teeth width",
-          "Range": "3–14 mm",
-          "Default": "6 mm"
+          "Parameter": "Zipper width",
+          "Range": "20–50 mm",
+          "Default": "31.8 mm"
         },
         {
           "Parameter": "Leather thickness",

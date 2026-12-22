@@ -27,6 +27,8 @@ Abre el generador del artículo, elige tu cincel y escribe tus medidas. El gener
 
 ## Artículos
 
+- [Cómo imprimir patrones a tamaño real, en A4 o en carta](es/articles/print-pattern-to-scale.md)
+- [Tipos de billeteras de cuero y cómo elegir la tuya](es/articles/types-of-leather-wallets.md)
 - [Herramientas para trabajar cuero: qué necesitas para empezar](es/articles/leather-tools-for-beginners.md)
 
 ## Datos

@@ -27,6 +27,8 @@ Open the pattern maker for the project, pick your stitching iron and type your m
 
 ## Articles
 
+- [How to print a PDF pattern to scale on A4 or Letter paper](articles/print-pattern-to-scale.md)
+- [Types of leather wallets and how to choose one](articles/types-of-leather-wallets.md)
 - [Leather tools for beginners: what a first project needs](articles/leather-tools-for-beginners.md)
 
 ## Data
