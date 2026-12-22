@@ -1,0 +1,28 @@
+pattern,Piece,"Size, mm","Size, in",Leather thickness,Cut,Holes
+card-holder,Back panel,99.6 × 77.5,3.92 × 3.05,2.5 oz (1 mm),1,94
+card-holder,Front panel,99.6 × 77.5,3.92 × 3.05,2.5 oz (1 mm),1,94
+card-holder,Front slot 1,99.6 × 44.9,3.92 × 1.77,2 oz (0.8 mm),1,33
+card-holder,Front slot 2,99.6 × 44.9,3.92 × 1.77,2 oz (0.8 mm),1,51
+card-holder,Back slot 1,99.6 × 44.9,3.92 × 1.77,2 oz (0.8 mm),1,33
+card-holder,Back slot 2,99.6 × 44.9,3.92 × 1.77,2 oz (0.8 mm),1,51
+bifold,Outer panel,235.1 × 91,9.26 × 3.58,3 oz (1.2 mm),1,106
+bifold,Bill pocket wall,222.4 × 91,8.76 × 3.58,2.5 oz (1 mm),1,208
+bifold,Left lining,100.7 × 91,3.96 × 3.58,2.5 oz (1 mm),1,116
+bifold,Right lining,100.7 × 91,3.96 × 3.58,2.5 oz (1 mm),1,116
+bifold,Left slot 1,100.7 × 46.3,3.96 × 1.82,2 oz (0.8 mm),1,14
+bifold,Left slot 2,100.7 × 46.3,3.96 × 1.82,2 oz (0.8 mm),1,14
+bifold,Left slot 3,100.7 × 46.3,3.96 × 1.82,2 oz (0.8 mm),1,52
+bifold,Right slot 1,100.7 × 46.3,3.96 × 1.82,2 oz (0.8 mm),1,14
+bifold,Right slot 2,100.7 × 46.3,3.96 × 1.82,2 oz (0.8 mm),1,14
+bifold,Right slot 3,100.7 × 46.3,3.96 × 1.82,2 oz (0.8 mm),1,52
+passport-cover,Outer panel,228.8 × 148.9,9.01 × 5.86,3 oz (1.2 mm),1,213
+passport-cover,Left passport pocket,87 × 148.9,3.43 × 5.86,2.5 oz (1 mm),1,99
+passport-cover,Left two-slot pocket,76.4 × 148.9,3.01 × 5.86,2 oz (0.8 mm),1,97
+passport-cover,Right passport pocket,87 × 148.9,3.43 × 5.86,2.5 oz (1 mm),1,142
+passport-cover,Right card slot,56 × 99.8,2.2 × 3.93,2 oz (0.8 mm),1,57
+dopp-kit,Dopp kit body,352 × 386.8,13.86 × 15.23,3 oz (1.2 mm),1,410
+dopp-kit,Handle,20.5 × 225.8,0.81 × 8.89,3 oz (1.2 mm),2,8
+dopp-kit,Zipper pull,10 × 77,0.39 × 3.03,3 oz (1.2 mm),1,26
+tote-bag,Bottom,393.7 × 216.2,15.5 × 8.51,4.5 oz (1.8 mm),1,332
+tote-bag,Panel,393.7 × 226.8,15.5 × 8.93,4.5 oz (1.8 mm),2,324
+tote-bag,Handle,19.1 × 692.2,0.75 × 27.25,5 oz (2 mm),2,36
