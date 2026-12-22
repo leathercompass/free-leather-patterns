@@ -1,12 +1,12 @@
 # Leather dopp kit pattern
 
+**English** · [Español](../es/patterns/dopp-kit.md) · [Русский](../ru/patterns/dopp-kit.md)
+
 [Change the sizes](https://www.leathercompass.com/en/design/dopp-kit/?utm_source=github&utm_medium=referral) · PDF: [A4](https://www.leathercompass.com/en/design/dopp-kit-a4.pdf) · [Letter](https://www.leathercompass.com/en/design/dopp-kit-letter.pdf)
 
-![Leather dopp kit, assembled](https://www.leathercompass.com/en/design/dopp-kit.png)
+![Leather dopp kit pattern](https://www.leathercompass.com/en/design/dopp-kit.png)
 
 Finished dopp kit: 9.95 × 4 × 3.5 in (252.7 × 101.6 × 88.9 mm) along the stitch lines, 9.85 × 3.91 × 3.41 in (250.3 × 99.2 × 86.5 mm) inside. Pieces: 4, stitching holes across all pieces: 452, thread: 9 yd, leather: 1.41 sq ft (13.12 dm²).
-
-## Pieces at the default size
 
 | Piece | Size, mm | Size, in | Leather thickness | Cut | Holes |
 | --- | --- | --- | --- | --- | --- |
@@ -14,9 +14,9 @@ Finished dopp kit: 9.95 × 4 × 3.5 in (252.7 × 101.6 × 88.9 mm) along the sti
 | Handle | 20.5 × 225.8 | 0.81 × 8.89 | 3 oz (1.2 mm) | 2 | 8 |
 | Zipper pull | 10 × 77 | 0.39 × 3.03 | 3 oz (1.2 mm) | 1 | 26 |
 
-![All pieces of the leather dopp kit pattern](https://www.leathercompass.com/en/design/dopp-kit-pattern.png)
+![Leather dopp kit pattern: PDF](https://www.leathercompass.com/en/design/dopp-kit-pattern.png)
 
-## What you can change
+## Parameters
 
 | Parameter | Range | Default |
 | --- | --- | --- |
@@ -33,7 +33,7 @@ Stitching iron: French (3.38 mm), Diamond (4 mm), Olive (3.85 mm), Round (3 mm).
 
 Zipper: #3, #4.5, #5, #8, #10 or your own tooth width; on the ends it runs to the center (default) or to a set depth from the top. End handle and lining: optional.
 
-## How it is built
+## How the dopp kit is built
 
 The dopp kit is cut as one piece: across it run half the top, a side, the bottom, the other side and the other half of the top, with the long edges taking the zipper. Those edges are turned: a strip folds inside, so you see a fold beside the zipper, not a cut edge. The end edges have cut-outs opposite the sides and flaps between them. The zipper goes into the flat piece first, then the ends are sewn face to face and the bag is turned right side out through the open zipper.
 

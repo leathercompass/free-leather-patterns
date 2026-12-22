@@ -1,12 +1,12 @@
 # Leather passport cover pattern
 
+**English** · [Español](../es/patterns/passport-cover.md) · [Русский](../ru/patterns/passport-cover.md)
+
 [Change the sizes](https://www.leathercompass.com/en/design/passport-cover/?utm_source=github&utm_medium=referral) · PDF: [A4](https://www.leathercompass.com/en/design/passport-cover-a4.pdf) · [Letter](https://www.leathercompass.com/en/design/passport-cover-letter.pdf)
 
-![Leather passport cover, assembled](https://www.leathercompass.com/en/design/passport-cover.png)
+![Leather passport cover pattern](https://www.leathercompass.com/en/design/passport-cover.png)
 
 Finished passport cover: 9.01 × 5.86 in (228.8 × 148.9 mm) open and 4.3 × 5.86 in (109.2 × 148.9 mm) closed, passports: 2, card slots: 3. Pieces: 5, stitching holes across all pieces: 608, thread: 4.9 yd, leather: 0.81 sq ft (7.48 dm²).
-
-## Pieces at the default size
 
 | Piece | Size, mm | Size, in | Leather thickness | Cut | Holes |
 | --- | --- | --- | --- | --- | --- |
@@ -16,9 +16,9 @@ Finished passport cover: 9.01 × 5.86 in (228.8 × 148.9 mm) open and 4.3 × 5.8
 | Right passport pocket | 87 × 148.9 | 3.43 × 5.86 | 2.5 oz (1 mm) | 1 | 142 |
 | Right card slot | 56 × 99.8 | 2.2 × 3.93 | 2 oz (0.8 mm) | 1 | 57 |
 
-![All pieces of the leather passport cover pattern](https://www.leathercompass.com/en/design/passport-cover-pattern.png)
+![Leather passport cover pattern: PDF](https://www.leathercompass.com/en/design/passport-cover-pattern.png)
 
-## What you can change
+## Parameters
 
 | Parameter | Range | Default |
 | --- | --- | --- |
@@ -43,7 +43,7 @@ Stitching iron: French (3.38 mm), Diamond (4 mm), Olive (3.85 mm), Round (3 mm).
 
 Pockets on each half: none, one card slot, a two-card pocket or a short classic-cover pocket. Snap: 10, 12.5 or 15 mm (Line 16, 20, 24) or none.
 
-## How it is built
+## How the passport cover is built
 
 The outer panel spans the full width, and each half has a pocket that takes a whole closed passport from the spine side. The passport sticks out of the pocket by about 8 mm and the opening is wavy, so you can grab it by the edge and pull it out.
 

@@ -1,0 +1,43 @@
+# Patrones de cuero gratis en PDF, con los agujeros de costura marcados
+
+[English](README.md) · **Español** · [Русский](README.ru.md)
+
+Los agujeros de un patrón de cuero se dibujan para un solo paso de cincel. Si el tuyo es otro, hay que volver a marcarlos. Los patrones con el enlace «Pon tus medidas» se redibujan para tu cincel y tus medidas; los demás tienen un solo tamaño.
+
+Los patrones son de [LeatherCompass](https://www.leathercompass.com/es/?utm_source=github&utm_medium=referral). Son gratis y no piden registro.
+
+| Patrón | PDF | Medidas |
+| --- | --- | --- |
+| [Patrón de tarjetero de cuero](es/patterns/card-holder.md) | [A4](https://www.leathercompass.com/es/design/card-holder-a4.pdf) · [Letter](https://www.leathercompass.com/es/design/card-holder-letter.pdf) | [Pon tus medidas](https://www.leathercompass.com/es/design/card-holder/?utm_source=github&utm_medium=referral) |
+| [Patrón de billetera bifold de cuero](es/patterns/bifold.md) | [A4](https://www.leathercompass.com/es/design/bifold-a4.pdf) · [Letter](https://www.leathercompass.com/es/design/bifold-letter.pdf) | [Pon tus medidas](https://www.leathercompass.com/es/design/bifold/?utm_source=github&utm_medium=referral) |
+| [Patrón de funda de pasaporte de cuero](es/patterns/passport-cover.md) | [A4](https://www.leathercompass.com/es/design/passport-cover-a4.pdf) · [Letter](https://www.leathercompass.com/es/design/passport-cover-letter.pdf) | [Pon tus medidas](https://www.leathercompass.com/es/design/passport-cover/?utm_source=github&utm_medium=referral) |
+| [Patrón de neceser de cuero](es/patterns/dopp-kit.md) | [A4](https://www.leathercompass.com/es/design/dopp-kit-a4.pdf) · [Letter](https://www.leathercompass.com/es/design/dopp-kit-letter.pdf) | [Pon tus medidas](https://www.leathercompass.com/es/design/dopp-kit/?utm_source=github&utm_medium=referral) |
+| [Patrón de bolso tote de cuero](es/patterns/tote-bag.md) | [A4](https://www.leathercompass.com/es/design/tote-bag-a4.pdf) · [Letter](https://www.leathercompass.com/es/design/tote-bag-letter.pdf) | [Pon tus medidas](https://www.leathercompass.com/es/design/tote-bag/?utm_source=github&utm_medium=referral) |
+| [Portavasos de reposacabezas para vaso de café](es/patterns/headrest-cup-holder.md) | [A4](https://www.leathercompass.com/files/leathercompass/headrest-cup-holder/headrest-cup-holder-A4.pdf) · [Letter](https://www.leathercompass.com/files/leathercompass/headrest-cup-holder/headrest-cup-holder-Letter.pdf) | Un solo tamaño · [modelo 3D](https://www.leathercompass.com/es/p/leathercompass/headrest-cup-holder/?utm_source=github&utm_medium=referral) |
+
+## Cómo cambiar las medidas
+
+Abre el generador del artículo, elige tu cincel y escribe tus medidas. El generador redibuja las piezas, reparte de nuevo los agujeros y calcula el hilo y el cuero. Descarga el resultado en PDF para imprimir o en SVG para un programa de dibujo.
+
+## Cómo imprimir a tamaño real
+
+1. Elige el PDF de tu papel, A4 o Letter (carta).
+2. Imprime al 100% («Tamaño real»), no con «Ajustar a la página».
+3. Antes de cortar, mide con una regla el cuadrado de 30 mm o de 1 pulgada de la hoja.
+
+## Artículos
+
+- [Herramientas para trabajar cuero: qué necesitas para empezar](es/articles/leather-tools-for-beginners.md)
+
+## Datos
+
+- [data/pieces.csv](data/pieces.csv): todas las piezas de los patrones ajustables con las medidas por defecto: tamaño, grosor del cuero y número de agujeros (en inglés)
+- [data/patterns.json](data/patterns.json): las mismas piezas y el rango de cada ajuste (en inglés)
+
+Si un número de aquí no coincide con el de la web, vale el de la web.
+
+## Licencia
+
+Textos y datos de este repositorio: [CC BY 4.0](LICENSE). Menciona a LeatherCompass y enlaza a https://www.leathercompass.com.
+
+Actualizado: 2026-12-22

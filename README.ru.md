@@ -1,0 +1,43 @@
+# Бесплатные выкройки из кожи в PDF с разметкой проколов
+
+[English](README.md) · [Español](README.es.md) · **Русский**
+
+Проколы на выкройке из кожи начерчены под один шаг пробойника. Если у вас другой, их приходится размечать заново. Выкройки со ссылкой «Задать размеры» перечерчиваются под ваш пробойник и ваши размеры, у остальных размер один.
+
+Выкройки спроектированы в [LeatherCompass](https://www.leathercompass.com/ru/?utm_source=github&utm_medium=referral). Они бесплатные, регистрация не нужна.
+
+| Выкройка | PDF | Размеры |
+| --- | --- | --- |
+| [Выкройка картхолдера из кожи](ru/patterns/card-holder.md) | [A4](https://www.leathercompass.com/ru/design/card-holder-a4.pdf) · [Letter](https://www.leathercompass.com/ru/design/card-holder-letter.pdf) | [Задать размеры](https://www.leathercompass.com/ru/design/card-holder/?utm_source=github&utm_medium=referral) |
+| [Выкройка бифолда из кожи](ru/patterns/bifold.md) | [A4](https://www.leathercompass.com/ru/design/bifold-a4.pdf) · [Letter](https://www.leathercompass.com/ru/design/bifold-letter.pdf) | [Задать размеры](https://www.leathercompass.com/ru/design/bifold/?utm_source=github&utm_medium=referral) |
+| [Выкройка обложки для паспорта из кожи](ru/patterns/passport-cover.md) | [A4](https://www.leathercompass.com/ru/design/passport-cover-a4.pdf) · [Letter](https://www.leathercompass.com/ru/design/passport-cover-letter.pdf) | [Задать размеры](https://www.leathercompass.com/ru/design/passport-cover/?utm_source=github&utm_medium=referral) |
+| [Выкройка несессера из кожи](ru/patterns/dopp-kit.md) | [A4](https://www.leathercompass.com/ru/design/dopp-kit-a4.pdf) · [Letter](https://www.leathercompass.com/ru/design/dopp-kit-letter.pdf) | [Задать размеры](https://www.leathercompass.com/ru/design/dopp-kit/?utm_source=github&utm_medium=referral) |
+| [Выкройка шопера из кожи](ru/patterns/tote-bag.md) | [A4](https://www.leathercompass.com/ru/design/tote-bag-a4.pdf) · [Letter](https://www.leathercompass.com/ru/design/tote-bag-letter.pdf) | [Задать размеры](https://www.leathercompass.com/ru/design/tote-bag/?utm_source=github&utm_medium=referral) |
+| [Держатель для стакана кофе на подголовник](ru/patterns/headrest-cup-holder.md) | [A4](https://www.leathercompass.com/files/leathercompass/headrest-cup-holder/headrest-cup-holder-A4.pdf) · [Letter](https://www.leathercompass.com/files/leathercompass/headrest-cup-holder/headrest-cup-holder-Letter.pdf) | Один размер · [3D-модель](https://www.leathercompass.com/ru/p/leathercompass/headrest-cup-holder/?utm_source=github&utm_medium=referral) |
+
+## Как поменять размер
+
+Откройте конструктор изделия, выберите свой пробойник и введите размеры. Конструктор перечертит детали, заново расставит проколы и посчитает нить и кожу. Результат скачивается в PDF для печати или в SVG для графического редактора.
+
+## Как распечатать в натуральную величину
+
+1. Выберите PDF под свою бумагу: A4 или Letter.
+2. Печатайте в масштабе 100% («Реальный размер»), а не «По размеру страницы».
+3. До раскроя измерьте линейкой квадрат 30 мм или 1 дюйм на листе.
+
+## Статьи
+
+- [Первые инструменты для первого изделия из кожи](ru/articles/leather-tools-for-beginners.md)
+
+## Данные
+
+- [data/pieces.csv](data/pieces.csv): все детали выкроек с настройкой размеров: габариты, толщина кожи, число проколов при размерах по умолчанию (на английском)
+- [data/patterns.json](data/patterns.json): те же детали и диапазон каждой настройки (на английском)
+
+Если число здесь расходится с сайтом, верно число на сайте.
+
+## Лицензия
+
+Тексты и данные этого репозитория: [CC BY 4.0](LICENSE). Укажите LeatherCompass и дайте ссылку на https://www.leathercompass.com.
+
+Обновлено: 2026-12-22

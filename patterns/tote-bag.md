@@ -1,12 +1,12 @@
 # Leather tote bag pattern
 
+**English** · [Español](../es/patterns/tote-bag.md) · [Русский](../ru/patterns/tote-bag.md)
+
 [Change the sizes](https://www.leathercompass.com/en/design/tote-bag/?utm_source=github&utm_medium=referral) · PDF: [A4](https://www.leathercompass.com/en/design/tote-bag-a4.pdf) · [Letter](https://www.leathercompass.com/en/design/tote-bag-letter.pdf)
 
-![Leather tote bag, assembled](https://www.leathercompass.com/en/design/tote-bag.png)
+![Leather tote bag pattern](https://www.leathercompass.com/en/design/tote-bag.png)
 
 Finished tote, width × height × depth: 12 × 10 × 3 in (304.8 × 254 × 76.2 mm); capacity 5.9 L. Pieces: 5, stitching holes across all pieces: 1052, thread: 16.2 yd, leather: 3.07 sq ft (28.5 dm²).
-
-## Pieces at the default size
 
 | Piece | Size, mm | Size, in | Leather thickness | Cut | Holes |
 | --- | --- | --- | --- | --- | --- |
@@ -14,9 +14,9 @@ Finished tote, width × height × depth: 12 × 10 × 3 in (304.8 × 254 × 76.2 
 | Panel | 393.7 × 226.8 | 15.5 × 8.93 | 4.5 oz (1.8 mm) | 2 | 324 |
 | Handle | 19.1 × 692.2 | 0.75 × 27.25 | 5 oz (2 mm) | 2 | 36 |
 
-![All pieces of the leather tote bag pattern](https://www.leathercompass.com/en/design/tote-bag-pattern.png)
+![Leather tote bag pattern: PDF](https://www.leathercompass.com/en/design/tote-bag-pattern.png)
 
-## What you can change
+## Parameters
 
 | Parameter | Range | Default |
 | --- | --- | --- |
@@ -38,7 +38,7 @@ Stitching iron: French (3.38 mm), Diamond (4 mm), Olive (3.85 mm), Round (3 mm).
 
 Bottom: one piece with the body or a separate panel (can be a different leather). Handles: stitched or riveted. Optional patch pocket, inside or outside, and a recessed top zipper.
 
-## How it is built
+## How the tote bag is built
 
 The body is one strip of leather as wide as the bag plus its sides: front, bottom and back run in one piece. The bag is sewn with turned seams, right sides together, then turned right side out so the seams end up inside. The bottom is boxed: each side edge of the strip has a cut-out halfway along, and stitching its edges together makes the bottom corner.
 

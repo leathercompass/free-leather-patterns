@@ -1,0 +1,29 @@
+# Once a day, rebuilds the files from www.leathercompass.com and commits only if something changed.
+name: Update from the website
+
+on:
+  schedule:
+    - cron: "47 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 .github/update.py
+      - name: Commit changes
+        run: |
+          git add -A
+          git diff --cached --quiet && exit 0
+          git config user.name LeatherCompass
+          git config user.email support@leathercompass.com
+          git commit -m "Update from www.leathercompass.com"
+          git push
