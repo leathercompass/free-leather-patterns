@@ -6,11 +6,11 @@
 
 ![Headrest cup holder for a coffee cup](https://www.leathercompass.com/thumbs/leathercompass/headrest-cup-holder/1.webp)
 
-This leather holder hangs on a headrest post and holds a takeaway coffee cup for a back-seat passenger. The pocket is 84 × 82 mm inside and 69 mm tall, sized for standard 8, 12 and 16 oz cups: the cup stands on the bottom and its lid stays above the pocket. The top of the wall is turned in by 2 cm to keep the rim from sagging: the top edge is a fold with no raw edge, it needs no skiving, and the turn-in stays out of the seams. The body has four pieces — a front with sides, an inset bottom and a two-layer back with a strap; the strap goes over the post through a 17 mm eyelet, with non-stretch tape glued between its layers. Hand stitching throughout; the side seam allowances fold outward and are sewn through three layers. A 3D model shows the build layer by layer.
+This leather holder hangs on a headrest post and holds a takeaway coffee cup for a back-seat passenger. The pocket is 84 × 82 mm inside and 69 mm tall, sized for standard 8, 12 and 16 oz cups: the cup stands on the bottom and its lid stays above the pocket. The top of the wall is turned in by 2 cm to keep the rim from sagging: the top edge is a fold with no raw edge, it needs no skiving, and the turn-in stays out of the seams. The headrest stays on: the strap slides onto the post from the side through a 15 mm slot, a 10–14 mm post settles into the seat of the hook, and the weight of the cup holds it against the front curve. A latch with a snap closes the slot. There are five pieces: a front with sides, an inset bottom, a back with a strap, its lining and the latch; non-stretch tape is glued between the strap layers, and a stitch line runs around the slot. Hand stitching throughout; the side seam allowances fold outward and are sewn through three layers. A 3D model shows the build layer by layer.
 
 - **Item type:** kitchen & drinks
 - **Dimensions:** Pocket 8.4 × 8.2 cm, height 7 cm
-- **Pieces:** 4
+- **Pieces:** 5
 - **Stitching:** Hand stitching, holes for a 5 mm stitching chisel marked on the pattern, stitch line 3 mm from the edge
 - **Difficulty:** Medium
 - **Paper size:** A4, Letter
@@ -30,8 +30,8 @@ Chrome-tanned leather, roughly 1.4–1.6 mm thick, suits this pattern. Chrome-ta
 - Steel ruler for straight cuts
 - Awl for transferring stitch holes from the pattern
 - 5 mm stitching punches for hand stitching through two and three layers
-- 18 mm round punch for the eyelet in the strap
-- Eyelet setter for a 17 mm inner diameter eyelet
+- 16 mm round punch for the post seat in the strap
+- Snap setter and a hole punch to suit the snap
 - Hand-sewing needles
 - Maul or mallet for punching and tapping the folds
 - Edge slicker for the edges
@@ -46,6 +46,6 @@ You can do without them, but they give a cleaner result.
 ## Materials
 
 - **Leather:** About 0.9 sq ft (8 dm²) of 1.4–1.6 mm leather
-- **Hardware:** Eyelet with a 17 mm inner diameter for 3 mm or more of material, 20–25 mm non-stretch tape, about 15 cm
-- **Thread:** Waxed polyester thread 0.6 mm, about 6.5 m
+- **Hardware:** One snap fastener with a cap of about 12.5 mm (1/2 in), 10–15 mm non-stretch tape, about 25 cm
+- **Thread:** Waxed polyester thread 0.6 mm, about 7 m
 - **Glue & finishes:** Contact cement for the strap layers, the top turn-in, seam allowances and bottom before stitching, edge finishing product

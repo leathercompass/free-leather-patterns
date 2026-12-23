@@ -6,11 +6,11 @@
 
 ![Portavasos de reposacabezas para vaso de café](https://www.leathercompass.com/thumbs/leathercompass/headrest-cup-holder/1.webp)
 
-Este portavasos de cuero se cuelga de la varilla del reposacabezas y sostiene un vaso de café para llevar para quien viaja en el asiento trasero. El bolsillo mide 84 × 82 mm por dentro y 69 mm de alto, pensado para vasos estándar de 0,25, 0,35 y 0,45 l: el vaso se apoya en el fondo y la tapa queda por encima del bolsillo. La parte alta de la pared va doblada hacia dentro 2 cm para que el borde no se venza: arriba queda un doblez sin canto cortado, no hace falta rebajar y el doblez no entra en las costuras. El cuerpo tiene cuatro piezas: frente con laterales, fondo encastrado y trasera de dos capas con correa; la correa pasa por la varilla con un ojal de 17 mm y lleva cinta no elástica pegada entre sus capas. Costura a mano; los márgenes laterales se doblan hacia fuera y se cosen a través de tres capas. Un modelo 3D muestra el montaje capa por capa.
+Este portavasos de cuero se cuelga de la varilla del reposacabezas y sostiene un vaso de café para llevar para quien viaja en el asiento trasero. El bolsillo mide 84 × 82 mm por dentro y 69 mm de alto, pensado para vasos estándar de 0,25, 0,35 y 0,45 l: el vaso se apoya en el fondo y la tapa queda por encima del bolsillo. La parte alta de la pared va doblada hacia dentro 2 cm para que el borde no se venza: arriba queda un doblez sin canto cortado, no hace falta rebajar y el doblez no entra en las costuras. No hace falta quitar el reposacabezas: la correa entra en la varilla de lado, por una ranura de 15 mm; la varilla, de 10 a 14 mm de diámetro, se asienta en el gancho y el peso del vaso la mantiene contra la curva delantera. Una lengüeta con broche de presión cierra la ranura. Son cinco piezas: frente con laterales, fondo encastrado, trasera con correa, su forro y la lengüeta; entre las capas de la correa va pegada una cinta no elástica y una costura rodea la ranura. Costura a mano; los márgenes laterales se doblan hacia fuera y se cosen a través de tres capas. Un modelo 3D muestra el montaje capa por capa.
 
 - **Tipo de artículo:** cocina y bebidas
 - **Medidas:** Bolsillo 8,4 × 8,2 cm, alto 7 cm
-- **Piezas:** 4
+- **Piezas:** 5
 - **Costura:** Costura a mano, agujeros para pinza de 5 mm marcados en el patrón, costura a 3 mm del borde
 - **Dificultad:** Media
 - **Tamaño de papel:** A4, Letter
@@ -30,8 +30,8 @@ Sirve cuero de curtido al cromo de entre 1,4 y 1,6 mm, aproximadamente. El cuero
 - Regla de acero para los cortes rectos
 - Lezna para pasar los agujeros desde el patrón
 - Pata de gallo de 5 mm para la costura a mano a través de dos y tres capas
-- Sacabocados redondo de 18 mm para el ojal de la correa
-- Remachador de ojales de 17 mm de diámetro interior
+- Sacabocados redondo de 16 mm para el hueco de la varilla en la correa
+- Remachador de broches de presión y sacabocados a su medida
 - Agujas para coser a mano
 - Mazo o martillo para perforar y asentar los dobleces
 - Pulidor de cantos para los cantos
@@ -46,6 +46,6 @@ Puedes prescindir de ellas, pero con ellas el resultado queda más limpio.
 ## Materiales
 
 - **Cuero:** Unos 8 dm² de cuero de 1,4 a 1,6 mm
-- **Herrajes:** Ojal de 17 mm de diámetro interior para 3 mm de grosor o más, cinta no elástica de 20–25 mm, unos 15 cm
-- **Hilo:** Hilo de poliéster encerado de 0,6 mm, unos 6,5 m
+- **Herrajes:** Un broche de presión con cabeza de unos 12,5 mm, cinta no elástica de 10–15 mm, unos 25 cm
+- **Hilo:** Hilo de poliéster encerado de 0,6 mm, unos 7 m
 - **Pegamento y acabados:** Pegamento de contacto para las capas de la correa, el doblez superior, los márgenes y el fondo antes de coser, producto para acabar los cantos

@@ -317,6 +317,907 @@
       ]
     },
     {
+      "id": "long-wallet",
+      "name": "Leather long wallet pattern",
+      "adjustable": true,
+      "url": "https://www.leathercompass.com/en/design/long-wallet/",
+      "pdf": {
+        "A4": "https://www.leathercompass.com/en/design/long-wallet-a4.pdf",
+        "Letter": "https://www.leathercompass.com/en/design/long-wallet-letter.pdf"
+      },
+      "default_result": "Finished long wallet: 7.63 × 3.38 in (193.9 × 85.7 mm) closed, body cut at 10.37 × 7.63 in (263.5 × 193.9 mm), card slots: 12; bills up to 6.3 × 3.03 in (160 × 77 mm) lie flat. Pieces: 15, stitching holes across all pieces: 1636, thread: 18.9 yd, leather: 1.88 sq ft (17.49 dm²).",
+      "pieces": [
+        {
+          "Piece": "Body with flap",
+          "Size, mm": "263.5 × 193.9",
+          "Size, in": "10.37 × 7.63",
+          "Leather thickness": "3 oz (1.2 mm)",
+          "Cut": "1",
+          "Holes": "220"
+        },
+        {
+          "Piece": "Flap lining",
+          "Size, mm": "54 × 193.9",
+          "Size, in": "2.13 × 7.63",
+          "Leather thickness": "2.5 oz (1 mm)",
+          "Cut": "1",
+          "Holes": "124"
+        },
+        {
+          "Piece": "Back wall panel",
+          "Size, mm": "85.7 × 193.9",
+          "Size, in": "3.38 × 7.63",
+          "Leather thickness": "2.5 oz (1 mm)",
+          "Cut": "1",
+          "Holes": "217"
+        },
+        {
+          "Piece": "Back wall slot 1",
+          "Size, mm": "47.3 × 193.9",
+          "Size, in": "1.86 × 7.63",
+          "Leather thickness": "2 oz (0.8 mm)",
+          "Cut": "1",
+          "Holes": "68"
+        },
+        {
+          "Piece": "Back wall slot 2",
+          "Size, mm": "47.3 × 193.9",
+          "Size, in": "1.86 × 7.63",
+          "Leather thickness": "2 oz (0.8 mm)",
+          "Cut": "1",
+          "Holes": "68"
+        },
+        {
+          "Piece": "Back wall slot 3",
+          "Size, mm": "46.3 × 193.9",
+          "Size, in": "1.82 × 7.63",
+          "Leather thickness": "2 oz (0.8 mm)",
+          "Cut": "1",
+          "Holes": "92"
+        },
+        {
+          "Piece": "Divider, rear side",
+          "Size, mm": "85.7 × 193.9",
+          "Size, in": "3.38 × 7.63",
+          "Leather thickness": "2.5 oz (1 mm)",
+          "Cut": "1",
+          "Holes": "156"
+        },
+        {
+          "Piece": "Divider, front side",
+          "Size, mm": "85.7 × 193.9",
+          "Size, in": "3.38 × 7.63",
+          "Leather thickness": "2.5 oz (1 mm)",
+          "Cut": "1",
+          "Holes": "271"
+        },
+        {
+          "Piece": "Divider slot 1",
+          "Size, mm": "47.3 × 193.9",
+          "Size, in": "1.86 × 7.63",
+          "Leather thickness": "2 oz (0.8 mm)",
+          "Cut": "1",
+          "Holes": "68"
+        },
+        {
+          "Piece": "Divider slot 2",
+          "Size, mm": "47.3 × 193.9",
+          "Size, in": "1.86 × 7.63",
+          "Leather thickness": "2 oz (0.8 mm)",
+          "Cut": "1",
+          "Holes": "68"
+        },
+        {
+          "Piece": "Divider slot 3",
+          "Size, mm": "46.3 × 193.9",
+          "Size, in": "1.82 × 7.63",
+          "Leather thickness": "2 oz (0.8 mm)",
+          "Cut": "1",
+          "Holes": "92"
+        },
+        {
+          "Piece": "Gusset 1",
+          "Size, mm": "70 × 87.2",
+          "Size, in": "2.76 × 3.43",
+          "Leather thickness": "2 oz (0.8 mm)",
+          "Cut": "1",
+          "Holes": "48"
+        },
+        {
+          "Piece": "Gusset 2",
+          "Size, mm": "70 × 87.2",
+          "Size, in": "2.76 × 3.43",
+          "Leather thickness": "2 oz (0.8 mm)",
+          "Cut": "1",
+          "Holes": "48"
+        },
+        {
+          "Piece": "Gusset 3",
+          "Size, mm": "70 × 87.2",
+          "Size, in": "2.76 × 3.43",
+          "Leather thickness": "2 oz (0.8 mm)",
+          "Cut": "1",
+          "Holes": "48"
+        },
+        {
+          "Piece": "Gusset 4",
+          "Size, mm": "70 × 87.2",
+          "Size, in": "2.76 × 3.43",
+          "Leather thickness": "2 oz (0.8 mm)",
+          "Cut": "1",
+          "Holes": "48"
+        }
+      ],
+      "parameters": [
+        {
+          "Parameter": "Card width",
+          "Range": "70–91 mm",
+          "Default": "85.6 mm"
+        },
+        {
+          "Parameter": "Card height",
+          "Range": "40–70 mm",
+          "Default": "53.98 mm"
+        },
+        {
+          "Parameter": "Rows on the back",
+          "Range": "0–4",
+          "Default": "3"
+        },
+        {
+          "Parameter": "On the divider",
+          "Range": "0–4",
+          "Default": "3"
+        },
+        {
+          "Parameter": "Zipper: width",
+          "Range": "24–40 mm",
+          "Default": "25.4 mm"
+        },
+        {
+          "Parameter": "Slots: step",
+          "Range": "6–25 mm",
+          "Default": "10 mm"
+        },
+        {
+          "Parameter": "Slots: thumb notch",
+          "Range": "0–30 mm",
+          "Default": "12 mm"
+        },
+        {
+          "Parameter": "Slot top",
+          "Range": "Straight; Semicircle; Wave; V-notch; Slanted to the middle; Slanted to the ends; Zigzag slant",
+          "Default": "Straight"
+        },
+        {
+          "Parameter": "Slant",
+          "Range": "0–20 mm",
+          "Default": "8 mm"
+        },
+        {
+          "Parameter": "Top clearance",
+          "Range": "0–25 mm",
+          "Default": "2 mm"
+        },
+        {
+          "Parameter": "Width ease",
+          "Range": "6–10 mm",
+          "Default": "6 mm"
+        },
+        {
+          "Parameter": "Iron spacing",
+          "Range": "2.7–5 mm",
+          "Default": "3.38 mm"
+        },
+        {
+          "Parameter": "Stitch margin",
+          "Range": "2–6 mm",
+          "Default": "4 mm"
+        },
+        {
+          "Parameter": "Leather thickness: body",
+          "Range": "0.4–3 mm",
+          "Default": "1.2 mm"
+        },
+        {
+          "Parameter": "Leather thickness: panels",
+          "Range": "0.4–3 mm",
+          "Default": "1 mm"
+        },
+        {
+          "Parameter": "Leather thickness: slots, gussets",
+          "Range": "0.4–3 mm",
+          "Default": "0.8 mm"
+        },
+        {
+          "Parameter": "Gusset",
+          "Range": "40–90 mm",
+          "Default": "70 mm"
+        },
+        {
+          "Parameter": "Flap",
+          "Range": "40–70 mm",
+          "Default": "54 mm"
+        },
+        {
+          "Parameter": "Snap",
+          "Range": "10–15 mm",
+          "Default": "12.5 mm"
+        },
+        {
+          "Parameter": "Corner radius",
+          "Range": "0–20 mm",
+          "Default": "4 mm"
+        }
+      ]
+    },
+    {
+      "id": "tote-bag",
+      "name": "Leather tote bag pattern",
+      "adjustable": true,
+      "url": "https://www.leathercompass.com/en/design/tote-bag/",
+      "pdf": {
+        "A4": "https://www.leathercompass.com/en/design/tote-bag-a4.pdf",
+        "Letter": "https://www.leathercompass.com/en/design/tote-bag-letter.pdf"
+      },
+      "default_result": "Finished tote, width × height × depth: 12 × 10 × 3 in (304.8 × 254 × 76.2 mm); capacity 5.9 L. Pieces: 5, stitching holes across all pieces: 1052, thread: 16.2 yd, leather: 3.07 sq ft (28.5 dm²).",
+      "pieces": [
+        {
+          "Piece": "Bottom",
+          "Size, mm": "393.7 × 216.2",
+          "Size, in": "15.5 × 8.51",
+          "Leather thickness": "4.5 oz (1.8 mm)",
+          "Cut": "1",
+          "Holes": "332"
+        },
+        {
+          "Piece": "Panel",
+          "Size, mm": "393.7 × 226.8",
+          "Size, in": "15.5 × 8.93",
+          "Leather thickness": "4.5 oz (1.8 mm)",
+          "Cut": "2",
+          "Holes": "324"
+        },
+        {
+          "Piece": "Handle",
+          "Size, mm": "19.1 × 692.2",
+          "Size, in": "0.75 × 27.25",
+          "Leather thickness": "5 oz (2 mm)",
+          "Cut": "2",
+          "Holes": "36"
+        }
+      ],
+      "parameters": [
+        {
+          "Parameter": "Width",
+          "Range": "150–600 mm",
+          "Default": "304.8 mm"
+        },
+        {
+          "Parameter": "Height",
+          "Range": "150–550 mm",
+          "Default": "254 mm"
+        },
+        {
+          "Parameter": "Depth",
+          "Range": "40–250 mm",
+          "Default": "76.2 mm"
+        },
+        {
+          "Parameter": "Top hem",
+          "Range": "20–50 mm",
+          "Default": "31.75 mm"
+        },
+        {
+          "Parameter": "Bottom height on the panels",
+          "Range": "25–250 mm",
+          "Default": "69.85 mm"
+        },
+        {
+          "Parameter": "Handle length",
+          "Range": "250–1,400 mm",
+          "Default": "609.6 mm"
+        },
+        {
+          "Parameter": "Handle width",
+          "Range": "12–50 mm",
+          "Default": "19.05 mm"
+        },
+        {
+          "Parameter": "Side to handle",
+          "Range": "16–290 mm",
+          "Default": "76.2 mm"
+        },
+        {
+          "Parameter": "Turned seam allowance",
+          "Range": "4–12 mm",
+          "Default": "6.35 mm"
+        },
+        {
+          "Parameter": "Iron spacing",
+          "Range": "2–7 mm",
+          "Default": "4 mm"
+        },
+        {
+          "Parameter": "Stitch margin",
+          "Range": "3–8 mm",
+          "Default": "4 mm"
+        },
+        {
+          "Parameter": "Leather thickness: body",
+          "Range": "0.8–3 mm",
+          "Default": "1.8 mm"
+        },
+        {
+          "Parameter": "Leather thickness: handles",
+          "Range": "0.8–4 mm",
+          "Default": "2 mm"
+        }
+      ]
+    },
+    {
+      "id": "crossbody-bag",
+      "name": "Leather crossbody bag pattern",
+      "adjustable": true,
+      "url": "https://www.leathercompass.com/en/design/crossbody-bag/",
+      "pdf": {
+        "A4": "https://www.leathercompass.com/en/design/crossbody-bag-a4.pdf",
+        "Letter": "https://www.leathercompass.com/en/design/crossbody-bag-letter.pdf"
+      },
+      "default_result": "Finished bag, width × height × depth: 9.5 × 6.75 × 2.75 in (241.3 × 171.5 × 69.9 mm); capacity 2.8 L, strap adjusts from 41.63 in to 49.5 in. Pieces: 19, stitching holes across all pieces: 2063, thread: 24.4 yd, leather: 2.91 sq ft (27.04 dm²).",
+      "pieces": [
+        {
+          "Piece": "Back panel",
+          "Size, mm": "254 × 184.2",
+          "Size, in": "10 × 7.25",
+          "Leather thickness": "3 oz (1.2 mm)",
+          "Cut": "1",
+          "Holes": "330"
+        },
+        {
+          "Piece": "Front: top",
+          "Size, mm": "254 × 49.8",
+          "Size, in": "10 × 1.96",
+          "Leather thickness": "3 oz (1.2 mm)",
+          "Cut": "1",
+          "Holes": "156"
+        },
+        {
+          "Piece": "Front: bottom",
+          "Size, mm": "254 × 135",
+          "Size, in": "10 × 5.31",
+          "Leather thickness": "3 oz (1.2 mm)",
+          "Cut": "1",
+          "Holes": "207"
+        },
+        {
+          "Piece": "Pocket back",
+          "Size, mm": "254 × 150.4",
+          "Size, in": "10 × 5.92",
+          "Leather thickness": "1.5 oz (0.6 mm)",
+          "Cut": "1",
+          "Holes": "216"
+        },
+        {
+          "Piece": "Zipper gusset strip",
+          "Size, mm": "38.4 × 356",
+          "Size, in": "1.51 × 14.01",
+          "Leather thickness": "3 oz (1.2 mm)",
+          "Cut": "2",
+          "Holes": "214"
+        },
+        {
+          "Piece": "Lower gusset",
+          "Size, mm": "82.6 × 457.6",
+          "Size, in": "3.25 × 18.01",
+          "Leather thickness": "3 oz (1.2 mm)",
+          "Cut": "1",
+          "Holes": "344"
+        },
+        {
+          "Piece": "D-ring tab",
+          "Size, mm": "27.1 × 72",
+          "Size, in": "1.06 × 2.83",
+          "Leather thickness": "3 oz (1.2 mm)",
+          "Cut": "2",
+          "Holes": "52"
+        },
+        {
+          "Piece": "Piping",
+          "Size, mm": "16.8 × 394.8",
+          "Size, in": "0.66 × 15.54",
+          "Leather thickness": "1.5 oz (0.6 mm)",
+          "Cut": "4",
+          "Holes": "0"
+        },
+        {
+          "Piece": "Strap, short part",
+          "Size, mm": "19.1 × 368",
+          "Size, in": "0.75 × 14.49",
+          "Leather thickness": "6 oz (2.4 mm)",
+          "Cut": "1",
+          "Holes": "92"
+        },
+        {
+          "Piece": "Strap, long part",
+          "Size, mm": "19.1 × 1,069.3",
+          "Size, in": "0.75 × 42.1",
+          "Leather thickness": "6 oz (2.4 mm)",
+          "Cut": "1",
+          "Holes": "44"
+        },
+        {
+          "Piece": "Keeper",
+          "Size, mm": "10 × 59",
+          "Size, in": "0.39 × 2.32",
+          "Leather thickness": "3 oz (1.2 mm)",
+          "Cut": "2",
+          "Holes": "4"
+        },
+        {
+          "Piece": "Zipper pull",
+          "Size, mm": "10 × 77",
+          "Size, in": "0.39 × 3.03",
+          "Leather thickness": "2 oz (0.8 mm)",
+          "Cut": "1",
+          "Holes": "30"
+        },
+        {
+          "Piece": "Inner pocket",
+          "Size, mm": "175.1 × 104",
+          "Size, in": "6.89 × 4.1",
+          "Leather thickness": "3 oz (1.2 mm)",
+          "Cut": "1",
+          "Holes": "104"
+        }
+      ],
+      "parameters": [
+        {
+          "Parameter": "Width",
+          "Range": "140–400 mm",
+          "Default": "241.3 mm"
+        },
+        {
+          "Parameter": "Height",
+          "Range": "120–300 mm",
+          "Default": "171.45 mm"
+        },
+        {
+          "Parameter": "Depth",
+          "Range": "35–140 mm",
+          "Default": "69.85 mm"
+        },
+        {
+          "Parameter": "Corner radius",
+          "Range": "15–80 mm",
+          "Default": "34.93 mm"
+        },
+        {
+          "Parameter": "Zipper width",
+          "Range": "20–50 mm",
+          "Default": "31.8 mm"
+        },
+        {
+          "Parameter": "Zipper depth",
+          "Range": "20–240 mm",
+          "Default": "60.33 mm"
+        },
+        {
+          "Parameter": "Pocket width",
+          "Range": "70–340 mm",
+          "Default": "158.75 mm"
+        },
+        {
+          "Parameter": "Pocket height",
+          "Range": "60–240 mm",
+          "Default": "104.78 mm"
+        },
+        {
+          "Parameter": "Pocket top stands out",
+          "Range": "0–60 mm",
+          "Default": "31.75 mm"
+        },
+        {
+          "Parameter": "Pocket height",
+          "Range": "30–260 mm",
+          "Default": "120.65 mm"
+        },
+        {
+          "Parameter": "Pocket zipper width",
+          "Range": "20–50 mm",
+          "Default": "25.4 mm"
+        },
+        {
+          "Parameter": "Strap: longest length",
+          "Range": "800–1,600 mm",
+          "Default": "1,257.3 mm"
+        },
+        {
+          "Parameter": "Strap: adjustment",
+          "Range": "50–300 mm",
+          "Default": "203.2 mm"
+        },
+        {
+          "Parameter": "Strap: width",
+          "Range": "12–40 mm",
+          "Default": "19.05 mm"
+        },
+        {
+          "Parameter": "Turned seam allowance",
+          "Range": "4–12 mm",
+          "Default": "6.35 mm"
+        },
+        {
+          "Parameter": "Iron spacing",
+          "Range": "2–7 mm",
+          "Default": "3.38 mm"
+        },
+        {
+          "Parameter": "Stitch margin",
+          "Range": "2–6 mm",
+          "Default": "3 mm"
+        },
+        {
+          "Parameter": "Leather thickness: body",
+          "Range": "0.8–2 mm",
+          "Default": "1.2 mm"
+        },
+        {
+          "Parameter": "Leather thickness: strap",
+          "Range": "1.4–4 mm",
+          "Default": "2.4 mm"
+        },
+        {
+          "Parameter": "Leather thickness: lining",
+          "Range": "0.2–1.2 mm",
+          "Default": "0.6 mm"
+        }
+      ]
+    },
+    {
+      "id": "belt-bag",
+      "name": "Leather belt bag pattern",
+      "adjustable": true,
+      "url": "https://www.leathercompass.com/en/design/belt-bag/",
+      "pdf": {
+        "A4": "https://www.leathercompass.com/en/design/belt-bag-a4.pdf",
+        "Letter": "https://www.leathercompass.com/en/design/belt-bag-letter.pdf"
+      },
+      "default_result": "Finished bag, width × height × depth: 14 × 7 × 2 in (355.6 × 177.8 × 50.8 mm); capacity 1.9 L, fits 36 in to 44 in around, bag included. Pieces: 13, stitching holes across all pieces: 1702, thread: 22.1 yd, leather: 2.27 sq ft (21.06 dm²).",
+      "pieces": [
+        {
+          "Piece": "Body",
+          "Size, mm": "367.6 × 398.3",
+          "Size, in": "14.47 × 15.68",
+          "Leather thickness": "4 oz (1.6 mm)",
+          "Cut": "1",
+          "Holes": "771"
+        },
+        {
+          "Piece": "Side piece, pair",
+          "Size, mm": "117.7 × 160.7",
+          "Size, in": "4.64 × 6.33",
+          "Leather thickness": "4 oz (1.6 mm)",
+          "Cut": "2",
+          "Holes": "104"
+        },
+        {
+          "Piece": "Pocket",
+          "Size, mm": "239 × 129.5",
+          "Size, in": "9.41 × 5.1",
+          "Leather thickness": "2 oz (0.8 mm)",
+          "Cut": "1",
+          "Holes": "201"
+        },
+        {
+          "Piece": "Ring tab",
+          "Size, mm": "25.4 × 66",
+          "Size, in": "1 × 2.6",
+          "Leather thickness": "4 oz (1.6 mm)",
+          "Cut": "2",
+          "Holes": "0"
+        },
+        {
+          "Piece": "Piping",
+          "Size, mm": "16.8 × 237.1",
+          "Size, in": "0.66 × 9.33",
+          "Leather thickness": "1.5 oz (0.6 mm)",
+          "Cut": "2",
+          "Holes": "0"
+        },
+        {
+          "Piece": "Strap",
+          "Size, mm": "25.4 × 892",
+          "Size, in": "1 × 35.12",
+          "Leather thickness": "4.5 oz (1.8 mm)",
+          "Cut": "1",
+          "Holes": "470"
+        },
+        {
+          "Piece": "Strap sleeve",
+          "Size, mm": "42 × 88",
+          "Size, in": "1.65 × 3.46",
+          "Leather thickness": "4 oz (1.6 mm)",
+          "Cut": "2",
+          "Holes": "0"
+        },
+        {
+          "Piece": "Zipper pull",
+          "Size, mm": "10 × 77",
+          "Size, in": "0.39 × 3.03",
+          "Leather thickness": "2 oz (0.8 mm)",
+          "Cut": "2",
+          "Holes": "26"
+        }
+      ],
+      "parameters": [
+        {
+          "Parameter": "Width",
+          "Range": "240–440 mm",
+          "Default": "355.6 mm"
+        },
+        {
+          "Parameter": "Height",
+          "Range": "130–240 mm",
+          "Default": "177.8 mm"
+        },
+        {
+          "Parameter": "Depth",
+          "Range": "30–80 mm",
+          "Default": "50.8 mm"
+        },
+        {
+          "Parameter": "Bottom width",
+          "Range": "100–300 mm",
+          "Default": "203.2 mm"
+        },
+        {
+          "Parameter": "Zipper width",
+          "Range": "20–50 mm",
+          "Default": "31.8 mm"
+        },
+        {
+          "Parameter": "Pocket opening",
+          "Range": "90–340 mm",
+          "Default": "203.2 mm"
+        },
+        {
+          "Parameter": "Pocket depth",
+          "Range": "50–200 mm",
+          "Default": "114.3 mm"
+        },
+        {
+          "Parameter": "Pocket zipper width",
+          "Range": "20–50 mm",
+          "Default": "31.8 mm"
+        },
+        {
+          "Parameter": "Strap: max around you",
+          "Range": "700–1,600 mm",
+          "Default": "1,117.6 mm"
+        },
+        {
+          "Parameter": "Strap: adjustment",
+          "Range": "50–400 mm",
+          "Default": "203.2 mm"
+        },
+        {
+          "Parameter": "Strap: width",
+          "Range": "15–40 mm",
+          "Default": "25.4 mm"
+        },
+        {
+          "Parameter": "Turned seam allowance",
+          "Range": "4–10 mm",
+          "Default": "6.35 mm"
+        },
+        {
+          "Parameter": "Iron spacing",
+          "Range": "2–6 mm",
+          "Default": "3.85 mm"
+        },
+        {
+          "Parameter": "Stitch margin",
+          "Range": "2–5 mm",
+          "Default": "3 mm"
+        },
+        {
+          "Parameter": "Leather thickness: body",
+          "Range": "0.8–2.4 mm",
+          "Default": "1.6 mm"
+        },
+        {
+          "Parameter": "Leather thickness: strap",
+          "Range": "1.4–4 mm",
+          "Default": "1.8 mm"
+        },
+        {
+          "Parameter": "Leather thickness: pocket",
+          "Range": "0.2–1.4 mm",
+          "Default": "0.8 mm"
+        }
+      ]
+    },
+    {
+      "id": "dopp-kit",
+      "name": "Leather dopp kit pattern",
+      "adjustable": true,
+      "url": "https://www.leathercompass.com/en/design/dopp-kit/",
+      "pdf": {
+        "A4": "https://www.leathercompass.com/en/design/dopp-kit-a4.pdf",
+        "Letter": "https://www.leathercompass.com/en/design/dopp-kit-letter.pdf"
+      },
+      "default_result": "Finished dopp kit: 9.95 × 4 × 3.5 in (252.7 × 101.6 × 88.9 mm) along the stitch lines, 9.85 × 3.91 × 3.41 in (250.3 × 99.2 × 86.5 mm) inside. Pieces: 4, stitching holes across all pieces: 594, thread: 12.6 yd, leather: 1.42 sq ft (13.21 dm²).",
+      "pieces": [
+        {
+          "Piece": "Dopp kit body",
+          "Size, mm": "352 × 377.2",
+          "Size, in": "13.86 × 14.85",
+          "Leather thickness": "3 oz (1.2 mm)",
+          "Cut": "1",
+          "Holes": "406"
+        },
+        {
+          "Piece": "Handle",
+          "Size, mm": "40.2 × 226",
+          "Size, in": "1.58 × 8.9",
+          "Leather thickness": "2 oz (0.8 mm)",
+          "Cut": "1",
+          "Holes": "114"
+        },
+        {
+          "Piece": "Finger loop",
+          "Size, mm": "52.5 × 84",
+          "Size, in": "2.07 × 3.31",
+          "Leather thickness": "2 oz (0.8 mm)",
+          "Cut": "1",
+          "Holes": "48"
+        },
+        {
+          "Piece": "Zipper pull",
+          "Size, mm": "10 × 77",
+          "Size, in": "0.39 × 3.03",
+          "Leather thickness": "3 oz (1.2 mm)",
+          "Cut": "1",
+          "Holes": "26"
+        }
+      ],
+      "parameters": [
+        {
+          "Parameter": "Length",
+          "Range": "120–500 mm",
+          "Default": "254 mm"
+        },
+        {
+          "Parameter": "Width",
+          "Range": "50–250 mm",
+          "Default": "101.6 mm"
+        },
+        {
+          "Parameter": "Height",
+          "Range": "40–250 mm",
+          "Default": "88.9 mm"
+        },
+        {
+          "Parameter": "Zipper width",
+          "Range": "20–50 mm",
+          "Default": "31.8 mm"
+        },
+        {
+          "Parameter": "Leather thickness",
+          "Range": "0.6–2.5 mm",
+          "Default": "1.2 mm"
+        },
+        {
+          "Parameter": "Lining thickness",
+          "Range": "0.2–1.2 mm",
+          "Default": "0.6 mm"
+        },
+        {
+          "Parameter": "Iron spacing",
+          "Range": "2–7 mm",
+          "Default": "4 mm"
+        },
+        {
+          "Parameter": "Stitch margin",
+          "Range": "3–8 mm",
+          "Default": "4 mm"
+        }
+      ]
+    },
+    {
+      "id": "zipper-pouch",
+      "name": "Leather pencil case and zipper pouch pattern",
+      "adjustable": true,
+      "url": "https://www.leathercompass.com/en/design/zipper-pouch/",
+      "pdf": {
+        "A4": "https://www.leathercompass.com/en/design/zipper-pouch-a4.pdf",
+        "Letter": "https://www.leathercompass.com/en/design/zipper-pouch-letter.pdf"
+      },
+      "default_result": "Finished pouch: 8.66 × 3.53 in (220 × 89.7 mm). It takes a flat item up to 7.8 × 2.8 in when it is 0.39 in thick, or up to 7.32 × 2.44 in at 0.98 in thick. Pieces: 5, stitching holes across all pieces: 502, thread: 9.2 yd, leather: 0.58 sq ft (5.38 dm²).",
+      "pieces": [
+        {
+          "Piece": "Panel",
+          "Size, mm": "220 × 97.7",
+          "Size, in": "8.66 × 3.85",
+          "Leather thickness": "3 oz (1.2 mm)",
+          "Cut": "2",
+          "Holes": "145"
+        },
+        {
+          "Piece": "D-ring tab",
+          "Size, mm": "27.3 × 36",
+          "Size, in": "1.08 × 1.42",
+          "Leather thickness": "2 oz (0.8 mm)",
+          "Cut": "1",
+          "Holes": "18"
+        },
+        {
+          "Piece": "Wrist strap",
+          "Size, mm": "27.3 × 342",
+          "Size, in": "1.08 × 13.46",
+          "Leather thickness": "2 oz (0.8 mm)",
+          "Cut": "1",
+          "Holes": "168"
+        },
+        {
+          "Piece": "Zipper pull",
+          "Size, mm": "10 × 77",
+          "Size, in": "0.39 × 3.03",
+          "Leather thickness": "3 oz (1.2 mm)",
+          "Cut": "1",
+          "Holes": "26"
+        }
+      ],
+      "parameters": [
+        {
+          "Parameter": "Length",
+          "Range": "100–400 mm",
+          "Default": "219.08 mm"
+        },
+        {
+          "Parameter": "Height",
+          "Range": "60–300 mm",
+          "Default": "88.9 mm"
+        },
+        {
+          "Parameter": "Corners",
+          "Range": "0–60 mm",
+          "Default": "12.7 mm"
+        },
+        {
+          "Parameter": "Zipper width",
+          "Range": "20–50 mm",
+          "Default": "31.8 mm"
+        },
+        {
+          "Parameter": "Strap length",
+          "Range": "120–250 mm",
+          "Default": "158.75 mm"
+        },
+        {
+          "Parameter": "Lining thickness",
+          "Range": "0.2–1.2 mm",
+          "Default": "0.6 mm"
+        },
+        {
+          "Parameter": "Iron spacing",
+          "Range": "2–7 mm",
+          "Default": "4 mm"
+        },
+        {
+          "Parameter": "Stitch margin",
+          "Range": "3–8 mm",
+          "Default": "4 mm"
+        },
+        {
+          "Parameter": "Leather thickness",
+          "Range": "0.6–2.5 mm",
+          "Default": "1.2 mm"
+        }
+      ]
+    },
+    {
       "id": "passport-cover",
       "name": "Leather passport cover pattern",
       "adjustable": true,
@@ -452,178 +1353,322 @@
       ]
     },
     {
-      "id": "dopp-kit",
-      "name": "Leather dopp kit pattern",
+      "id": "notebook-cover",
+      "name": "Leather journal and notebook cover pattern",
       "adjustable": true,
-      "url": "https://www.leathercompass.com/en/design/dopp-kit/",
+      "url": "https://www.leathercompass.com/en/design/notebook-cover/",
       "pdf": {
-        "A4": "https://www.leathercompass.com/en/design/dopp-kit-a4.pdf",
-        "Letter": "https://www.leathercompass.com/en/design/dopp-kit-letter.pdf"
+        "A4": "https://www.leathercompass.com/en/design/notebook-cover-a4.pdf",
+        "Letter": "https://www.leathercompass.com/en/design/notebook-cover-letter.pdf"
       },
-      "default_result": "Finished dopp kit: 9.95 × 4 × 3.5 in (252.7 × 101.6 × 88.9 mm) along the stitch lines, 9.85 × 3.91 × 3.41 in (250.3 × 99.2 × 86.5 mm) inside. Pieces: 4, stitching holes across all pieces: 594, thread: 12.6 yd, leather: 1.42 sq ft (13.21 dm²).",
+      "default_result": "Finished cover for a 5.83 × 8.27 × 0.59 in (148 × 210 × 15 mm) notebook: 13.06 × 9.06 in (331.8 × 230.1 mm) open, spine 0.69 in (17.5 mm), flaps 3 in (76.3 mm) wide. Pieces: 4, stitching holes across all pieces: 550, thread: 4.6 yd, leather: 1.21 sq ft (11.25 dm²).",
       "pieces": [
         {
-          "Piece": "Dopp kit body",
-          "Size, mm": "352 × 377.2",
-          "Size, in": "13.86 × 14.85",
+          "Piece": "Outer panel",
+          "Size, mm": "331.8 × 230.1",
+          "Size, in": "13.06 × 9.06",
+          "Leather thickness": "4 oz (1.6 mm)",
+          "Cut": "1",
+          "Holes": "322"
+        },
+        {
+          "Piece": "Left flap",
+          "Size, mm": "76.3 × 230.1",
+          "Size, in": "3.01 × 9.06",
           "Leather thickness": "3 oz (1.2 mm)",
           "Cut": "1",
-          "Holes": "406"
+          "Holes": "108"
         },
         {
-          "Piece": "Handle",
-          "Size, mm": "40.2 × 226",
-          "Size, in": "1.58 × 8.9",
-          "Leather thickness": "2 oz (0.8 mm)",
-          "Cut": "1",
-          "Holes": "114"
-        },
-        {
-          "Piece": "Finger loop",
-          "Size, mm": "52.5 × 84",
-          "Size, in": "2.07 × 3.31",
-          "Leather thickness": "2 oz (0.8 mm)",
-          "Cut": "1",
-          "Holes": "48"
-        },
-        {
-          "Piece": "Zipper pull",
-          "Size, mm": "10 × 77",
-          "Size, in": "0.39 × 3.03",
+          "Piece": "Right flap",
+          "Size, mm": "76.3 × 230.1",
+          "Size, in": "3.01 × 9.06",
           "Leather thickness": "3 oz (1.2 mm)",
           "Cut": "1",
-          "Holes": "26"
+          "Holes": "108"
+        },
+        {
+          "Piece": "Pen loop",
+          "Size, mm": "53.3 × 20.3",
+          "Size, in": "2.1 × 0.8",
+          "Leather thickness": "3 oz (1.2 mm)",
+          "Cut": "1",
+          "Holes": "12"
         }
       ],
       "parameters": [
         {
-          "Parameter": "Length",
-          "Range": "120–500 mm",
-          "Default": "254 mm"
+          "Parameter": "Notebook: width",
+          "Range": "60–230 mm",
+          "Default": "148 mm"
         },
         {
-          "Parameter": "Width",
-          "Range": "50–250 mm",
-          "Default": "101.6 mm"
+          "Parameter": "Notebook: height",
+          "Range": "90–310 mm",
+          "Default": "210 mm"
         },
         {
-          "Parameter": "Height",
-          "Range": "40–250 mm",
-          "Default": "88.9 mm"
+          "Parameter": "Notebook thickness",
+          "Range": "2–45 mm",
+          "Default": "15 mm"
         },
         {
-          "Parameter": "Zipper width",
-          "Range": "20–50 mm",
-          "Default": "31.8 mm"
+          "Parameter": "Notebook corners",
+          "Range": "0–20 mm",
+          "Default": "0 mm"
         },
         {
-          "Parameter": "Leather thickness",
-          "Range": "0.6–2.5 mm",
-          "Default": "1.2 mm"
+          "Parameter": "Cover thickness",
+          "Range": "0.3–5 mm",
+          "Default": "2.5 mm"
         },
         {
-          "Parameter": "Lining thickness",
-          "Range": "0.2–1.2 mm",
-          "Default": "0.6 mm"
+          "Parameter": "Clearance around the notebook",
+          "Range": "0–8 mm",
+          "Default": "1.5 mm"
+        },
+        {
+          "Parameter": "Flap width",
+          "Range": "30–180 mm",
+          "Default": "74 mm"
+        },
+        {
+          "Parameter": "Pen diameter",
+          "Range": "5–20 mm",
+          "Default": "10 mm"
+        },
+        {
+          "Parameter": "Loop width",
+          "Range": "12–35 mm",
+          "Default": "20 mm"
+        },
+        {
+          "Parameter": "Strap width",
+          "Range": "18–32 mm",
+          "Default": "20 mm"
+        },
+        {
+          "Parameter": "Snap",
+          "Range": "10–15 mm",
+          "Default": "12.5 mm"
         },
         {
           "Parameter": "Iron spacing",
           "Range": "2–7 mm",
-          "Default": "4 mm"
+          "Default": "3.38 mm"
         },
         {
           "Parameter": "Stitch margin",
-          "Range": "3–8 mm",
+          "Range": "2–8 mm",
           "Default": "4 mm"
+        },
+        {
+          "Parameter": "Leather thickness: outer panel",
+          "Range": "0.4–3 mm",
+          "Default": "1.6 mm"
+        },
+        {
+          "Parameter": "Leather thickness: flaps",
+          "Range": "0.4–3 mm",
+          "Default": "1.2 mm"
+        },
+        {
+          "Parameter": "Leather thickness: loop and strap",
+          "Range": "0.4–3 mm",
+          "Default": "1.2 mm"
+        },
+        {
+          "Parameter": "Corner radius",
+          "Range": "0–25 mm",
+          "Default": "6 mm"
         }
       ]
     },
     {
-      "id": "tote-bag",
-      "name": "Leather tote bag pattern",
+      "id": "key-holder",
+      "name": "Leather key holder pattern",
       "adjustable": true,
-      "url": "https://www.leathercompass.com/en/design/tote-bag/",
+      "url": "https://www.leathercompass.com/en/design/key-holder/",
       "pdf": {
-        "A4": "https://www.leathercompass.com/en/design/tote-bag-a4.pdf",
-        "Letter": "https://www.leathercompass.com/en/design/tote-bag-letter.pdf"
+        "A4": "https://www.leathercompass.com/en/design/key-holder-a4.pdf",
+        "Letter": "https://www.leathercompass.com/en/design/key-holder-letter.pdf"
       },
-      "default_result": "Finished tote, width × height × depth: 12 × 10 × 3 in (304.8 × 254 × 76.2 mm); capacity 5.9 L. Pieces: 5, stitching holes across all pieces: 1052, thread: 16.2 yd, leather: 3.07 sq ft (28.5 dm²).",
+      "default_result": "Finished key holder: 8.25 × 4.23 in (209.5 × 107.4 mm) open and 3.34 × 4.23 in (84.9 × 107.4 mm) closed, hooks: 6, keys up to 2.64 in (67 mm) long. Pieces: 4, stitching holes across all pieces: 532, thread: 4.6 yd, leather: 0.43 sq ft (4 dm²).",
       "pieces": [
         {
-          "Piece": "Bottom",
-          "Size, mm": "393.7 × 216.2",
-          "Size, in": "15.5 × 8.51",
-          "Leather thickness": "4.5 oz (1.8 mm)",
+          "Piece": "Outer panel",
+          "Size, mm": "209.5 × 107.4",
+          "Size, in": "8.25 × 4.23",
+          "Leather thickness": "3 oz (1.2 mm)",
           "Cut": "1",
-          "Holes": "332"
+          "Holes": "266"
         },
         {
-          "Piece": "Panel",
-          "Size, mm": "393.7 × 226.8",
-          "Size, in": "15.5 × 8.93",
-          "Leather thickness": "4.5 oz (1.8 mm)",
-          "Cut": "2",
-          "Holes": "324"
+          "Piece": "Left lining",
+          "Size, mm": "70.2 × 107.4",
+          "Size, in": "2.76 × 4.23",
+          "Leather thickness": "2.5 oz (1 mm)",
+          "Cut": "1",
+          "Holes": "98"
         },
         {
-          "Piece": "Handle",
-          "Size, mm": "19.1 × 692.2",
-          "Size, in": "0.75 × 27.25",
-          "Leather thickness": "5 oz (2 mm)",
-          "Cut": "2",
-          "Holes": "36"
+          "Piece": "Center lining, key bar",
+          "Size, mm": "70.2 × 107.4",
+          "Size, in": "2.76 × 4.23",
+          "Leather thickness": "2.5 oz (1 mm)",
+          "Cut": "1",
+          "Holes": "98"
+        },
+        {
+          "Piece": "Flap lining",
+          "Size, mm": "22.9 × 107.4",
+          "Size, in": "0.9 × 4.23",
+          "Leather thickness": "2.5 oz (1 mm)",
+          "Cut": "1",
+          "Holes": "70"
         }
       ],
       "parameters": [
         {
-          "Parameter": "Width",
-          "Range": "150–600 mm",
-          "Default": "304.8 mm"
+          "Parameter": "Keys: longest key",
+          "Range": "40–140 mm",
+          "Default": "67 mm"
         },
         {
-          "Parameter": "Height",
-          "Range": "150–550 mm",
-          "Default": "254 mm"
+          "Parameter": "Key head width",
+          "Range": "12–45 mm",
+          "Default": "25 mm"
         },
         {
-          "Parameter": "Depth",
-          "Range": "40–250 mm",
-          "Default": "76.2 mm"
+          "Parameter": "Key thickness",
+          "Range": "1–6 mm",
+          "Default": "2.3 mm"
         },
         {
-          "Parameter": "Top hem",
-          "Range": "20–50 mm",
-          "Default": "31.75 mm"
+          "Parameter": "Number of hooks",
+          "Range": "2–8",
+          "Default": "6"
         },
         {
-          "Parameter": "Bottom height on the panels",
-          "Range": "25–250 mm",
-          "Default": "69.85 mm"
+          "Parameter": "Key bar: width",
+          "Range": "25–80 mm",
+          "Default": "47 mm"
         },
         {
-          "Parameter": "Handle length",
-          "Range": "250–1,400 mm",
-          "Default": "609.6 mm"
+          "Parameter": "Key bar: height",
+          "Range": "10–30 mm",
+          "Default": "19 mm"
         },
         {
-          "Parameter": "Handle width",
-          "Range": "12–50 mm",
-          "Default": "19.05 mm"
+          "Parameter": "Key bar: between rivet holes",
+          "Range": "10–70 mm",
+          "Default": "35 mm"
         },
         {
-          "Parameter": "Side to handle",
-          "Range": "16–290 mm",
-          "Default": "76.2 mm"
+          "Parameter": "Key bar: height with hooks",
+          "Range": "18–50 mm",
+          "Default": "31 mm"
         },
         {
-          "Parameter": "Turned seam allowance",
-          "Range": "4–12 mm",
-          "Default": "6.35 mm"
+          "Parameter": "Number of snaps",
+          "Range": "1–2",
+          "Default": "1"
         },
         {
           "Parameter": "Iron spacing",
           "Range": "2–7 mm",
-          "Default": "4 mm"
+          "Default": "3.38 mm"
+        },
+        {
+          "Parameter": "Stitch margin",
+          "Range": "2–6 mm",
+          "Default": "3 mm"
+        },
+        {
+          "Parameter": "Leather thickness: outer panel",
+          "Range": "0.6–2 mm",
+          "Default": "1.2 mm"
+        },
+        {
+          "Parameter": "Leather thickness: lining pieces",
+          "Range": "0.4–2 mm",
+          "Default": "1 mm"
+        },
+        {
+          "Parameter": "Corner radius",
+          "Range": "0–20 mm",
+          "Default": "6 mm"
+        }
+      ]
+    },
+    {
+      "id": "glasses-case",
+      "name": "Leather glasses case pattern",
+      "adjustable": true,
+      "url": "https://www.leathercompass.com/en/design/glasses-case/",
+      "pdf": {
+        "A4": "https://www.leathercompass.com/en/design/glasses-case-a4.pdf",
+        "Letter": "https://www.leathercompass.com/en/design/glasses-case-letter.pdf"
+      },
+      "default_result": "Glasses case for 5.51 × 1.77 × 1.38 in (140 × 45 × 35 mm) glasses: 7.5 × 3.5 in (190.4 × 89 mm) empty, about 6.22 × 2.2 × 1.59 in (158 × 55.8 × 40.4 mm) with the glasses inside. Pieces: 2, stitching holes across all pieces: 166, thread: 1.8 yd, leather: 0.38 sq ft (3.56 dm²).",
+      "pieces": [
+        {
+          "Piece": "Front panel",
+          "Size, mm": "190.4 × 61.6",
+          "Size, in": "7.5 × 2.43",
+          "Leather thickness": "4.5 oz (1.8 mm)",
+          "Cut": "1",
+          "Holes": "83"
+        },
+        {
+          "Piece": "Back panel with flap",
+          "Size, mm": "190.4 × 147.5",
+          "Size, in": "7.5 × 5.81",
+          "Leather thickness": "4.5 oz (1.8 mm)",
+          "Cut": "1",
+          "Holes": "83"
+        }
+      ],
+      "parameters": [
+        {
+          "Parameter": "Glasses: width",
+          "Range": "100–170 mm",
+          "Default": "140 mm"
+        },
+        {
+          "Parameter": "Glasses: height",
+          "Range": "30–65 mm",
+          "Default": "45 mm"
+        },
+        {
+          "Parameter": "Glasses: thickness",
+          "Range": "10–55 mm",
+          "Default": "35 mm"
+        },
+        {
+          "Parameter": "Ease",
+          "Range": "0–6 mm",
+          "Default": "2 mm"
+        },
+        {
+          "Parameter": "Snap",
+          "Range": "10–15 mm",
+          "Default": "12.5 mm"
+        },
+        {
+          "Parameter": "Thumb notch",
+          "Range": "0–20 mm",
+          "Default": "14 mm"
+        },
+        {
+          "Parameter": "Bottom corners",
+          "Range": "10–45 mm",
+          "Default": "20 mm"
+        },
+        {
+          "Parameter": "Iron spacing",
+          "Range": "2–7 mm",
+          "Default": "3.38 mm"
         },
         {
           "Parameter": "Stitch margin",
@@ -631,14 +1676,9 @@
           "Default": "4 mm"
         },
         {
-          "Parameter": "Leather thickness: body",
-          "Range": "0.8–3 mm",
+          "Parameter": "Leather",
+          "Range": "1–3 mm",
           "Default": "1.8 mm"
-        },
-        {
-          "Parameter": "Leather thickness: handles",
-          "Range": "0.8–4 mm",
-          "Default": "2 mm"
         }
       ]
     },
@@ -654,7 +1694,7 @@
       "facts": {
         "Item type": "kitchen & drinks",
         "Dimensions": "Pocket 8.4 × 8.2 cm, height 7 cm",
-        "Pieces": "4",
+        "Pieces": "5",
         "Stitching": "Hand stitching, holes for a 5 mm stitching chisel marked on the pattern, stitch line 3 mm from the edge",
         "Difficulty": "Medium",
         "Paper size": "A4, Letter",

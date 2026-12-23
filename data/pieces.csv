@@ -15,15 +15,65 @@ bifold,Left slot 3,100.7 × 46.3,3.96 × 1.82,2 oz (0.8 mm),1,52
 bifold,Right slot 1,100.7 × 46.3,3.96 × 1.82,2 oz (0.8 mm),1,14
 bifold,Right slot 2,100.7 × 46.3,3.96 × 1.82,2 oz (0.8 mm),1,14
 bifold,Right slot 3,100.7 × 46.3,3.96 × 1.82,2 oz (0.8 mm),1,52
+long-wallet,Body with flap,263.5 × 193.9,10.37 × 7.63,3 oz (1.2 mm),1,220
+long-wallet,Flap lining,54 × 193.9,2.13 × 7.63,2.5 oz (1 mm),1,124
+long-wallet,Back wall panel,85.7 × 193.9,3.38 × 7.63,2.5 oz (1 mm),1,217
+long-wallet,Back wall slot 1,47.3 × 193.9,1.86 × 7.63,2 oz (0.8 mm),1,68
+long-wallet,Back wall slot 2,47.3 × 193.9,1.86 × 7.63,2 oz (0.8 mm),1,68
+long-wallet,Back wall slot 3,46.3 × 193.9,1.82 × 7.63,2 oz (0.8 mm),1,92
+long-wallet,"Divider, rear side",85.7 × 193.9,3.38 × 7.63,2.5 oz (1 mm),1,156
+long-wallet,"Divider, front side",85.7 × 193.9,3.38 × 7.63,2.5 oz (1 mm),1,271
+long-wallet,Divider slot 1,47.3 × 193.9,1.86 × 7.63,2 oz (0.8 mm),1,68
+long-wallet,Divider slot 2,47.3 × 193.9,1.86 × 7.63,2 oz (0.8 mm),1,68
+long-wallet,Divider slot 3,46.3 × 193.9,1.82 × 7.63,2 oz (0.8 mm),1,92
+long-wallet,Gusset 1,70 × 87.2,2.76 × 3.43,2 oz (0.8 mm),1,48
+long-wallet,Gusset 2,70 × 87.2,2.76 × 3.43,2 oz (0.8 mm),1,48
+long-wallet,Gusset 3,70 × 87.2,2.76 × 3.43,2 oz (0.8 mm),1,48
+long-wallet,Gusset 4,70 × 87.2,2.76 × 3.43,2 oz (0.8 mm),1,48
+tote-bag,Bottom,393.7 × 216.2,15.5 × 8.51,4.5 oz (1.8 mm),1,332
+tote-bag,Panel,393.7 × 226.8,15.5 × 8.93,4.5 oz (1.8 mm),2,324
+tote-bag,Handle,19.1 × 692.2,0.75 × 27.25,5 oz (2 mm),2,36
+crossbody-bag,Back panel,254 × 184.2,10 × 7.25,3 oz (1.2 mm),1,330
+crossbody-bag,Front: top,254 × 49.8,10 × 1.96,3 oz (1.2 mm),1,156
+crossbody-bag,Front: bottom,254 × 135,10 × 5.31,3 oz (1.2 mm),1,207
+crossbody-bag,Pocket back,254 × 150.4,10 × 5.92,1.5 oz (0.6 mm),1,216
+crossbody-bag,Zipper gusset strip,38.4 × 356,1.51 × 14.01,3 oz (1.2 mm),2,214
+crossbody-bag,Lower gusset,82.6 × 457.6,3.25 × 18.01,3 oz (1.2 mm),1,344
+crossbody-bag,D-ring tab,27.1 × 72,1.06 × 2.83,3 oz (1.2 mm),2,52
+crossbody-bag,Piping,16.8 × 394.8,0.66 × 15.54,1.5 oz (0.6 mm),4,0
+crossbody-bag,"Strap, short part",19.1 × 368,0.75 × 14.49,6 oz (2.4 mm),1,92
+crossbody-bag,"Strap, long part","19.1 × 1,069.3",0.75 × 42.1,6 oz (2.4 mm),1,44
+crossbody-bag,Keeper,10 × 59,0.39 × 2.32,3 oz (1.2 mm),2,4
+crossbody-bag,Zipper pull,10 × 77,0.39 × 3.03,2 oz (0.8 mm),1,30
+crossbody-bag,Inner pocket,175.1 × 104,6.89 × 4.1,3 oz (1.2 mm),1,104
+belt-bag,Body,367.6 × 398.3,14.47 × 15.68,4 oz (1.6 mm),1,771
+belt-bag,"Side piece, pair",117.7 × 160.7,4.64 × 6.33,4 oz (1.6 mm),2,104
+belt-bag,Pocket,239 × 129.5,9.41 × 5.1,2 oz (0.8 mm),1,201
+belt-bag,Ring tab,25.4 × 66,1 × 2.6,4 oz (1.6 mm),2,0
+belt-bag,Piping,16.8 × 237.1,0.66 × 9.33,1.5 oz (0.6 mm),2,0
+belt-bag,Strap,25.4 × 892,1 × 35.12,4.5 oz (1.8 mm),1,470
+belt-bag,Strap sleeve,42 × 88,1.65 × 3.46,4 oz (1.6 mm),2,0
+belt-bag,Zipper pull,10 × 77,0.39 × 3.03,2 oz (0.8 mm),2,26
+dopp-kit,Dopp kit body,352 × 377.2,13.86 × 14.85,3 oz (1.2 mm),1,406
+dopp-kit,Handle,40.2 × 226,1.58 × 8.9,2 oz (0.8 mm),1,114
+dopp-kit,Finger loop,52.5 × 84,2.07 × 3.31,2 oz (0.8 mm),1,48
+dopp-kit,Zipper pull,10 × 77,0.39 × 3.03,3 oz (1.2 mm),1,26
+zipper-pouch,Panel,220 × 97.7,8.66 × 3.85,3 oz (1.2 mm),2,145
+zipper-pouch,D-ring tab,27.3 × 36,1.08 × 1.42,2 oz (0.8 mm),1,18
+zipper-pouch,Wrist strap,27.3 × 342,1.08 × 13.46,2 oz (0.8 mm),1,168
+zipper-pouch,Zipper pull,10 × 77,0.39 × 3.03,3 oz (1.2 mm),1,26
 passport-cover,Outer panel,228.8 × 148.9,9.01 × 5.86,3 oz (1.2 mm),1,213
 passport-cover,Left passport pocket,87 × 148.9,3.43 × 5.86,2.5 oz (1 mm),1,99
 passport-cover,Left two-slot pocket,76.4 × 148.9,3.01 × 5.86,2 oz (0.8 mm),1,97
 passport-cover,Right passport pocket,87 × 148.9,3.43 × 5.86,2.5 oz (1 mm),1,142
 passport-cover,Right card slot,56 × 99.8,2.2 × 3.93,2 oz (0.8 mm),1,57
-dopp-kit,Dopp kit body,352 × 377.2,13.86 × 14.85,3 oz (1.2 mm),1,406
-dopp-kit,Handle,40.2 × 226,1.58 × 8.9,2 oz (0.8 mm),1,114
-dopp-kit,Finger loop,52.5 × 84,2.07 × 3.31,2 oz (0.8 mm),1,48
-dopp-kit,Zipper pull,10 × 77,0.39 × 3.03,3 oz (1.2 mm),1,26
-tote-bag,Bottom,393.7 × 216.2,15.5 × 8.51,4.5 oz (1.8 mm),1,332
-tote-bag,Panel,393.7 × 226.8,15.5 × 8.93,4.5 oz (1.8 mm),2,324
-tote-bag,Handle,19.1 × 692.2,0.75 × 27.25,5 oz (2 mm),2,36
+notebook-cover,Outer panel,331.8 × 230.1,13.06 × 9.06,4 oz (1.6 mm),1,322
+notebook-cover,Left flap,76.3 × 230.1,3.01 × 9.06,3 oz (1.2 mm),1,108
+notebook-cover,Right flap,76.3 × 230.1,3.01 × 9.06,3 oz (1.2 mm),1,108
+notebook-cover,Pen loop,53.3 × 20.3,2.1 × 0.8,3 oz (1.2 mm),1,12
+key-holder,Outer panel,209.5 × 107.4,8.25 × 4.23,3 oz (1.2 mm),1,266
+key-holder,Left lining,70.2 × 107.4,2.76 × 4.23,2.5 oz (1 mm),1,98
+key-holder,"Center lining, key bar",70.2 × 107.4,2.76 × 4.23,2.5 oz (1 mm),1,98
+key-holder,Flap lining,22.9 × 107.4,0.9 × 4.23,2.5 oz (1 mm),1,70
+glasses-case,Front panel,190.4 × 61.6,7.5 × 2.43,4.5 oz (1.8 mm),1,83
+glasses-case,Back panel with flap,190.4 × 147.5,7.5 × 5.81,4.5 oz (1.8 mm),1,83
