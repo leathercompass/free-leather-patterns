@@ -27,6 +27,10 @@ Abre el generador del artículo, elige tu cincel y escribe tus medidas. El gener
 
 ## Artículos
 
+- [Glosario de marroquinería: los términos del cuero, explicados](es/articles/leather-glossary.md)
+- [Herrajes para marroquinería: qué medida elegir](es/articles/leather-hardware-sizes.md)
+- [Grosor del cuero: tabla de onzas a milímetros](es/articles/leather-thickness.md)
+- [Qué hilo usar para coser cuero a mano y cuánto necesitas](es/articles/leather-thread-calculator.md)
 - [Cómo imprimir patrones a tamaño real, en A4 o en carta](es/articles/print-pattern-to-scale.md)
 - [Tipos de billeteras de cuero y cómo elegir la tuya](es/articles/types-of-leather-wallets.md)
 - [Herramientas para trabajar cuero: qué necesitas para empezar](es/articles/leather-tools-for-beginners.md)
@@ -42,4 +46,4 @@ Si un número de aquí no coincide con el de la web, vale el de la web.
 
 Textos y datos de este repositorio: [CC BY 4.0](LICENSE). Menciona a LeatherCompass y enlaza a https://www.leathercompass.com.
 
-Actualizado: 2026-12-22
+Actualizado: 2026-12-23

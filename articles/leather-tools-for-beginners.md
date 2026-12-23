@@ -74,7 +74,7 @@ Make the edge beveler your next purchase: it trims the sharp corners off the edg
 
 Start with a project that has no hardware, and these tools can wait until the second one.
 
-Buy a setter that matches the type and size of the snaps; the size is in the pattern’s materials. The most common snaps are 10 mm and 12.5 mm, and the holes for them are 2.5 mm and 3 mm across.
+Buy a setter that matches the type and size of the snaps; the size is in the pattern’s materials. The most common snaps are 10 mm and 12.5 mm, and the holes for them are 2.5 mm and 3 mm across. For thicker leather, see [how to choose a snap size](https://www.leathercompass.com/en/guide/leather-hardware-sizes/#snaps).
 
 | Tool | What it does | When to buy |
 | --- | --- | --- |

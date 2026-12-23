@@ -27,6 +27,10 @@ Open the pattern maker for the project, pick your stitching iron and type your m
 
 ## Articles
 
+- [Leatherworking terms: a glossary in plain English](articles/leather-glossary.md)
+- [Leather hardware sizes: snaps, rivets, D-rings and zippers](articles/leather-hardware-sizes.md)
+- [Leather thickness chart: ounces to millimeters](articles/leather-thickness.md)
+- [Leather thread calculator: how much thread, what size and spacing](articles/leather-thread-calculator.md)
 - [How to print a PDF pattern to scale on A4 or Letter paper](articles/print-pattern-to-scale.md)
 - [Types of leather wallets and how to choose one](articles/types-of-leather-wallets.md)
 - [Leather tools for beginners: what a first project needs](articles/leather-tools-for-beginners.md)
@@ -42,4 +46,4 @@ If a number here differs from the website, the website is right.
 
 Text and data in this repository: [CC BY 4.0](LICENSE). Credit LeatherCompass and link to https://www.leathercompass.com.
 
-Updated: 2026-12-22
+Updated: 2026-12-23

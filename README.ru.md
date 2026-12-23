@@ -27,6 +27,10 @@
 
 ## Статьи
 
+- [Словарь кожевника: термины простыми словами](ru/articles/leather-glossary.md)
+- [Фурнитура для изделий из кожи: какой размер выбрать](ru/articles/leather-hardware-sizes.md)
+- [Толщина кожи для изделий: таблица и перевод унций в миллиметры](ru/articles/leather-thickness.md)
+- [Какой шаг пробойника выбрать и сколько нити нужно на шов](ru/articles/leather-thread-calculator.md)
 - [Как распечатать выкройку в натуральную величину](ru/articles/print-pattern-to-scale.md)
 - [Какие бывают кошельки из кожи: виды и названия](ru/articles/types-of-leather-wallets.md)
 - [Первые инструменты для первого изделия из кожи](ru/articles/leather-tools-for-beginners.md)
@@ -42,4 +46,4 @@
 
 Тексты и данные этого репозитория: [CC BY 4.0](LICENSE). Укажите LeatherCompass и дайте ссылку на https://www.leathercompass.com.
 
-Обновлено: 2026-12-22
+Обновлено: 2026-12-23

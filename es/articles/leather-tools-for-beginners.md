@@ -74,7 +74,7 @@ Tu siguiente compra puede ser el rebajador de cantos: quita las aristas antes de
 
 Empieza por un proyecto sin herrajes, y estas herramientas pueden esperar al segundo.
 
-Compra un colocador que corresponda al tipo y al tamaño del broche; el tamaño está en la lista de materiales. En los patrones se usan sobre todo broches de 10 mm y 12,5 mm, con agujeros de 2,5 mm y 3 mm.
+Compra un colocador que corresponda al tipo y al tamaño del broche; el tamaño está en la lista de materiales. En los patrones se usan sobre todo broches de 10 mm y 12,5 mm, con agujeros de 2,5 mm y 3 mm. Si tu cuero es más grueso, mira [cómo elegir la medida del broche](https://www.leathercompass.com/es/guide/leather-hardware-sizes/#snaps).
 
 | Herramienta | Para qué | Cuándo comprar |
 | --- | --- | --- |

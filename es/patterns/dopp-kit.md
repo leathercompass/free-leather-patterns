@@ -6,7 +6,7 @@
 
 ![Patrón de neceser de cuero](https://www.leathercompass.com/es/design/dopp-kit.png)
 
-Neceser terminado: 248,6 × 100 × 85 mm (9,79 × 3,94 × 3,35 in) por las costuras, 246,2 × 97,6 × 82,6 mm (9,69 × 3,84 × 3,25 in) por dentro. Piezas: 4, agujeros en todas las piezas: 590, hilo: 11,4 m, cuero: 12,57 dm² (1,35 pies²).
+Neceser terminado: 248,6 × 100 × 85 mm (9,79 × 3,94 × 3,35 in) por las costuras, 246,2 × 97,6 × 82,6 mm (9,69 × 3,84 × 3,25 in) por dentro. Piezas: 4, agujeros en todas las piezas: 590, hilo: 11,5 m, cuero: 12,57 dm² (1,35 pies²).
 
 | Pieza | Tamaño, mm | Tamaño, in | Grosor del cuero | Cortar | Agujeros |
 | --- | --- | --- | --- | --- | --- |

@@ -6,7 +6,7 @@
 
 ![Leather dopp kit pattern](https://www.leathercompass.com/en/design/dopp-kit.png)
 
-Finished dopp kit: 9.95 × 4 × 3.5 in (252.7 × 101.6 × 88.9 mm) along the stitch lines, 9.85 × 3.91 × 3.41 in (250.3 × 99.2 × 86.5 mm) inside. Pieces: 4, stitching holes across all pieces: 594, thread: 12.5 yd, leather: 1.42 sq ft (13.21 dm²).
+Finished dopp kit: 9.95 × 4 × 3.5 in (252.7 × 101.6 × 88.9 mm) along the stitch lines, 9.85 × 3.91 × 3.41 in (250.3 × 99.2 × 86.5 mm) inside. Pieces: 4, stitching holes across all pieces: 594, thread: 12.6 yd, leather: 1.42 sq ft (13.21 dm²).
 
 | Piece | Size, mm | Size, in | Leather thickness | Cut | Holes |
 | --- | --- | --- | --- | --- | --- |
