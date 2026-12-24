@@ -46,6 +46,32 @@ crossbody-bag,"Strap, long part","19.1 × 1,069.3",0.75 × 42.1,6 oz (2.4 mm),1,
 crossbody-bag,Keeper,10 × 59,0.39 × 2.32,3 oz (1.2 mm),2,4
 crossbody-bag,Zipper pull,10 × 77,0.39 × 3.03,2 oz (0.8 mm),1,30
 crossbody-bag,Inner pocket,175.1 × 104,6.89 × 4.1,3 oz (1.2 mm),1,104
+laptop-bag,Back panel,412.8 × 304.8,16.25 × 12,3.5 oz (1.4 mm),1,614
+laptop-bag,Front: top,412.8 × 113.3,16.25 × 4.46,3.5 oz (1.4 mm),1,310
+laptop-bag,Front: bottom,412.8 × 192.2,16.25 × 7.56,3.5 oz (1.4 mm),1,282
+laptop-bag,Zipper gusset strip,38.4 × 536.5,1.51 × 21.12,3.5 oz (1.4 mm),2,274
+laptop-bag,Lower gusset,82.6 × 841.3,3.25 × 33.12,3.5 oz (1.4 mm),1,502
+laptop-bag,D-ring tab,39.8 × 72,1.56 × 2.83,3.5 oz (1.4 mm),2,58
+laptop-bag,Charger pocket,210.5 × 126,8.29 × 4.96,3.5 oz (1.4 mm),1,110
+laptop-bag,Snap strap,35 × 170,1.38 × 6.69,3.5 oz (1.4 mm),1,22
+laptop-bag,Pocket back,412.8 × 207.6,16.25 × 8.17,2 oz (0.8 mm),1,402
+laptop-bag,Sleeve front,428.8 × 214,16.88 × 8.43,2 oz (0.8 mm),2,303
+laptop-bag,Sleeve back,378 × 257,14.88 × 10.12,2 oz (0.8 mm),1,240
+laptop-bag,Piping,16.8 × 676.9,0.66 × 26.65,1.5 oz (0.6 mm),4,0
+laptop-bag,"Strap, short part",31.8 × 368,1.25 × 14.49,7.6 oz (3 mm),1,100
+laptop-bag,"Strap, long part","31.8 × 1,107.4",1.25 × 43.6,7.6 oz (3 mm),1,48
+laptop-bag,Keeper,10 × 89,0.39 × 3.5,3.5 oz (1.4 mm),2,4
+laptop-bag,Zipper pull,10 × 77,0.39 × 3.03,2 oz (0.8 mm),1,26
+laptop-bag,Ring tab,31.8 × 110,1.25 × 4.33,3.5 oz (1.4 mm),4,64
+laptop-bag,Handle,31.8 × 455,1.25 × 17.91,7.6 oz (3 mm),2,96
+shoulder-bag,Back with flap,260.4 × 262,10.25 × 10.31,4 oz (1.6 mm),1,287
+shoulder-bag,Front,260.4 × 139.7,10.25 × 5.5,4 oz (1.6 mm),1,197
+shoulder-bag,Sides and bottom,71.5 × 501.9,2.82 × 19.76,4 oz (1.6 mm),1,298
+shoulder-bag,Inner pocket,151.3 × 83.7,5.96 × 3.3,4 oz (1.6 mm),1,90
+shoulder-bag,Magnet patch,26.3 × 26.3,1.03 × 1.03,2 oz (0.8 mm),4,24
+shoulder-bag,Short part of handle,19.1 × 271,0.75 × 10.67,6 oz (2.4 mm),1,48
+shoulder-bag,Long part of handle,19.1 × 518.8,0.75 × 20.43,6 oz (2.4 mm),1,0
+shoulder-bag,Keeper,10 × 61,0.39 × 2.4,4 oz (1.6 mm),2,4
 belt-bag,Body,367.6 × 398.3,14.47 × 15.68,4 oz (1.6 mm),1,771
 belt-bag,"Side piece, pair",117.7 × 160.7,4.64 × 6.33,4 oz (1.6 mm),2,104
 belt-bag,Pocket,239 × 129.5,9.41 × 5.1,2 oz (0.8 mm),1,201
@@ -54,6 +80,30 @@ belt-bag,Piping,16.8 × 237.1,0.66 × 9.33,1.5 oz (0.6 mm),2,0
 belt-bag,Strap,25.4 × 892,1 × 35.12,4.5 oz (1.8 mm),1,470
 belt-bag,Strap sleeve,42 × 88,1.65 × 3.46,4 oz (1.6 mm),2,0
 belt-bag,Zipper pull,10 × 77,0.39 × 3.03,2 oz (0.8 mm),2,26
+backpack,Front with sides,542.1 × 326.9,21.34 × 12.87,3.5 oz (1.4 mm),1,605
+backpack,Top,668.8 × 140.4,26.33 × 5.53,3.5 oz (1.4 mm),1,362
+backpack,Back,317.5 × 393.7,12.5 × 15.5,3.5 oz (1.4 mm),1,329
+backpack,Bottom,317.5 × 139.7,12.5 × 5.5,3.5 oz (1.4 mm),1,217
+backpack,Pocket face,241.3 × 171.5,9.5 × 6.75,3.5 oz (1.4 mm),1,199
+backpack,Pocket side strip,44.5 × 556,1.75 × 21.89,3.5 oz (1.4 mm),1,300
+backpack,Pocket top strip,241.3 × 22.7,9.5 × 0.89,3.5 oz (1.4 mm),1,122
+backpack,Strap,60.3 × 525.9,2.38 × 20.71,3.5 oz (1.4 mm),2,291
+backpack,Strap backing,60.3 × 525.9,2.38 × 20.71,2 oz (0.8 mm),2,291
+backpack,Strap padding,46.3 × 457.1,1.82 × 18,0.12 in (3 mm),2,0
+backpack,Strap loop,25 × 80,0.98 × 3.15,3.5 oz (1.4 mm),2,22
+backpack,Triangle,66.4 × 90,2.61 × 3.54,3.5 oz (1.4 mm),4,68
+backpack,Handle,22 × 256.6,0.87 × 10.1,3.5 oz (1.4 mm),2,126
+backpack,Zipper pull,10 × 77,0.39 × 3.03,2 oz (0.8 mm),3,26
+backpack,Laptop sleeve,317.5 × 230.4,12.5 × 9.07,2 oz (0.8 mm),1,194
+backpack,Wall pocket,317.5 × 158.8,12.5 × 6.25,2 oz (0.8 mm),1,158
+phone-bag,Back with flap,135 × 282.9,5.31 × 11.14,3.5 oz (1.4 mm),1,149
+phone-bag,Front,135 × 169,5.31 × 6.65,3.5 oz (1.4 mm),1,112
+phone-bag,Passport pocket,135 × 149,5.31 × 5.86,3.5 oz (1.4 mm),1,102
+phone-bag,Card pocket,103 × 63,4.06 × 2.48,3.5 oz (1.4 mm),1,53
+phone-bag,Stiff back plate,177 × 181,6.97 × 7.12,6.3 oz (2.5 mm),1,202
+phone-bag,"Strap, short part",12.7 × 368,0.5 × 14.49,5 oz (2 mm),1,60
+phone-bag,"Strap, long part","12.7 × 1,018.5",0.5 × 40.1,5 oz (2 mm),1,28
+phone-bag,Keeper,10 × 45,0.39 × 1.77,3.5 oz (1.4 mm),2,4
 dopp-kit,Dopp kit body,352 × 377.2,13.86 × 14.85,3 oz (1.2 mm),1,406
 dopp-kit,Handle,40.2 × 226,1.58 × 8.9,2 oz (0.8 mm),1,114
 dopp-kit,Finger loop,52.5 × 84,2.07 × 3.31,2 oz (0.8 mm),1,48
@@ -77,3 +127,7 @@ key-holder,"Center lining, key bar",70.2 × 107.4,2.76 × 4.23,2.5 oz (1 mm),1,9
 key-holder,Flap lining,22.9 × 107.4,0.9 × 4.23,2.5 oz (1 mm),1,70
 glasses-case,Front panel,190.4 × 61.6,7.5 × 2.43,4.5 oz (1.8 mm),1,83
 glasses-case,Back panel with flap,190.4 × 147.5,7.5 × 5.81,4.5 oz (1.8 mm),1,83
+luggage-tag,Front,67.7 × 115.1,2.66 × 4.53,4 oz (1.6 mm),1,72
+luggage-tag,Back,67.7 × 115.1,2.66 × 4.53,4 oz (1.6 mm),1,72
+luggage-tag,Strap,16 × 258.9,0.63 × 10.19,5 oz (2 mm),1,32
+luggage-tag,Keeper,8 × 52,0.31 × 2.05,4 oz (1.6 mm),1,4
