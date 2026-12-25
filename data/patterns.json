@@ -1,7 +1,7 @@
 {
   "source": "https://www.leathercompass.com",
   "license": "CC-BY-4.0",
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "patterns": [
     {
       "id": "card-holder",
@@ -2346,6 +2346,69 @@
           "Parameter": "Corner radius",
           "Range": "0–25 mm",
           "Default": "6 mm"
+        }
+      ]
+    },
+    {
+      "id": "keychain",
+      "name": "Leather keychain pattern",
+      "adjustable": true,
+      "url": "https://www.leathercompass.com/en/design/keychain/",
+      "pdf": {
+        "A4": "https://www.leathercompass.com/en/design/keychain-a4.pdf",
+        "Letter": "https://www.leathercompass.com/en/design/keychain-letter.pdf"
+      },
+      "default_result": "Finished keychain: 3.5 in of leather, 4.35 in overall. The pattern is one piece, 0.75 × 8.65 in (19.1 × 219.6 mm). Pieces: 1, leather: 0.04 sq ft (0.41 dm²).",
+      "pieces": [
+        {
+          "Piece": "Keychain",
+          "Size, mm": "19.1 × 219.6",
+          "Size, in": "0.75 × 8.65",
+          "Leather thickness": "5 oz (2 mm)",
+          "Cut": "1",
+          "Holes": "0"
+        }
+      ],
+      "parameters": [
+        {
+          "Parameter": "Width",
+          "Range": "12–30 mm",
+          "Default": "19.05 mm"
+        },
+        {
+          "Parameter": "Length",
+          "Range": "70–180 mm",
+          "Default": "88.9 mm"
+        },
+        {
+          "Parameter": "Tail",
+          "Range": "10–40 mm",
+          "Default": "19.05 mm"
+        },
+        {
+          "Parameter": "Teardrop: width",
+          "Range": "28–60 mm",
+          "Default": "38.1 mm"
+        },
+        {
+          "Parameter": "Teardrop: length",
+          "Range": "55–130 mm",
+          "Default": "82.55 mm"
+        },
+        {
+          "Parameter": "Iron spacing",
+          "Range": "2–5 mm",
+          "Default": "3.38 mm"
+        },
+        {
+          "Parameter": "Stitch margin",
+          "Range": "2–5 mm",
+          "Default": "3.18 mm"
+        },
+        {
+          "Parameter": "Leather thickness",
+          "Range": "1.2–4 mm",
+          "Default": "2 mm"
         }
       ]
     },

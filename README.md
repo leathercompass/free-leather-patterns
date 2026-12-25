@@ -22,6 +22,7 @@ The patterns are designed by [LeatherCompass](https://www.leathercompass.com/en/
 | [Leather pencil case and zipper pouch pattern](patterns/zipper-pouch.md) | [A4](https://www.leathercompass.com/en/design/zipper-pouch-a4.pdf) · [Letter](https://www.leathercompass.com/en/design/zipper-pouch-letter.pdf) | [Set your sizes](https://www.leathercompass.com/en/design/zipper-pouch/?utm_source=github&utm_medium=referral) |
 | [Leather passport cover pattern](patterns/passport-cover.md) | [A4](https://www.leathercompass.com/en/design/passport-cover-a4.pdf) · [Letter](https://www.leathercompass.com/en/design/passport-cover-letter.pdf) | [Set your sizes](https://www.leathercompass.com/en/design/passport-cover/?utm_source=github&utm_medium=referral) |
 | [Leather journal and notebook cover pattern](patterns/notebook-cover.md) | [A4](https://www.leathercompass.com/en/design/notebook-cover-a4.pdf) · [Letter](https://www.leathercompass.com/en/design/notebook-cover-letter.pdf) | [Set your sizes](https://www.leathercompass.com/en/design/notebook-cover/?utm_source=github&utm_medium=referral) |
+| [Leather keychain pattern](patterns/keychain.md) | [A4](https://www.leathercompass.com/en/design/keychain-a4.pdf) · [Letter](https://www.leathercompass.com/en/design/keychain-letter.pdf) | [Set your sizes](https://www.leathercompass.com/en/design/keychain/?utm_source=github&utm_medium=referral) |
 | [Leather key holder pattern](patterns/key-holder.md) | [A4](https://www.leathercompass.com/en/design/key-holder-a4.pdf) · [Letter](https://www.leathercompass.com/en/design/key-holder-letter.pdf) | [Set your sizes](https://www.leathercompass.com/en/design/key-holder/?utm_source=github&utm_medium=referral) |
 | [Leather glasses case pattern](patterns/glasses-case.md) | [A4](https://www.leathercompass.com/en/design/glasses-case-a4.pdf) · [Letter](https://www.leathercompass.com/en/design/glasses-case-letter.pdf) | [Set your sizes](https://www.leathercompass.com/en/design/glasses-case/?utm_source=github&utm_medium=referral) |
 | [Leather luggage tag pattern](patterns/luggage-tag.md) | [A4](https://www.leathercompass.com/en/design/luggage-tag-a4.pdf) · [Letter](https://www.leathercompass.com/en/design/luggage-tag-letter.pdf) | [Set your sizes](https://www.leathercompass.com/en/design/luggage-tag/?utm_source=github&utm_medium=referral) |
@@ -58,4 +59,4 @@ If a number here differs from the website, the website is right.
 
 Text and data in this repository: [CC BY 4.0](LICENSE). Credit LeatherCompass and link to https://www.leathercompass.com.
 
-Updated: 2026-12-24
+Updated: 2026-12-25

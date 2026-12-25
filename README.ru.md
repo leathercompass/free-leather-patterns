@@ -22,6 +22,7 @@
 | [Выкройка пенала из кожи, косметички и клатча на молнии](ru/patterns/zipper-pouch.md) | [A4](https://www.leathercompass.com/ru/design/zipper-pouch-a4.pdf) · [Letter](https://www.leathercompass.com/ru/design/zipper-pouch-letter.pdf) | [Задать размеры](https://www.leathercompass.com/ru/design/zipper-pouch/?utm_source=github&utm_medium=referral) |
 | [Выкройка обложки для паспорта из кожи](ru/patterns/passport-cover.md) | [A4](https://www.leathercompass.com/ru/design/passport-cover-a4.pdf) · [Letter](https://www.leathercompass.com/ru/design/passport-cover-letter.pdf) | [Задать размеры](https://www.leathercompass.com/ru/design/passport-cover/?utm_source=github&utm_medium=referral) |
 | [Выкройка обложки для блокнота и ежедневника из кожи](ru/patterns/notebook-cover.md) | [A4](https://www.leathercompass.com/ru/design/notebook-cover-a4.pdf) · [Letter](https://www.leathercompass.com/ru/design/notebook-cover-letter.pdf) | [Задать размеры](https://www.leathercompass.com/ru/design/notebook-cover/?utm_source=github&utm_medium=referral) |
+| [Выкройка брелока из кожи](ru/patterns/keychain.md) | [A4](https://www.leathercompass.com/ru/design/keychain-a4.pdf) · [Letter](https://www.leathercompass.com/ru/design/keychain-letter.pdf) | [Задать размеры](https://www.leathercompass.com/ru/design/keychain/?utm_source=github&utm_medium=referral) |
 | [Выкройка ключницы из кожи под свои ключи](ru/patterns/key-holder.md) | [A4](https://www.leathercompass.com/ru/design/key-holder-a4.pdf) · [Letter](https://www.leathercompass.com/ru/design/key-holder-letter.pdf) | [Задать размеры](https://www.leathercompass.com/ru/design/key-holder/?utm_source=github&utm_medium=referral) |
 | [Выкройка очечника из кожи под свои очки](ru/patterns/glasses-case.md) | [A4](https://www.leathercompass.com/ru/design/glasses-case-a4.pdf) · [Letter](https://www.leathercompass.com/ru/design/glasses-case-letter.pdf) | [Задать размеры](https://www.leathercompass.com/ru/design/glasses-case/?utm_source=github&utm_medium=referral) |
 | [Выкройка багажной бирки из кожи](ru/patterns/luggage-tag.md) | [A4](https://www.leathercompass.com/ru/design/luggage-tag-a4.pdf) · [Letter](https://www.leathercompass.com/ru/design/luggage-tag-letter.pdf) | [Задать размеры](https://www.leathercompass.com/ru/design/luggage-tag/?utm_source=github&utm_medium=referral) |
@@ -58,4 +59,4 @@
 
 Тексты и данные этого репозитория: [CC BY 4.0](LICENSE). Укажите LeatherCompass и дайте ссылку на https://www.leathercompass.com.
 
-Обновлено: 2026-12-24
+Обновлено: 2026-12-25

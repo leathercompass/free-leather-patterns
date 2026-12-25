@@ -22,6 +22,7 @@ Los patrones son de [LeatherCompass](https://www.leathercompass.com/es/?utm_sour
 | [Patrón de estuche de cuero con cremallera](es/patterns/zipper-pouch.md) | [A4](https://www.leathercompass.com/es/design/zipper-pouch-a4.pdf) · [Letter](https://www.leathercompass.com/es/design/zipper-pouch-letter.pdf) | [Pon tus medidas](https://www.leathercompass.com/es/design/zipper-pouch/?utm_source=github&utm_medium=referral) |
 | [Patrón de funda de pasaporte de cuero](es/patterns/passport-cover.md) | [A4](https://www.leathercompass.com/es/design/passport-cover-a4.pdf) · [Letter](https://www.leathercompass.com/es/design/passport-cover-letter.pdf) | [Pon tus medidas](https://www.leathercompass.com/es/design/passport-cover/?utm_source=github&utm_medium=referral) |
 | [Patrón de funda de cuero para libreta o cuaderno](es/patterns/notebook-cover.md) | [A4](https://www.leathercompass.com/es/design/notebook-cover-a4.pdf) · [Letter](https://www.leathercompass.com/es/design/notebook-cover-letter.pdf) | [Pon tus medidas](https://www.leathercompass.com/es/design/notebook-cover/?utm_source=github&utm_medium=referral) |
+| [Patrón de llavero de cuero](es/patterns/keychain.md) | [A4](https://www.leathercompass.com/es/design/keychain-a4.pdf) · [Letter](https://www.leathercompass.com/es/design/keychain-letter.pdf) | [Pon tus medidas](https://www.leathercompass.com/es/design/keychain/?utm_source=github&utm_medium=referral) |
 | [Patrón de llavero de cuero](es/patterns/key-holder.md) | [A4](https://www.leathercompass.com/es/design/key-holder-a4.pdf) · [Letter](https://www.leathercompass.com/es/design/key-holder-letter.pdf) | [Pon tus medidas](https://www.leathercompass.com/es/design/key-holder/?utm_source=github&utm_medium=referral) |
 | [Patrón de funda para gafas de cuero](es/patterns/glasses-case.md) | [A4](https://www.leathercompass.com/es/design/glasses-case-a4.pdf) · [Letter](https://www.leathercompass.com/es/design/glasses-case-letter.pdf) | [Pon tus medidas](https://www.leathercompass.com/es/design/glasses-case/?utm_source=github&utm_medium=referral) |
 | [Patrón de etiqueta de equipaje de cuero](es/patterns/luggage-tag.md) | [A4](https://www.leathercompass.com/es/design/luggage-tag-a4.pdf) · [Letter](https://www.leathercompass.com/es/design/luggage-tag-letter.pdf) | [Pon tus medidas](https://www.leathercompass.com/es/design/luggage-tag/?utm_source=github&utm_medium=referral) |
@@ -58,4 +59,4 @@ Si un número de aquí no coincide con el de la web, vale el de la web.
 
 Textos y datos de este repositorio: [CC BY 4.0](LICENSE). Menciona a LeatherCompass y enlaza a https://www.leathercompass.com.
 
-Actualizado: 2026-12-24
+Actualizado: 2026-12-25
