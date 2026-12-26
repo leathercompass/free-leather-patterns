@@ -6,7 +6,7 @@
 
 LeatherCompass · Published December 22, 2026
 
-You choose leather hardware in three ways. Snaps and rivets go by the thickness of the leather; D-rings, snap hooks and buckles, by the width of the strap; and zippers, by a number: the higher it is, the wider the teeth. A wallet usually takes a 10 or 12.5 mm snap and a #5 or #3 zipper; a bag strap attaches to D-rings of 15, 20 or 25 mm.
+You choose leather hardware in three ways. Snaps and rivets go by the thickness of the leather; D-rings, snap hooks and buckles, by the width of the strap; and zippers, by a number: the higher it is, the wider the teeth. A wallet usually takes a 10 or 12.5 mm snap and a #3 or #5 zipper; a bag strap attaches to D-rings of 15, 20 or 25 mm.
 
 A pattern is drawn around its hardware, so start with the sizes in its materials list. You will have to choose for yourself if your leather is thicker than the pattern calls for, or if the shop doesn’t carry that size.
 
@@ -14,7 +14,7 @@ A pattern is drawn around its hardware, so start with the sizes in its materials
 
 These are the sizes leather patterns call for most often.
 
-- Wallet or card holder: a 10 or 12.5 mm snap on the flap, a #5 or #3 zipper.
+- Wallet or card holder: a 10 or 12.5 mm snap on the flap, a #3 or #5 zipper.
 - Bag: a 12.5 or 15 mm snap or a 14 or 18 mm magnetic snap, a #5 zipper or a lighter #3, D-rings of 15, 20 or 25 mm, snap hooks of 15 or 20 mm, rivets with a cap of 8 or 10 mm.
 - Belt: a 38–40 mm buckle, the same width as the belt.
 

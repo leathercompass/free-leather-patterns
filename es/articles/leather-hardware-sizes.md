@@ -6,7 +6,7 @@
 
 LeatherCompass · Publicado el 22 de diciembre de 2026
 
-Los herrajes para marroquinería se eligen de tres maneras. Los broches y los remaches, según el grosor del cuero; las anillas en D, los mosquetones y las hebillas, según el ancho de la correa; y las cremalleras (cierres, en buena parte de Latinoamérica), por su número: cuanto más alto, más anchos son los dientes. Una billetera suele llevar un broche de 10 o 12,5 mm y una cremallera del n.º 5 o del n.º 3; la correa de un bolso se sujeta a anillas de 15, 20 o 25 mm.
+Los herrajes para marroquinería se eligen de tres maneras. Los broches y los remaches, según el grosor del cuero; las anillas en D, los mosquetones y las hebillas, según el ancho de la correa; y las cremalleras (cierres, en buena parte de Latinoamérica), por su número: cuanto más alto, más anchos son los dientes. Una billetera suele llevar un broche de 10 o 12,5 mm y una cremallera del n.º 3 o del n.º 5; la correa de un bolso se sujeta a anillas de 15, 20 o 25 mm.
 
 Cada patrón está dibujado para unos herrajes concretos, así que empieza por las medidas de su lista de materiales. Te tocará elegir a ti si tu cuero es más grueso de lo que pide el patrón o si en la tienda no tienen esa medida.
 
@@ -14,7 +14,7 @@ Cada patrón está dibujado para unos herrajes concretos, así que empieza por l
 
 Estas son las medidas que más piden los patrones de cuero.
 
-- Billetera o tarjetero: broche de 10 o 12,5 mm en la solapa, cremallera del n.º 5 o del n.º 3.
+- Billetera o tarjetero: broche de 10 o 12,5 mm en la solapa, cremallera del n.º 3 o del n.º 5.
 - Bolso: broche de 12,5 o 15 mm o broche magnético de 14 o 18 mm, cremallera del n.º 5 o una más ligera, del n.º 3, anillas en D de 15, 20 o 25 mm, mosquetones de 15 o 20 mm y remaches con cabeza de 8 o 10 mm.
 - Cinturón: hebilla de 38–40 mm, del mismo ancho que el cinturón.
 

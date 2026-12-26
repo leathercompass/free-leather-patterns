@@ -59,4 +59,4 @@ Si un número de aquí no coincide con el de la web, vale el de la web.
 
 Textos y datos de este repositorio: [CC BY 4.0](LICENSE). Menciona a LeatherCompass y enlaza a https://www.leathercompass.com.
 
-Actualizado: 2026-12-25
+Actualizado: 2026-12-26

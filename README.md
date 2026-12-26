@@ -59,4 +59,4 @@ If a number here differs from the website, the website is right.
 
 Text and data in this repository: [CC BY 4.0](LICENSE). Credit LeatherCompass and link to https://www.leathercompass.com.
 
-Updated: 2026-12-25
+Updated: 2026-12-26
