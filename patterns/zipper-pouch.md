@@ -6,7 +6,7 @@
 
 ![Free leather pencil case and zipper pouch pattern (PDF)](https://www.leathercompass.com/en/design/zipper-pouch.png)
 
-Finished pouch: 8.66 × 3.53 in. It takes a flat item up to 7.8 × 2.8 in when it is 0.39 in thick, or up to 7.32 × 2.44 in at 0.98 in thick. Pieces: 5, leather: 0.58 sq ft.
+Finished pouch: 8.66 × 3.54 in. It takes a flat item up to 7.8 × 2.8 in when it is 0.39 in thick, or up to 7.32 × 2.44 in at 0.98 in thick. Pieces: 5, leather: 0.58 sq ft.
 
 | Piece | Size, in | Leather thickness | Cut |
 | --- | --- | --- | --- |

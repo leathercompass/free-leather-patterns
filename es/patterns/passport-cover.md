@@ -6,13 +6,13 @@
 
 ![Patrón gratis (PDF) de funda de pasaporte de cuero](https://www.leathercompass.com/es/design/passport-cover.png)
 
-Funda de pasaporte terminada: 229 × 149 mm abierta y 109 × 149 mm cerrada, pasaportes: 2, ranuras para tarjetas: 3. Piezas: 5, cuero: 7,48 dm².
+Funda de pasaporte terminada: 229 × 149 mm abierta y 109 × 149 mm cerrada, pasaportes: 2, ranuras para tarjetas: 3. Piezas: 5, cuero: 7,51 dm².
 
 | Pieza | Tamaño, mm | Grosor del cuero | Cortar |
 | --- | --- | --- | --- |
 | Pieza exterior | 229 × 149 | 1,2 mm | 1 |
 | Bolsillo izquierdo del pasaporte | 87 × 149 | 1 mm | 1 |
-| Bolsillo izquierdo de dos ranuras | 76 × 149 | 0,8 mm | 1 |
+| Bolsillo izquierdo de dos ranuras | 77 × 149 | 0,8 mm | 1 |
 | Bolsillo derecho del pasaporte | 87 × 149 | 1 mm | 1 |
 | Ranura derecha | 56 × 100 | 0,8 mm | 1 |
 

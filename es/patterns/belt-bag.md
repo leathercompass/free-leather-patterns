@@ -6,7 +6,7 @@
 
 ![Patrón gratis (PDF) de riñonera de cuero](https://www.leathercompass.com/es/design/belt-bag.png)
 
-Riñonera terminada, ancho × alto × fondo: 360 × 180 × 50 mm; capacidad de 1,9 l, contorno de 900 mm a 1100 mm con el bolso incluido. Piezas: 13, cuero: 21,05 dm².
+Riñonera terminada, ancho × alto × fondo: 360 × 180 × 50 mm; capacidad de 1,9 l, contorno de 900 mm a 1100 mm con el bolso incluido. Piezas: 13, cuero: 21,08 dm².
 
 | Pieza | Tamaño, mm | Grosor del cuero | Cortar |
 | --- | --- | --- | --- |

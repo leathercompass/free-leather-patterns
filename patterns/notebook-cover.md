@@ -6,13 +6,13 @@
 
 ![Free leather journal and notebook cover pattern (PDF)](https://www.leathercompass.com/en/design/notebook-cover.png)
 
-Finished cover for a 5.83 × 8.27 × 0.59 in notebook: 13.06 × 9.06 in open, spine 0.69 in, flaps 3 in wide. Pieces: 4, leather: 1.21 sq ft.
+Finished cover for a 5.83 × 8.27 × 0.59 in notebook: 13.02 × 9.01 in open, spine 0.69 in, flaps 2.98 in wide. Pieces: 4, leather: 1.2 sq ft.
 
 | Piece | Size, in | Leather thickness | Cut |
 | --- | --- | --- | --- |
-| Outer panel | 13.06 × 9.06 | 4 oz | 1 |
-| Left flap | 3.01 × 9.06 | 3 oz | 1 |
-| Right flap | 3.01 × 9.06 | 3 oz | 1 |
+| Outer panel | 13.02 × 9.01 | 4 oz | 1 |
+| Left flap | 2.98 × 9.01 | 3 oz | 1 |
+| Right flap | 2.98 × 9.01 | 3 oz | 1 |
 | Pen loop | 2.1 × 0.8 | 3 oz | 1 |
 
 ![Free leather journal and notebook cover pattern (PDF): PDF](https://www.leathercompass.com/en/design/notebook-cover-pattern.png)

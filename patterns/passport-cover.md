@@ -6,14 +6,14 @@
 
 ![Free leather passport cover pattern (PDF)](https://www.leathercompass.com/en/design/passport-cover.png)
 
-Finished passport cover: 9.01 × 5.86 in open and 4.3 × 5.86 in closed, passports: 2, card slots: 3. Pieces: 5, leather: 0.81 sq ft.
+Finished passport cover: 9.03 × 5.87 in open and 4.31 × 5.87 in closed, passports: 2, card slots: 3. Pieces: 5, leather: 0.81 sq ft.
 
 | Piece | Size, in | Leather thickness | Cut |
 | --- | --- | --- | --- |
-| Outer panel | 9.01 × 5.86 | 3 oz | 1 |
-| Left passport pocket | 3.43 × 5.86 | 2.5 oz | 1 |
-| Left two-slot pocket | 3.01 × 5.86 | 2 oz | 1 |
-| Right passport pocket | 3.43 × 5.86 | 2.5 oz | 1 |
+| Outer panel | 9.03 × 5.87 | 3 oz | 1 |
+| Left passport pocket | 3.43 × 5.87 | 2.5 oz | 1 |
+| Left two-slot pocket | 3.01 × 5.87 | 2 oz | 1 |
+| Right passport pocket | 3.43 × 5.87 | 2.5 oz | 1 |
 | Right card slot | 2.2 × 3.93 | 2 oz | 1 |
 
 ![Free leather passport cover pattern (PDF): PDF](https://www.leathercompass.com/en/design/passport-cover-pattern.png)

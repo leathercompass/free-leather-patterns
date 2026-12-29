@@ -1,14 +1,14 @@
 pattern,Piece,"Size, in",Leather thickness,Cut
-card-holder,Back panel,4.17 × 3.18,2.5 oz,1
-card-holder,Front panel,4.17 × 3.18,2.5 oz,1
+card-holder,Back panel,4.17 × 3.29,2.5 oz,1
+card-holder,Front panel,4.17 × 3.29,2.5 oz,1
 card-holder,Front slot 1,4.17 × 1.77,2 oz,1
 card-holder,Front slot 2,4.17 × 1.89,2 oz,1
 card-holder,Back slot 1,4.17 × 1.77,2 oz,1
 card-holder,Back slot 2,4.17 × 1.89,2 oz,1
-bifold,Outer panel,9.51 × 3.71,3 oz,1
-bifold,Bill pocket wall,9.01 × 3.71,2.5 oz,1
-bifold,Left lining,4.09 × 3.71,2.5 oz,1
-bifold,Right lining,4.09 × 3.71,2.5 oz,1
+bifold,Outer panel,9.51 × 3.74,3 oz,1
+bifold,Bill pocket wall,9.01 × 3.74,2.5 oz,1
+bifold,Left lining,4.09 × 3.74,2.5 oz,1
+bifold,Right lining,4.09 × 3.74,2.5 oz,1
 bifold,Left slot 1,4.09 × 1.82,2 oz,1
 bifold,Left slot 2,4.09 × 1.82,2 oz,1
 bifold,Left slot 3,4.09 × 1.95,2 oz,1
@@ -97,29 +97,29 @@ backpack,Zipper pull,0.39 × 3.03,2 oz,3
 backpack,Laptop sleeve,12.5 × 9.07,2 oz,1
 backpack,Wall pocket,12.5 × 6.25,2 oz,1
 phone-bag,Back with flap,5.31 × 11.14,3.5 oz,1
-phone-bag,Front,5.31 × 6.65,3.5 oz,1
-phone-bag,Passport pocket,5.31 × 5.86,3.5 oz,1
+phone-bag,Front,5.31 × 6.66,3.5 oz,1
+phone-bag,Passport pocket,5.31 × 5.87,3.5 oz,1
 phone-bag,Card pocket,4.06 × 2.48,3.5 oz,1
-phone-bag,Stiff back plate,6.97 × 7.12,6.3 oz,1
+phone-bag,Stiff back plate,6.97 × 7.13,6.3 oz,1
 phone-bag,"Strap, short part",0.5 × 14.49,5 oz,1
 phone-bag,"Strap, long part",0.5 × 40.1,5 oz,1
 phone-bag,Keeper,0.39 × 1.77,3.5 oz,2
 dopp-kit,Dopp kit body,13.86 × 14.85,3 oz,1
 dopp-kit,Handle,1.58 × 8.9,2 oz,1
-dopp-kit,Finger loop,2.07 × 3.31,2 oz,1
+dopp-kit,Finger loop,2 × 3.31,2 oz,1
 dopp-kit,Zipper pull,0.39 × 3.03,3 oz,1
 zipper-pouch,Panel,8.66 × 3.85,3 oz,2
 zipper-pouch,D-ring tab,1.08 × 1.42,2 oz,1
 zipper-pouch,Wrist strap,1.08 × 13.46,2 oz,1
 zipper-pouch,Zipper pull,0.39 × 3.03,3 oz,1
-passport-cover,Outer panel,9.01 × 5.86,3 oz,1
-passport-cover,Left passport pocket,3.43 × 5.86,2.5 oz,1
-passport-cover,Left two-slot pocket,3.01 × 5.86,2 oz,1
-passport-cover,Right passport pocket,3.43 × 5.86,2.5 oz,1
+passport-cover,Outer panel,9.03 × 5.87,3 oz,1
+passport-cover,Left passport pocket,3.43 × 5.87,2.5 oz,1
+passport-cover,Left two-slot pocket,3.01 × 5.87,2 oz,1
+passport-cover,Right passport pocket,3.43 × 5.87,2.5 oz,1
 passport-cover,Right card slot,2.2 × 3.93,2 oz,1
-notebook-cover,Outer panel,13.06 × 9.06,4 oz,1
-notebook-cover,Left flap,3.01 × 9.06,3 oz,1
-notebook-cover,Right flap,3.01 × 9.06,3 oz,1
+notebook-cover,Outer panel,13.02 × 9.01,4 oz,1
+notebook-cover,Left flap,2.98 × 9.01,3 oz,1
+notebook-cover,Right flap,2.98 × 9.01,3 oz,1
 notebook-cover,Pen loop,2.1 × 0.8,3 oz,1
 keychain,Keychain,0.75 × 8.65,5 oz,1
 key-holder,Outer panel,8.25 × 4.23,3 oz,1

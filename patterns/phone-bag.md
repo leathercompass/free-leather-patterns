@@ -6,15 +6,15 @@
 
 ![Free leather phone bag pattern (PDF)](https://www.leathercompass.com/en/design/phone-bag.png)
 
-Finished bag, width × height: 5.31 × 7.12 in, about 1.1 in thick when full. It holds a phone up to 3.23 × 6.61 × 0.47 in and a passport of 3.46 × 4.92 × 0.2 in. Pieces: 9, leather: 1.41 sq ft.
+Finished bag, width × height: 5.31 × 7.13 in, about 1.1 in thick when full. It holds a phone up to 3.23 × 6.61 × 0.47 in and a passport of 3.46 × 4.92 × 0.2 in. Pieces: 9, leather: 1.41 sq ft.
 
 | Piece | Size, in | Leather thickness | Cut |
 | --- | --- | --- | --- |
 | Back with flap | 5.31 × 11.14 | 3.5 oz | 1 |
-| Front | 5.31 × 6.65 | 3.5 oz | 1 |
-| Passport pocket | 5.31 × 5.86 | 3.5 oz | 1 |
+| Front | 5.31 × 6.66 | 3.5 oz | 1 |
+| Passport pocket | 5.31 × 5.87 | 3.5 oz | 1 |
 | Card pocket | 4.06 × 2.48 | 3.5 oz | 1 |
-| Stiff back plate | 6.97 × 7.12 | 6.3 oz | 1 |
+| Stiff back plate | 6.97 × 7.13 | 6.3 oz | 1 |
 | Strap, short part | 0.5 × 14.49 | 5 oz | 1 |
 | Strap, long part | 0.5 × 40.1 | 5 oz | 1 |
 | Keeper | 0.39 × 1.77 | 3.5 oz | 2 |

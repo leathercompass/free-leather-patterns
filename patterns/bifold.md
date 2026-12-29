@@ -6,14 +6,14 @@
 
 ![Free leather bifold wallet pattern (PDF)](https://www.leathercompass.com/en/design/bifold.png)
 
-Finished bifold wallet: 9.26 × 3.58 in open and 4.31 × 3.58 in folded, card slots: 6, plus a full-length bill compartment. Pieces: 10, leather: 0.87 sq ft.
+Finished bifold wallet: 9.26 × 3.62 in open and 4.31 × 3.62 in folded, card slots: 6, plus a full-length bill compartment. Pieces: 10, leather: 0.88 sq ft.
 
 | Piece | Size, in | Leather thickness | Cut |
 | --- | --- | --- | --- |
-| Outer panel | 9.51 × 3.71 | 3 oz | 1 |
-| Bill pocket wall | 9.01 × 3.71 | 2.5 oz | 1 |
-| Left lining | 4.09 × 3.71 | 2.5 oz | 1 |
-| Right lining | 4.09 × 3.71 | 2.5 oz | 1 |
+| Outer panel | 9.51 × 3.74 | 3 oz | 1 |
+| Bill pocket wall | 9.01 × 3.74 | 2.5 oz | 1 |
+| Left lining | 4.09 × 3.74 | 2.5 oz | 1 |
+| Right lining | 4.09 × 3.74 | 2.5 oz | 1 |
 | Left slot 1 | 4.09 × 1.82 | 2 oz | 1 |
 | Left slot 2 | 4.09 × 1.82 | 2 oz | 1 |
 | Left slot 3 | 4.09 × 1.95 | 2 oz | 1 |

@@ -6,13 +6,13 @@
 
 ![Patrón gratis (PDF) de funda de cuero para libreta o cuaderno](https://www.leathercompass.com/es/design/notebook-cover.png)
 
-Funda terminada para una libreta de 148 × 210 × 15 mm: 332 × 230 mm abierta, lomo de 18 mm, solapas de 76 mm. Piezas: 4, cuero: 11,25 dm².
+Funda terminada para una libreta de 148 × 210 × 15 mm: 331 × 229 mm abierta, lomo de 18 mm, solapas de 76 mm. Piezas: 4, cuero: 11,14 dm².
 
 | Pieza | Tamaño, mm | Grosor del cuero | Cortar |
 | --- | --- | --- | --- |
-| Pieza exterior | 332 × 230 | 1,6 mm | 1 |
-| Solapa izquierda | 76 × 230 | 1,2 mm | 1 |
-| Solapa derecha | 76 × 230 | 1,2 mm | 1 |
+| Pieza exterior | 331 × 229 | 1,6 mm | 1 |
+| Solapa izquierda | 76 × 229 | 1,2 mm | 1 |
+| Solapa derecha | 76 × 229 | 1,2 mm | 1 |
 | Portabolígrafos | 53 × 20 | 1,2 mm | 1 |
 
 ![Patrón gratis (PDF) de funda de cuero para libreta o cuaderno: PDF](https://www.leathercompass.com/es/design/notebook-cover-pattern.png)

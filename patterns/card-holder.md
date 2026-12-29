@@ -6,12 +6,12 @@
 
 ![Free leather card holder pattern (PDF)](https://www.leathercompass.com/en/design/card-holder.png)
 
-Finished card holder: 3.92 × 3.05 in, card slots: 4, plus a bill compartment between the panels. Pieces: 6, leather: 0.35 sq ft.
+Finished card holder: 3.92 × 3.16 in, card slots: 4, plus a bill compartment between the panels. Pieces: 6, leather: 0.36 sq ft.
 
 | Piece | Size, in | Leather thickness | Cut |
 | --- | --- | --- | --- |
-| Back panel | 4.17 × 3.18 | 2.5 oz | 1 |
-| Front panel | 4.17 × 3.18 | 2.5 oz | 1 |
+| Back panel | 4.17 × 3.29 | 2.5 oz | 1 |
+| Front panel | 4.17 × 3.29 | 2.5 oz | 1 |
 | Front slot 1 | 4.17 × 1.77 | 2 oz | 1 |
 | Front slot 2 | 4.17 × 1.89 | 2 oz | 1 |
 | Back slot 1 | 4.17 × 1.77 | 2 oz | 1 |

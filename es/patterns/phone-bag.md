@@ -6,7 +6,7 @@
 
 ![Patrón gratis (PDF) de bolso para móvil de cuero](https://www.leathercompass.com/es/design/phone-bag.png)
 
-Bolso terminado, ancho × alto: 135 × 181 mm, con unos 28 mm de grosor lleno. Caben un móvil de hasta 82 × 168 × 12 mm y un pasaporte de 88 × 125 × 5 mm. Piezas: 9, cuero: 12,97 dm².
+Bolso terminado, ancho × alto: 135 × 181 mm, con unos 28 mm de grosor lleno. Caben un móvil de hasta 82 × 168 × 12 mm y un pasaporte de 88 × 125 × 5 mm. Piezas: 9, cuero: 12,98 dm².
 
 | Pieza | Tamaño, mm | Grosor del cuero | Cortar |
 | --- | --- | --- | --- |

@@ -6,12 +6,12 @@
 
 ![Patrón gratis (PDF) de tarjetero de cuero](https://www.leathercompass.com/es/design/card-holder.png)
 
-Tarjetero terminado: 100 × 78 mm, ranuras para tarjetas: 4 y un compartimento para billetes entre los paneles. Piezas: 6, cuero: 3,37 dm².
+Tarjetero terminado: 100 × 80 mm, ranuras para tarjetas: 4 y un compartimento para billetes entre los paneles. Piezas: 6, cuero: 3,43 dm².
 
 | Pieza | Tamaño, mm | Grosor del cuero | Cortar |
 | --- | --- | --- | --- |
-| Panel trasero | 108 × 82 | 1 mm | 1 |
-| Panel delantero | 108 × 82 | 1 mm | 1 |
+| Panel trasero | 108 × 84 | 1 mm | 1 |
+| Panel delantero | 108 × 84 | 1 mm | 1 |
 | Ranura delantera 1 | 108 × 45 | 0,8 mm | 1 |
 | Ranura delantera 2 | 108 × 49 | 0,8 mm | 1 |
 | Ranura trasera 1 | 108 × 45 | 0,8 mm | 1 |

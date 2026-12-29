@@ -12,7 +12,7 @@ Finished dopp kit: 9.95 × 4 × 3.5 in along the stitch lines, 9.85 × 3.91 × 3
 | --- | --- | --- | --- |
 | Dopp kit body | 13.86 × 14.85 | 3 oz | 1 |
 | Handle | 1.58 × 8.9 | 2 oz | 1 |
-| Finger loop | 2.07 × 3.31 | 2 oz | 1 |
+| Finger loop | 2 × 3.31 | 2 oz | 1 |
 | Zipper pull | 0.39 × 3.03 | 3 oz | 1 |
 
 ![Free leather dopp kit pattern (PDF): PDF](https://www.leathercompass.com/en/design/dopp-kit-pattern.png)
