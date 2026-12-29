@@ -1,10 +1,10 @@
-# Leather passport cover pattern
+# Free leather passport cover pattern (PDF)
 
 **English** · [Español](../es/patterns/passport-cover.md) · [Русский](../ru/patterns/passport-cover.md)
 
 [Change the sizes](https://www.leathercompass.com/en/design/passport-cover/?utm_source=github&utm_medium=referral) · PDF: [A4](https://www.leathercompass.com/en/design/passport-cover-a4.pdf) · [Letter](https://www.leathercompass.com/en/design/passport-cover-letter.pdf)
 
-![Leather passport cover pattern](https://www.leathercompass.com/en/design/passport-cover.png)
+![Free leather passport cover pattern (PDF)](https://www.leathercompass.com/en/design/passport-cover.png)
 
 Finished passport cover: 9.01 × 5.86 in (228.8 × 148.9 mm) open and 4.3 × 5.86 in (109.2 × 148.9 mm) closed, passports: 2, card slots: 3. Pieces: 5, stitching holes across all pieces: 608, thread: 4.9 yd, leather: 0.81 sq ft (7.48 dm²).
 
@@ -16,7 +16,7 @@ Finished passport cover: 9.01 × 5.86 in (228.8 × 148.9 mm) open and 4.3 × 5.8
 | Right passport pocket | 87 × 148.9 | 3.43 × 5.86 | 2.5 oz (1 mm) | 1 | 142 |
 | Right card slot | 56 × 99.8 | 2.2 × 3.93 | 2 oz (0.8 mm) | 1 | 57 |
 
-![Leather passport cover pattern: PDF](https://www.leathercompass.com/en/design/passport-cover-pattern.png)
+![Free leather passport cover pattern (PDF): PDF](https://www.leathercompass.com/en/design/passport-cover-pattern.png)
 
 ## Parameters
 

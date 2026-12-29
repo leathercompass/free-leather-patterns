@@ -1,10 +1,10 @@
-# Patrón de tarjetero de cuero
+# Patrón gratis (PDF) de tarjetero de cuero
 
 [English](../../patterns/card-holder.md) · **Español** · [Русский](../../ru/patterns/card-holder.md)
 
 [Cambiar las medidas](https://www.leathercompass.com/es/design/card-holder/?utm_source=github&utm_medium=referral) · PDF: [A4](https://www.leathercompass.com/es/design/card-holder-a4.pdf) · [Letter](https://www.leathercompass.com/es/design/card-holder-letter.pdf)
 
-![Patrón de tarjetero de cuero](https://www.leathercompass.com/es/design/card-holder.png)
+![Patrón gratis (PDF) de tarjetero de cuero](https://www.leathercompass.com/es/design/card-holder.png)
 
 Tarjetero terminado: 99,6 × 77,5 mm (3,92 × 3,05 in), ranuras para tarjetas: 4 y un compartimento para billetes entre los paneles. Piezas: 6, agujeros en todas las piezas: 356, hilo: 3,3 m, cuero: 2,98 dm² (0,32 pies²).
 
@@ -17,7 +17,7 @@ Tarjetero terminado: 99,6 × 77,5 mm (3,92 × 3,05 in), ranuras para tarjetas: 4
 | Ranura trasera 1 | 99,6 × 44,9 | 3,92 × 1,77 | 0,8 mm (2 oz) | 1 | 33 |
 | Ranura trasera 2 | 99,6 × 44,9 | 3,92 × 1,77 | 0,8 mm (2 oz) | 1 | 51 |
 
-![Patrón de tarjetero de cuero: PDF](https://www.leathercompass.com/es/design/card-holder-pattern.png)
+![Patrón gratis (PDF) de tarjetero de cuero: PDF](https://www.leathercompass.com/es/design/card-holder-pattern.png)
 
 ## Parámetros
 

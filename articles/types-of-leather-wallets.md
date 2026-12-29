@@ -4,7 +4,7 @@
 
 [Read on LeatherCompass](https://www.leathercompass.com/en/guide/types-of-leather-wallets/?utm_source=github&utm_medium=referral)
 
-LeatherCompass · Published December 22, 2026
+LeatherCompass · Published December 22, 2026 · Updated December 29, 2026
 
 The main types of leather wallets are the bifold, the trifold, the long wallet and the slim front pocket wallet. A bifold folds in half, a trifold folds twice, a long wallet keeps bills flat, and a front pocket wallet carries a few cards and some folded cash. Vertical and trucker wallets are versions of these, and a coin purse is a separate little pouch for change.
 
@@ -34,6 +34,7 @@ For a first wallet without snaps, [a basic set of tools](https://www.leathercomp
 ## Sources
 
 - [Von Baer: Types of Wallets](https://vonbaer.com/blogs/blog/types-of-wallets) — how a bifold, a long wallet and a money clip are built and where each is carried
+- [Von Baer: What Is a Long Wallet Called](https://vonbaer.com/blogs/blog/what-is-a-long-wallet-called) — other names for a long wallet
 - [Von Baer: Bifold vs Trifold Wallets](https://vonbaer.com/blogs/blog/bifold-vs-trifold-wallets) — why a trifold is narrower but thicker
 - [IgnisCraft: Vertical vs Horizontal Bifold Wallet](https://igniscraft.com/vertical-vs-horizontal-bifold-wallet/) — which pockets suit a vertical wallet and how bills fit in it
 - [Fox Creek Leather: Trucker Wallet, Biker Wallet](https://www.foxcreekleather.com/blog/trucker-wallet-biker-wallet-a-riders-guide/) — two snaps, a chain and its attachment on a trucker wallet

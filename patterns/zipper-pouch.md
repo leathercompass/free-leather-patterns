@@ -1,10 +1,10 @@
-# Leather pencil case and zipper pouch pattern
+# Free leather pencil case and zipper pouch pattern (PDF)
 
 **English** · [Español](../es/patterns/zipper-pouch.md) · [Русский](../ru/patterns/zipper-pouch.md)
 
 [Change the sizes](https://www.leathercompass.com/en/design/zipper-pouch/?utm_source=github&utm_medium=referral) · PDF: [A4](https://www.leathercompass.com/en/design/zipper-pouch-a4.pdf) · [Letter](https://www.leathercompass.com/en/design/zipper-pouch-letter.pdf)
 
-![Leather pencil case and zipper pouch pattern](https://www.leathercompass.com/en/design/zipper-pouch.png)
+![Free leather pencil case and zipper pouch pattern (PDF)](https://www.leathercompass.com/en/design/zipper-pouch.png)
 
 Finished pouch: 8.66 × 3.53 in (220 × 89.7 mm). It takes a flat item up to 7.8 × 2.8 in when it is 0.39 in thick, or up to 7.32 × 2.44 in at 0.98 in thick. Pieces: 5, stitching holes across all pieces: 502, thread: 9.2 yd, leather: 0.58 sq ft (5.38 dm²).
 
@@ -15,7 +15,7 @@ Finished pouch: 8.66 × 3.53 in (220 × 89.7 mm). It takes a flat item up to 7.8
 | Wrist strap | 27.3 × 342 | 1.08 × 13.46 | 2 oz (0.8 mm) | 1 | 168 |
 | Zipper pull | 10 × 77 | 0.39 × 3.03 | 3 oz (1.2 mm) | 1 | 26 |
 
-![Leather pencil case and zipper pouch pattern: PDF](https://www.leathercompass.com/en/design/zipper-pouch-pattern.png)
+![Free leather pencil case and zipper pouch pattern (PDF): PDF](https://www.leathercompass.com/en/design/zipper-pouch-pattern.png)
 
 ## Parameters
 

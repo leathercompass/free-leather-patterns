@@ -1,10 +1,10 @@
-# Patrón de bolso tote de cuero
+# Patrón gratis (PDF) de bolso tote de cuero
 
 [English](../../patterns/tote-bag.md) · **Español** · [Русский](../../ru/patterns/tote-bag.md)
 
 [Cambiar las medidas](https://www.leathercompass.com/es/design/tote-bag/?utm_source=github&utm_medium=referral) · PDF: [A4](https://www.leathercompass.com/es/design/tote-bag-a4.pdf) · [Letter](https://www.leathercompass.com/es/design/tote-bag-letter.pdf)
 
-![Patrón de bolso tote de cuero](https://www.leathercompass.com/es/design/tote-bag.png)
+![Patrón gratis (PDF) de bolso tote de cuero](https://www.leathercompass.com/es/design/tote-bag.png)
 
 Bolso tote terminado, ancho × alto × fondo: 300 × 260 × 80 mm (11,81 × 10,24 × 3,15 in); capacidad de 6,2 l. Piezas: 5, agujeros en todas las piezas: 1052, hilo: 14,8 m, cuero: 28,89 dm² (3,11 pies²).
 
@@ -14,7 +14,7 @@ Bolso tote terminado, ancho × alto × fondo: 300 × 260 × 80 mm (11,81 × 10,2
 | Panel | 392 × 231 | 15,43 × 9,09 | 1,8 mm (4,5 oz) | 2 | 324 |
 | Asa | 20 × 680 | 0,79 × 26,77 | 2 mm (5 oz) | 2 | 36 |
 
-![Patrón de bolso tote de cuero: PDF](https://www.leathercompass.com/es/design/tote-bag-pattern.png)
+![Patrón gratis (PDF) de bolso tote de cuero: PDF](https://www.leathercompass.com/es/design/tote-bag-pattern.png)
 
 ## Parámetros
 

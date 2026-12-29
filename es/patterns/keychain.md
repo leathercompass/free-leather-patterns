@@ -1,10 +1,10 @@
-# Patrón de llavero de cuero
+# Patrón gratis (PDF) de llavero de cuero
 
 [English](../../patterns/keychain.md) · **Español** · [Русский](../../ru/patterns/keychain.md)
 
 [Cambiar las medidas](https://www.leathercompass.com/es/design/keychain/?utm_source=github&utm_medium=referral) · PDF: [A4](https://www.leathercompass.com/es/design/keychain-a4.pdf) · [Letter](https://www.leathercompass.com/es/design/keychain-letter.pdf)
 
-![Patrón de llavero de cuero](https://www.leathercompass.com/es/design/keychain.png)
+![Patrón gratis (PDF) de llavero de cuero](https://www.leathercompass.com/es/design/keychain.png)
 
 Llavero terminado: 90 mm de cuero y 111 mm en total. El patrón es una sola pieza de 20 × 221,1 mm (0,79 × 8,7 in). Piezas: 1, cuero: 0,43 dm² (0,05 pies²).
 
@@ -12,7 +12,7 @@ Llavero terminado: 90 mm de cuero y 111 mm en total. El patrón es una sola piez
 | --- | --- | --- | --- | --- | --- |
 | Llavero | 20 × 221,1 | 0,79 × 8,7 | 2 mm (5 oz) | 1 | 0 |
 
-![Patrón de llavero de cuero: PDF](https://www.leathercompass.com/es/design/keychain-pattern.png)
+![Patrón gratis (PDF) de llavero de cuero: PDF](https://www.leathercompass.com/es/design/keychain-pattern.png)
 
 ## Parámetros
 

@@ -1,10 +1,10 @@
-# Patrón de neceser de cuero
+# Patrón gratis (PDF) de neceser de cuero
 
 [English](../../patterns/dopp-kit.md) · **Español** · [Русский](../../ru/patterns/dopp-kit.md)
 
 [Cambiar las medidas](https://www.leathercompass.com/es/design/dopp-kit/?utm_source=github&utm_medium=referral) · PDF: [A4](https://www.leathercompass.com/es/design/dopp-kit-a4.pdf) · [Letter](https://www.leathercompass.com/es/design/dopp-kit-letter.pdf)
 
-![Patrón de neceser de cuero](https://www.leathercompass.com/es/design/dopp-kit.png)
+![Patrón gratis (PDF) de neceser de cuero](https://www.leathercompass.com/es/design/dopp-kit.png)
 
 Neceser terminado: 248,6 × 100 × 85 mm (9,79 × 3,94 × 3,35 in) por las costuras, 246,2 × 97,6 × 82,6 mm (9,69 × 3,84 × 3,25 in) por dentro. Piezas: 4, agujeros en todas las piezas: 590, hilo: 11,5 m, cuero: 12,57 dm² (1,35 pies²).
 
@@ -15,7 +15,7 @@ Neceser terminado: 248,6 × 100 × 85 mm (9,79 × 3,94 × 3,35 in) por las costu
 | Trabilla | 52,5 × 84 | 2,07 × 3,31 | 0,8 mm (2 oz) | 1 | 48 |
 | Tirador de la cremallera | 10 × 77 | 0,39 × 3,03 | 1,2 mm (3 oz) | 1 | 26 |
 
-![Patrón de neceser de cuero: PDF](https://www.leathercompass.com/es/design/dopp-kit-pattern.png)
+![Patrón gratis (PDF) de neceser de cuero: PDF](https://www.leathercompass.com/es/design/dopp-kit-pattern.png)
 
 ## Parámetros
 

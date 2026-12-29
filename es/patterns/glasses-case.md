@@ -1,10 +1,10 @@
-# Patrón de funda para gafas de cuero
+# Patrón gratis (PDF) de funda para gafas de cuero
 
 [English](../../patterns/glasses-case.md) · **Español** · [Русский](../../ru/patterns/glasses-case.md)
 
 [Cambiar las medidas](https://www.leathercompass.com/es/design/glasses-case/?utm_source=github&utm_medium=referral) · PDF: [A4](https://www.leathercompass.com/es/design/glasses-case-a4.pdf) · [Letter](https://www.leathercompass.com/es/design/glasses-case-letter.pdf)
 
-![Patrón de funda para gafas de cuero](https://www.leathercompass.com/es/design/glasses-case.png)
+![Patrón gratis (PDF) de funda para gafas de cuero](https://www.leathercompass.com/es/design/glasses-case.png)
 
 Funda para gafas de 140 × 45 × 35 mm (5,51 × 1,77 × 1,38 in): vacía, 190,4 × 89 mm (7,5 × 3,5 in); con las gafas dentro, unos 158 × 55,8 × 40,4 mm (6,22 × 2,2 × 1,59 in). Piezas: 2, agujeros en todas las piezas: 166, hilo: 1,6 m, cuero: 3,56 dm² (0,38 pies²).
 
@@ -13,7 +13,7 @@ Funda para gafas de 140 × 45 × 35 mm (5,51 × 1,77 × 1,38 in): vacía, 190,4 
 | Panel delantero | 190,4 × 61,6 | 7,5 × 2,43 | 1,8 mm (4,5 oz) | 1 | 83 |
 | Panel trasero con solapa | 190,4 × 147,5 | 7,5 × 5,81 | 1,8 mm (4,5 oz) | 1 | 83 |
 
-![Patrón de funda para gafas de cuero: PDF](https://www.leathercompass.com/es/design/glasses-case-pattern.png)
+![Patrón gratis (PDF) de funda para gafas de cuero: PDF](https://www.leathercompass.com/es/design/glasses-case-pattern.png)
 
 ## Parámetros
 

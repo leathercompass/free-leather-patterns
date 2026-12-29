@@ -1,10 +1,10 @@
-# Leather backpack pattern
+# Free leather backpack pattern (PDF)
 
 **English** · [Español](../es/patterns/backpack.md) · [Русский](../ru/patterns/backpack.md)
 
 [Change the sizes](https://www.leathercompass.com/en/design/backpack/?utm_source=github&utm_medium=referral) · PDF: [A4](https://www.leathercompass.com/en/design/backpack-a4.pdf) · [Letter](https://www.leathercompass.com/en/design/backpack-letter.pdf)
 
-![Leather backpack pattern](https://www.leathercompass.com/en/design/backpack.png)
+![Free leather backpack pattern (PDF)](https://www.leathercompass.com/en/design/backpack.png)
 
 Finished backpack, width × height × depth: 12 × 15 × 5 in (304.8 × 381 × 127 mm); capacity 13 L, straps adjust from 25.5 in to 35.5 in. Pieces: 26, stitching holes across all pieces: 4296, thread: 43.8 yd, leather: 7.73 sq ft (71.78 dm²).
 
@@ -27,7 +27,7 @@ Finished backpack, width × height × depth: 12 × 15 × 5 in (304.8 × 381 × 1
 | Laptop sleeve | 317.5 × 230.4 | 12.5 × 9.07 | 2 oz (0.8 mm) | 1 | 194 |
 | Wall pocket | 317.5 × 158.8 | 12.5 × 6.25 | 2 oz (0.8 mm) | 1 | 158 |
 
-![Leather backpack pattern: PDF](https://www.leathercompass.com/en/design/backpack-pattern.png)
+![Free leather backpack pattern (PDF): PDF](https://www.leathercompass.com/en/design/backpack-pattern.png)
 
 ## Parameters
 

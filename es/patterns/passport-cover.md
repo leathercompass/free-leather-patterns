@@ -1,10 +1,10 @@
-# Patrón de funda de pasaporte de cuero
+# Patrón gratis (PDF) de funda de pasaporte de cuero
 
 [English](../../patterns/passport-cover.md) · **Español** · [Русский](../../ru/patterns/passport-cover.md)
 
 [Cambiar las medidas](https://www.leathercompass.com/es/design/passport-cover/?utm_source=github&utm_medium=referral) · PDF: [A4](https://www.leathercompass.com/es/design/passport-cover-a4.pdf) · [Letter](https://www.leathercompass.com/es/design/passport-cover-letter.pdf)
 
-![Patrón de funda de pasaporte de cuero](https://www.leathercompass.com/es/design/passport-cover.png)
+![Patrón gratis (PDF) de funda de pasaporte de cuero](https://www.leathercompass.com/es/design/passport-cover.png)
 
 Funda de pasaporte terminada: 228,8 × 148,9 mm (9,01 × 5,86 in) abierta y 109,2 × 148,9 mm (4,3 × 5,86 in) cerrada, pasaportes: 2, ranuras para tarjetas: 3. Piezas: 5, agujeros en todas las piezas: 608, hilo: 4,4 m, cuero: 7,48 dm² (0,81 pies²).
 
@@ -16,7 +16,7 @@ Funda de pasaporte terminada: 228,8 × 148,9 mm (9,01 × 5,86 in) abierta y 109,
 | Bolsillo derecho del pasaporte | 87 × 148,9 | 3,43 × 5,86 | 1 mm (2,5 oz) | 1 | 142 |
 | Ranura derecha | 56 × 99,8 | 2,2 × 3,93 | 0,8 mm (2 oz) | 1 | 57 |
 
-![Patrón de funda de pasaporte de cuero: PDF](https://www.leathercompass.com/es/design/passport-cover-pattern.png)
+![Patrón gratis (PDF) de funda de pasaporte de cuero: PDF](https://www.leathercompass.com/es/design/passport-cover-pattern.png)
 
 ## Parámetros
 

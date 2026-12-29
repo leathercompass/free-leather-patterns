@@ -1,10 +1,10 @@
-# Leather crossbody bag pattern
+# Free leather crossbody bag pattern (PDF)
 
 **English** · [Español](../es/patterns/crossbody-bag.md) · [Русский](../ru/patterns/crossbody-bag.md)
 
 [Change the sizes](https://www.leathercompass.com/en/design/crossbody-bag/?utm_source=github&utm_medium=referral) · PDF: [A4](https://www.leathercompass.com/en/design/crossbody-bag-a4.pdf) · [Letter](https://www.leathercompass.com/en/design/crossbody-bag-letter.pdf)
 
-![Leather crossbody bag pattern](https://www.leathercompass.com/en/design/crossbody-bag.png)
+![Free leather crossbody bag pattern (PDF)](https://www.leathercompass.com/en/design/crossbody-bag.png)
 
 Finished bag, width × height × depth: 9.5 × 6.75 × 2.75 in (241.3 × 171.5 × 69.9 mm); capacity 2.8 L, strap adjusts from 41.63 in to 49.5 in. Pieces: 19, stitching holes across all pieces: 2063, thread: 24.4 yd, leather: 2.91 sq ft (27.04 dm²).
 
@@ -24,7 +24,7 @@ Finished bag, width × height × depth: 9.5 × 6.75 × 2.75 in (241.3 × 171.5 �
 | Zipper pull | 10 × 77 | 0.39 × 3.03 | 2 oz (0.8 mm) | 1 | 30 |
 | Inner pocket | 175.1 × 104 | 6.89 × 4.1 | 3 oz (1.2 mm) | 1 | 104 |
 
-![Leather crossbody bag pattern: PDF](https://www.leathercompass.com/en/design/crossbody-bag-pattern.png)
+![Free leather crossbody bag pattern (PDF): PDF](https://www.leathercompass.com/en/design/crossbody-bag-pattern.png)
 
 ## Parameters
 

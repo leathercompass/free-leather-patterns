@@ -1,10 +1,10 @@
-# Leather bifold wallet pattern
+# Free leather bifold wallet pattern (PDF)
 
 **English** · [Español](../es/patterns/bifold.md) · [Русский](../ru/patterns/bifold.md)
 
 [Change the sizes](https://www.leathercompass.com/en/design/bifold/?utm_source=github&utm_medium=referral) · PDF: [A4](https://www.leathercompass.com/en/design/bifold-a4.pdf) · [Letter](https://www.leathercompass.com/en/design/bifold-letter.pdf)
 
-![Leather bifold wallet pattern](https://www.leathercompass.com/en/design/bifold.png)
+![Free leather bifold wallet pattern (PDF)](https://www.leathercompass.com/en/design/bifold.png)
 
 Finished bifold wallet: 9.26 × 3.58 in (235.1 × 91 mm) open and 4.31 × 3.58 in (109.6 × 91 mm) folded, card slots: 6, plus a full-length bill compartment. Pieces: 10, stitching holes across all pieces: 706, thread: 7.1 yd, leather: 0.82 sq ft (7.6 dm²).
 
@@ -21,7 +21,7 @@ Finished bifold wallet: 9.26 × 3.58 in (235.1 × 91 mm) open and 4.31 × 3.58 i
 | Right slot 2 | 100.7 × 46.3 | 3.96 × 1.82 | 2 oz (0.8 mm) | 1 | 14 |
 | Right slot 3 | 100.7 × 46.3 | 3.96 × 1.82 | 2 oz (0.8 mm) | 1 | 52 |
 
-![Leather bifold wallet pattern: PDF](https://www.leathercompass.com/en/design/bifold-pattern.png)
+![Free leather bifold wallet pattern (PDF): PDF](https://www.leathercompass.com/en/design/bifold-pattern.png)
 
 ## Parameters
 

@@ -1,10 +1,10 @@
-# Patrón de estuche de cuero con cremallera
+# Patrón gratis (PDF) de estuche de cuero con cremallera
 
 [English](../../patterns/zipper-pouch.md) · **Español** · [Русский](../../ru/patterns/zipper-pouch.md)
 
 [Cambiar las medidas](https://www.leathercompass.com/es/design/zipper-pouch/?utm_source=github&utm_medium=referral) · PDF: [A4](https://www.leathercompass.com/es/design/zipper-pouch-a4.pdf) · [Letter](https://www.leathercompass.com/es/design/zipper-pouch-letter.pdf)
 
-![Patrón de estuche de cuero con cremallera](https://www.leathercompass.com/es/design/zipper-pouch.png)
+![Patrón gratis (PDF) de estuche de cuero con cremallera](https://www.leathercompass.com/es/design/zipper-pouch.png)
 
 Estuche terminado: 220 × 89,4 mm (8,66 × 3,52 in). Cabe un objeto plano de hasta 199 × 70 mm con 10 mm de grosor, o de hasta 186 × 61 mm con 25 mm. Piezas: 5, agujeros en todas las piezas: 504, hilo: 8,4 m, cuero: 5,38 dm² (0,58 pies²).
 
@@ -15,7 +15,7 @@ Estuche terminado: 220 × 89,4 mm (8,66 × 3,52 in). Cabe un objeto plano de has
 | Correa | 27,3 × 346 | 1,08 × 13,62 | 0,8 mm (2 oz) | 1 | 170 |
 | Tirador | 10 × 77 | 0,39 × 3,03 | 1,2 mm (3 oz) | 1 | 26 |
 
-![Patrón de estuche de cuero con cremallera: PDF](https://www.leathercompass.com/es/design/zipper-pouch-pattern.png)
+![Patrón gratis (PDF) de estuche de cuero con cremallera: PDF](https://www.leathercompass.com/es/design/zipper-pouch-pattern.png)
 
 ## Parámetros
 

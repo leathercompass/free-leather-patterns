@@ -1,10 +1,10 @@
-# Leather laptop bag pattern sized to your laptop
+# Free leather laptop bag pattern (PDF) sized to your laptop
 
 **English** · [Español](../es/patterns/laptop-bag.md) · [Русский](../ru/patterns/laptop-bag.md)
 
 [Change the sizes](https://www.leathercompass.com/en/design/laptop-bag/?utm_source=github&utm_medium=referral) · PDF: [A4](https://www.leathercompass.com/en/design/laptop-bag-a4.pdf) · [Letter](https://www.leathercompass.com/en/design/laptop-bag-letter.pdf)
 
-![Leather laptop bag pattern sized to your laptop](https://www.leathercompass.com/en/design/laptop-bag.png)
+![Free leather laptop bag pattern (PDF) sized to your laptop](https://www.leathercompass.com/en/design/laptop-bag.png)
 
 Finished bag, width × height × depth: 15.75 × 11.5 × 2.75 in (400.1 × 292.1 × 69.9 mm); capacity 8.1 L. The sleeve is made for a laptop of 14.17 × 9.88 × 0.94 in (360 × 251 × 24 mm). Pieces: 29, stitching holes across all pieces: 4382, thread: 48.9 yd, leather: 9.69 sq ft (90.05 dm²).
 
@@ -29,7 +29,7 @@ Finished bag, width × height × depth: 15.75 × 11.5 × 2.75 in (400.1 × 292.1
 | Ring tab | 31.8 × 110 | 1.25 × 4.33 | 3.5 oz (1.4 mm) | 4 | 64 |
 | Handle | 31.8 × 455 | 1.25 × 17.91 | 7.6 oz (3 mm) | 2 | 96 |
 
-![Leather laptop bag pattern sized to your laptop: PDF](https://www.leathercompass.com/en/design/laptop-bag-pattern.png)
+![Free leather laptop bag pattern (PDF) sized to your laptop: PDF](https://www.leathercompass.com/en/design/laptop-bag-pattern.png)
 
 ## Parameters
 

@@ -1,10 +1,10 @@
-# Patrón de etiqueta de equipaje de cuero
+# Patrón gratis (PDF) de etiqueta de equipaje de cuero
 
 [English](../../patterns/luggage-tag.md) · **Español** · [Русский](../../ru/patterns/luggage-tag.md)
 
 [Cambiar las medidas](https://www.leathercompass.com/es/design/luggage-tag/?utm_source=github&utm_medium=referral) · PDF: [A4](https://www.leathercompass.com/es/design/luggage-tag-a4.pdf) · [Letter](https://www.leathercompass.com/es/design/luggage-tag-letter.pdf)
 
-![Patrón de etiqueta de equipaje de cuero](https://www.leathercompass.com/es/design/luggage-tag.png)
+![Patrón gratis (PDF) de etiqueta de equipaje de cuero](https://www.leathercompass.com/es/design/luggage-tag.png)
 
 Etiqueta terminada: 67,3 × 114,9 mm (2,65 × 4,52 in). Admite una tarjeta de hasta 88,9 × 55 mm y la correa abarca asas de 100 mm a 140 mm de contorno. Piezas: 4, agujeros en todas las piezas: 180, hilo: 2,5 m, cuero: 1,94 dm² (0,21 pies²).
 
@@ -15,7 +15,7 @@ Etiqueta terminada: 67,3 × 114,9 mm (2,65 × 4,52 in). Admite una tarjeta de ha
 | Correa | 16 × 258,9 | 0,63 × 10,19 | 2 mm (5 oz) | 1 | 32 |
 | Trabilla | 8 × 52 | 0,31 × 2,05 | 1,6 mm (4 oz) | 1 | 4 |
 
-![Patrón de etiqueta de equipaje de cuero: PDF](https://www.leathercompass.com/es/design/luggage-tag-pattern.png)
+![Patrón gratis (PDF) de etiqueta de equipaje de cuero: PDF](https://www.leathercompass.com/es/design/luggage-tag-pattern.png)
 
 ## Parámetros
 

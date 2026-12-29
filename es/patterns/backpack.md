@@ -1,10 +1,10 @@
-# Patrón de mochila de cuero
+# Patrón gratis (PDF) de mochila de cuero
 
 [English](../../patterns/backpack.md) · **Español** · [Русский](../../ru/patterns/backpack.md)
 
 [Cambiar las medidas](https://www.leathercompass.com/es/design/backpack/?utm_source=github&utm_medium=referral) · PDF: [A4](https://www.leathercompass.com/es/design/backpack-a4.pdf) · [Letter](https://www.leathercompass.com/es/design/backpack-letter.pdf)
 
-![Patrón de mochila de cuero](https://www.leathercompass.com/es/design/backpack.png)
+![Patrón gratis (PDF) de mochila de cuero](https://www.leathercompass.com/es/design/backpack.png)
 
 Mochila terminada, ancho × alto × fondo: 300 × 380 × 130 mm (11,81 × 14,96 × 5,12 in); capacidad de 13,1 l, tirantes regulables de 650 mm a 900 mm. Piezas: 26, agujeros en todas las piezas: 4296, hilo: 40,1 m, cuero: 71,71 dm² (7,72 pies²).
 
@@ -27,7 +27,7 @@ Mochila terminada, ancho × alto × fondo: 300 × 380 × 130 mm (11,81 × 14,96 
 | Funda del portátil | 314 × 231 | 12,36 × 9,09 | 0,8 mm (2 oz) | 1 | 193 |
 | Bolsillo interior | 314 × 157 | 12,36 × 6,18 | 0,8 mm (2 oz) | 1 | 155 |
 
-![Patrón de mochila de cuero: PDF](https://www.leathercompass.com/es/design/backpack-pattern.png)
+![Patrón gratis (PDF) de mochila de cuero: PDF](https://www.leathercompass.com/es/design/backpack-pattern.png)
 
 ## Parámetros
 

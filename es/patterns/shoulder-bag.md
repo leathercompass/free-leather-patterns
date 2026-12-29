@@ -1,10 +1,10 @@
-# Patrón de bolso de hombro de cuero
+# Patrón gratis (PDF) de bolso de hombro de cuero
 
 [English](../../patterns/shoulder-bag.md) · **Español** · [Русский](../../ru/patterns/shoulder-bag.md)
 
 [Cambiar las medidas](https://www.leathercompass.com/es/design/shoulder-bag/?utm_source=github&utm_medium=referral) · PDF: [A4](https://www.leathercompass.com/es/design/shoulder-bag-a4.pdf) · [Letter](https://www.leathercompass.com/es/design/shoulder-bag-letter.pdf)
 
-![Patrón de bolso de hombro de cuero](https://www.leathercompass.com/es/design/shoulder-bag.png)
+![Patrón gratis (PDF) de bolso de hombro de cuero](https://www.leathercompass.com/es/design/shoulder-bag.png)
 
 Bolso terminado, ancho × alto × fondo: 260 × 140 × 60 mm (10,24 × 5,51 × 2,36 in); capacidad de 1,6 l, asa de 560 mm con una caída de 225 mm. Piezas: 12, agujeros en todas las piezas: 1020, hilo: 11 m, cuero: 16,81 dm² (1,81 pies²).
 
@@ -19,7 +19,7 @@ Bolso terminado, ancho × alto × fondo: 260 × 140 × 60 mm (10,24 × 5,51 × 2
 | Parte larga del asa | 20 × 520 | 0,79 × 20,47 | 2,4 mm (6 oz) | 1 | 0 |
 | Pasador | 10 × 63 | 0,39 × 2,48 | 1,6 mm (4 oz) | 2 | 4 |
 
-![Patrón de bolso de hombro de cuero: PDF](https://www.leathercompass.com/es/design/shoulder-bag-pattern.png)
+![Patrón gratis (PDF) de bolso de hombro de cuero: PDF](https://www.leathercompass.com/es/design/shoulder-bag-pattern.png)
 
 ## Parámetros
 

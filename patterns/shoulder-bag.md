@@ -1,10 +1,10 @@
-# Leather shoulder bag pattern
+# Free leather shoulder bag pattern (PDF)
 
 **English** · [Español](../es/patterns/shoulder-bag.md) · [Русский](../ru/patterns/shoulder-bag.md)
 
 [Change the sizes](https://www.leathercompass.com/en/design/shoulder-bag/?utm_source=github&utm_medium=referral) · PDF: [A4](https://www.leathercompass.com/en/design/shoulder-bag-a4.pdf) · [Letter](https://www.leathercompass.com/en/design/shoulder-bag-letter.pdf)
 
-![Leather shoulder bag pattern](https://www.leathercompass.com/en/design/shoulder-bag.png)
+![Free leather shoulder bag pattern (PDF)](https://www.leathercompass.com/en/design/shoulder-bag.png)
 
 Finished bag, width × height × depth: 10.25 × 5.5 × 2.38 in (260.4 × 139.7 × 60.3 mm); capacity 1.5 L, handle 22 in long, drop 8.86 in. Pieces: 12, stitching holes across all pieces: 1024, thread: 12 yd, leather: 1.79 sq ft (16.65 dm²).
 
@@ -19,7 +19,7 @@ Finished bag, width × height × depth: 10.25 × 5.5 × 2.38 in (260.4 × 139.7 
 | Long part of handle | 19.1 × 518.8 | 0.75 × 20.43 | 6 oz (2.4 mm) | 1 | 0 |
 | Keeper | 10 × 61 | 0.39 × 2.4 | 4 oz (1.6 mm) | 2 | 4 |
 
-![Leather shoulder bag pattern: PDF](https://www.leathercompass.com/en/design/shoulder-bag-pattern.png)
+![Free leather shoulder bag pattern (PDF): PDF](https://www.leathercompass.com/en/design/shoulder-bag-pattern.png)
 
 ## Parameters
 

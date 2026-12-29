@@ -1,10 +1,10 @@
-# Leather key holder pattern
+# Free leather key holder pattern (PDF)
 
 **English** · [Español](../es/patterns/key-holder.md) · [Русский](../ru/patterns/key-holder.md)
 
 [Change the sizes](https://www.leathercompass.com/en/design/key-holder/?utm_source=github&utm_medium=referral) · PDF: [A4](https://www.leathercompass.com/en/design/key-holder-a4.pdf) · [Letter](https://www.leathercompass.com/en/design/key-holder-letter.pdf)
 
-![Leather key holder pattern](https://www.leathercompass.com/en/design/key-holder.png)
+![Free leather key holder pattern (PDF)](https://www.leathercompass.com/en/design/key-holder.png)
 
 Finished key holder: 8.25 × 4.23 in (209.5 × 107.4 mm) open and 3.34 × 4.23 in (84.9 × 107.4 mm) closed, hooks: 6, keys up to 2.64 in (67 mm) long. Pieces: 4, stitching holes across all pieces: 532, thread: 4.6 yd, leather: 0.43 sq ft (4 dm²).
 
@@ -15,7 +15,7 @@ Finished key holder: 8.25 × 4.23 in (209.5 × 107.4 mm) open and 3.34 × 4.23 i
 | Center lining, key bar | 70.2 × 107.4 | 2.76 × 4.23 | 2.5 oz (1 mm) | 1 | 98 |
 | Flap lining | 22.9 × 107.4 | 0.9 × 4.23 | 2.5 oz (1 mm) | 1 | 70 |
 
-![Leather key holder pattern: PDF](https://www.leathercompass.com/en/design/key-holder-pattern.png)
+![Free leather key holder pattern (PDF): PDF](https://www.leathercompass.com/en/design/key-holder-pattern.png)
 
 ## Parameters
 

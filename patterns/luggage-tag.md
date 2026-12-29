@@ -1,10 +1,10 @@
-# Leather luggage tag pattern
+# Free leather luggage tag pattern (PDF)
 
 **English** · [Español](../es/patterns/luggage-tag.md) · [Русский](../ru/patterns/luggage-tag.md)
 
 [Change the sizes](https://www.leathercompass.com/en/design/luggage-tag/?utm_source=github&utm_medium=referral) · PDF: [A4](https://www.leathercompass.com/en/design/luggage-tag-a4.pdf) · [Letter](https://www.leathercompass.com/en/design/luggage-tag-letter.pdf)
 
-![Leather luggage tag pattern](https://www.leathercompass.com/en/design/luggage-tag.png)
+![Free leather luggage tag pattern (PDF)](https://www.leathercompass.com/en/design/luggage-tag.png)
 
 Finished tag: 2.66 × 4.53 in (67.7 × 115.1 mm). It holds a card up to 3.5 × 2.17 in, and the strap fits handles from 3.98 in to 5.55 in around. Pieces: 4, stitching holes across all pieces: 180, thread: 2.8 yd, leather: 0.21 sq ft (1.94 dm²).
 
@@ -15,7 +15,7 @@ Finished tag: 2.66 × 4.53 in (67.7 × 115.1 mm). It holds a card up to 3.5 × 2
 | Strap | 16 × 258.9 | 0.63 × 10.19 | 5 oz (2 mm) | 1 | 32 |
 | Keeper | 8 × 52 | 0.31 × 2.05 | 4 oz (1.6 mm) | 1 | 4 |
 
-![Leather luggage tag pattern: PDF](https://www.leathercompass.com/en/design/luggage-tag-pattern.png)
+![Free leather luggage tag pattern (PDF): PDF](https://www.leathercompass.com/en/design/luggage-tag-pattern.png)
 
 ## Parameters
 

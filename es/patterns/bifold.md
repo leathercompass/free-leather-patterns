@@ -1,10 +1,10 @@
-# Patrón de billetera bifold de cuero
+# Patrón gratis (PDF) de billetera bifold de cuero
 
 [English](../../patterns/bifold.md) · **Español** · [Русский](../../ru/patterns/bifold.md)
 
 [Cambiar las medidas](https://www.leathercompass.com/es/design/bifold/?utm_source=github&utm_medium=referral) · PDF: [A4](https://www.leathercompass.com/es/design/bifold-a4.pdf) · [Letter](https://www.leathercompass.com/es/design/bifold-letter.pdf)
 
-![Patrón de billetera bifold de cuero](https://www.leathercompass.com/es/design/bifold.png)
+![Patrón gratis (PDF) de billetera bifold de cuero](https://www.leathercompass.com/es/design/bifold.png)
 
 Billetera bifold terminada: 235,1 × 91 mm (9,26 × 3,58 in) abierta y 109,6 × 91 mm (4,31 × 3,58 in) cerrada, ranuras para tarjetas: 6 y un compartimento para billetes a lo largo. Piezas: 10, agujeros en todas las piezas: 706, hilo: 6,5 m, cuero: 7,6 dm² (0,82 pies²).
 
@@ -21,7 +21,7 @@ Billetera bifold terminada: 235,1 × 91 mm (9,26 × 3,58 in) abierta y 109,6 × 
 | Ranura derecha 2 | 100,7 × 46,3 | 3,96 × 1,82 | 0,8 mm (2 oz) | 1 | 14 |
 | Ranura derecha 3 | 100,7 × 46,3 | 3,96 × 1,82 | 0,8 mm (2 oz) | 1 | 52 |
 
-![Patrón de billetera bifold de cuero: PDF](https://www.leathercompass.com/es/design/bifold-pattern.png)
+![Patrón gratis (PDF) de billetera bifold de cuero: PDF](https://www.leathercompass.com/es/design/bifold-pattern.png)
 
 ## Parámetros
 

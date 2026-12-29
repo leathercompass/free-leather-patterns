@@ -1,10 +1,10 @@
-# Patrón de funda de cuero para libreta o cuaderno
+# Patrón gratis (PDF) de funda de cuero para libreta o cuaderno
 
 [English](../../patterns/notebook-cover.md) · **Español** · [Русский](../../ru/patterns/notebook-cover.md)
 
 [Cambiar las medidas](https://www.leathercompass.com/es/design/notebook-cover/?utm_source=github&utm_medium=referral) · PDF: [A4](https://www.leathercompass.com/es/design/notebook-cover-a4.pdf) · [Letter](https://www.leathercompass.com/es/design/notebook-cover-letter.pdf)
 
-![Patrón de funda de cuero para libreta o cuaderno](https://www.leathercompass.com/es/design/notebook-cover.png)
+![Patrón gratis (PDF) de funda de cuero para libreta o cuaderno](https://www.leathercompass.com/es/design/notebook-cover.png)
 
 Funda terminada para una libreta de 148 × 210 × 15 mm (5,83 × 8,27 × 0,59 in): 331,8 × 230,1 mm (13,06 × 9,06 in) abierta, lomo de 17,5 mm (0,69 in), solapas de 76,3 mm (3 in). Piezas: 4, agujeros en todas las piezas: 550, hilo: 4,2 m, cuero: 11,25 dm² (1,21 pies²).
 
@@ -15,7 +15,7 @@ Funda terminada para una libreta de 148 × 210 × 15 mm (5,83 × 8,27 × 0,59 in
 | Solapa derecha | 76,3 × 230,1 | 3,01 × 9,06 | 1,2 mm (3 oz) | 1 | 108 |
 | Portabolígrafos | 53,3 × 20,3 | 2,1 × 0,8 | 1,2 mm (3 oz) | 1 | 12 |
 
-![Patrón de funda de cuero para libreta o cuaderno: PDF](https://www.leathercompass.com/es/design/notebook-cover-pattern.png)
+![Patrón gratis (PDF) de funda de cuero para libreta o cuaderno: PDF](https://www.leathercompass.com/es/design/notebook-cover-pattern.png)
 
 ## Parámetros
 

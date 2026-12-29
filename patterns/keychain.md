@@ -1,10 +1,10 @@
-# Leather keychain pattern
+# Free leather keychain pattern (PDF)
 
 **English** · [Español](../es/patterns/keychain.md) · [Русский](../ru/patterns/keychain.md)
 
 [Change the sizes](https://www.leathercompass.com/en/design/keychain/?utm_source=github&utm_medium=referral) · PDF: [A4](https://www.leathercompass.com/en/design/keychain-a4.pdf) · [Letter](https://www.leathercompass.com/en/design/keychain-letter.pdf)
 
-![Leather keychain pattern](https://www.leathercompass.com/en/design/keychain.png)
+![Free leather keychain pattern (PDF)](https://www.leathercompass.com/en/design/keychain.png)
 
 Finished keychain: 3.5 in of leather, 4.35 in overall. The pattern is one piece, 0.75 × 8.65 in (19.1 × 219.6 mm). Pieces: 1, leather: 0.04 sq ft (0.41 dm²).
 
@@ -12,7 +12,7 @@ Finished keychain: 3.5 in of leather, 4.35 in overall. The pattern is one piece,
 | --- | --- | --- | --- | --- | --- |
 | Keychain | 19.1 × 219.6 | 0.75 × 8.65 | 5 oz (2 mm) | 1 | 0 |
 
-![Leather keychain pattern: PDF](https://www.leathercompass.com/en/design/keychain-pattern.png)
+![Free leather keychain pattern (PDF): PDF](https://www.leathercompass.com/en/design/keychain-pattern.png)
 
 ## Parameters
 

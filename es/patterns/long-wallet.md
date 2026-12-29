@@ -1,10 +1,10 @@
-# Patrón de billetera larga de cuero
+# Patrón gratis (PDF) de billetera larga de cuero
 
 [English](../../patterns/long-wallet.md) · **Español** · [Русский](../../ru/patterns/long-wallet.md)
 
 [Cambiar las medidas](https://www.leathercompass.com/es/design/long-wallet/?utm_source=github&utm_medium=referral) · PDF: [A4](https://www.leathercompass.com/es/design/long-wallet-a4.pdf) · [Letter](https://www.leathercompass.com/es/design/long-wallet-letter.pdf)
 
-![Patrón de billetera larga de cuero](https://www.leathercompass.com/es/design/long-wallet.png)
+![Patrón gratis (PDF) de billetera larga de cuero](https://www.leathercompass.com/es/design/long-wallet.png)
 
 Billetera larga terminada: 193,9 × 85,7 mm (7,63 × 3,38 in) cerrada, cuerpo de 263,5 × 193,9 mm (10,37 × 7,63 in) extendido, ranuras para tarjetas: 12; los billetes de hasta 160 × 77 mm (6,3 × 3,03 in) van sin doblar. Piezas: 15, agujeros en todas las piezas: 1636, hilo: 17,2 m, cuero: 17,49 dm² (1,88 pies²).
 
@@ -26,7 +26,7 @@ Billetera larga terminada: 193,9 × 85,7 mm (7,63 × 3,38 in) cerrada, cuerpo de
 | Fuelle 3 | 70 × 87,2 | 2,76 × 3,43 | 0,8 mm (2 oz) | 1 | 48 |
 | Fuelle 4 | 70 × 87,2 | 2,76 × 3,43 | 0,8 mm (2 oz) | 1 | 48 |
 
-![Patrón de billetera larga de cuero: PDF](https://www.leathercompass.com/es/design/long-wallet-pattern.png)
+![Patrón gratis (PDF) de billetera larga de cuero: PDF](https://www.leathercompass.com/es/design/long-wallet-pattern.png)
 
 ## Parámetros
 

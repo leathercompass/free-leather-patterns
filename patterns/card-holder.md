@@ -1,10 +1,10 @@
-# Leather card holder pattern
+# Free leather card holder pattern (PDF)
 
 **English** · [Español](../es/patterns/card-holder.md) · [Русский](../ru/patterns/card-holder.md)
 
 [Change the sizes](https://www.leathercompass.com/en/design/card-holder/?utm_source=github&utm_medium=referral) · PDF: [A4](https://www.leathercompass.com/en/design/card-holder-a4.pdf) · [Letter](https://www.leathercompass.com/en/design/card-holder-letter.pdf)
 
-![Leather card holder pattern](https://www.leathercompass.com/en/design/card-holder.png)
+![Free leather card holder pattern (PDF)](https://www.leathercompass.com/en/design/card-holder.png)
 
 Finished card holder: 3.92 × 3.05 in (99.6 × 77.5 mm), card slots: 4, plus a bill compartment between the panels. Pieces: 6, stitching holes across all pieces: 356, thread: 3.6 yd, leather: 0.32 sq ft (2.98 dm²).
 
@@ -17,7 +17,7 @@ Finished card holder: 3.92 × 3.05 in (99.6 × 77.5 mm), card slots: 4, plus a b
 | Back slot 1 | 99.6 × 44.9 | 3.92 × 1.77 | 2 oz (0.8 mm) | 1 | 33 |
 | Back slot 2 | 99.6 × 44.9 | 3.92 × 1.77 | 2 oz (0.8 mm) | 1 | 51 |
 
-![Leather card holder pattern: PDF](https://www.leathercompass.com/en/design/card-holder-pattern.png)
+![Free leather card holder pattern (PDF): PDF](https://www.leathercompass.com/en/design/card-holder-pattern.png)
 
 ## Parameters
 

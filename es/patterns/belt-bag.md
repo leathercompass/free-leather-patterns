@@ -1,10 +1,10 @@
-# Patrón de riñonera de cuero
+# Patrón gratis (PDF) de riñonera de cuero
 
 [English](../../patterns/belt-bag.md) · **Español** · [Русский](../../ru/patterns/belt-bag.md)
 
 [Cambiar las medidas](https://www.leathercompass.com/es/design/belt-bag/?utm_source=github&utm_medium=referral) · PDF: [A4](https://www.leathercompass.com/es/design/belt-bag-a4.pdf) · [Letter](https://www.leathercompass.com/es/design/belt-bag-letter.pdf)
 
-![Patrón de riñonera de cuero](https://www.leathercompass.com/es/design/belt-bag.png)
+![Patrón gratis (PDF) de riñonera de cuero](https://www.leathercompass.com/es/design/belt-bag.png)
 
 Riñonera terminada, ancho × alto × fondo: 360 × 180 × 50 mm (14,17 × 7,09 × 1,97 in); capacidad de 1,9 l, contorno de 900 mm a 1100 mm con el bolso incluido. Piezas: 13, agujeros en todas las piezas: 1690, hilo: 20,1 m, cuero: 21,05 dm² (2,27 pies²).
 
@@ -19,7 +19,7 @@ Riñonera terminada, ancho × alto × fondo: 360 × 180 × 50 mm (14,17 × 7,09 
 | Pasador de la correa | 42 × 87 | 1,65 × 3,43 | 1,6 mm (4 oz) | 2 | 0 |
 | Tirador | 10 × 77 | 0,39 × 3,03 | 0,8 mm (2 oz) | 2 | 26 |
 
-![Patrón de riñonera de cuero: PDF](https://www.leathercompass.com/es/design/belt-bag-pattern.png)
+![Patrón gratis (PDF) de riñonera de cuero: PDF](https://www.leathercompass.com/es/design/belt-bag-pattern.png)
 
 ## Parámetros
 

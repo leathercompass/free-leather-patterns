@@ -1,10 +1,10 @@
-# Leather belt bag pattern
+# Free leather belt bag pattern (PDF)
 
 **English** · [Español](../es/patterns/belt-bag.md) · [Русский](../ru/patterns/belt-bag.md)
 
 [Change the sizes](https://www.leathercompass.com/en/design/belt-bag/?utm_source=github&utm_medium=referral) · PDF: [A4](https://www.leathercompass.com/en/design/belt-bag-a4.pdf) · [Letter](https://www.leathercompass.com/en/design/belt-bag-letter.pdf)
 
-![Leather belt bag pattern](https://www.leathercompass.com/en/design/belt-bag.png)
+![Free leather belt bag pattern (PDF)](https://www.leathercompass.com/en/design/belt-bag.png)
 
 Finished bag, width × height × depth: 14 × 7 × 2 in (355.6 × 177.8 × 50.8 mm); capacity 1.9 L, fits 36 in to 44 in around, bag included. Pieces: 13, stitching holes across all pieces: 1702, thread: 22.1 yd, leather: 2.27 sq ft (21.06 dm²).
 
@@ -19,7 +19,7 @@ Finished bag, width × height × depth: 14 × 7 × 2 in (355.6 × 177.8 × 50.8 
 | Strap sleeve | 42 × 88 | 1.65 × 3.46 | 4 oz (1.6 mm) | 2 | 0 |
 | Zipper pull | 10 × 77 | 0.39 × 3.03 | 2 oz (0.8 mm) | 2 | 26 |
 
-![Leather belt bag pattern: PDF](https://www.leathercompass.com/en/design/belt-bag-pattern.png)
+![Free leather belt bag pattern (PDF): PDF](https://www.leathercompass.com/en/design/belt-bag-pattern.png)
 
 ## Parameters
 

@@ -1,10 +1,10 @@
-# Patrón de bolso bandolera de cuero
+# Patrón gratis (PDF) de bolso bandolera de cuero
 
 [English](../../patterns/crossbody-bag.md) · **Español** · [Русский](../../ru/patterns/crossbody-bag.md)
 
 [Cambiar las medidas](https://www.leathercompass.com/es/design/crossbody-bag/?utm_source=github&utm_medium=referral) · PDF: [A4](https://www.leathercompass.com/es/design/crossbody-bag-a4.pdf) · [Letter](https://www.leathercompass.com/es/design/crossbody-bag-letter.pdf)
 
-![Patrón de bolso bandolera de cuero](https://www.leathercompass.com/es/design/crossbody-bag.png)
+![Patrón gratis (PDF) de bolso bandolera de cuero](https://www.leathercompass.com/es/design/crossbody-bag.png)
 
 Bolso terminado, ancho × alto × fondo: 240 × 170 × 70 mm (9,45 × 6,69 × 2,76 in); capacidad de 2,8 l, correa regulable de 1050 mm a 1250 mm. Piezas: 19, agujeros en todas las piezas: 2056, hilo: 22,2 m, cuero: 27,38 dm² (2,95 pies²).
 
@@ -24,7 +24,7 @@ Bolso terminado, ancho × alto × fondo: 240 × 170 × 70 mm (9,45 × 6,69 × 2,
 | Tirador | 10 × 77 | 0,39 × 3,03 | 0,8 mm (2 oz) | 1 | 30 |
 | Bolsillo interior | 176,4 × 104 | 6,94 × 4,1 | 1,2 mm (3 oz) | 1 | 105 |
 
-![Patrón de bolso bandolera de cuero: PDF](https://www.leathercompass.com/es/design/crossbody-bag-pattern.png)
+![Patrón gratis (PDF) de bolso bandolera de cuero: PDF](https://www.leathercompass.com/es/design/crossbody-bag-pattern.png)
 
 ## Parámetros
 

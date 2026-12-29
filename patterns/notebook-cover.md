@@ -1,10 +1,10 @@
-# Leather journal and notebook cover pattern
+# Free leather journal and notebook cover pattern (PDF)
 
 **English** · [Español](../es/patterns/notebook-cover.md) · [Русский](../ru/patterns/notebook-cover.md)
 
 [Change the sizes](https://www.leathercompass.com/en/design/notebook-cover/?utm_source=github&utm_medium=referral) · PDF: [A4](https://www.leathercompass.com/en/design/notebook-cover-a4.pdf) · [Letter](https://www.leathercompass.com/en/design/notebook-cover-letter.pdf)
 
-![Leather journal and notebook cover pattern](https://www.leathercompass.com/en/design/notebook-cover.png)
+![Free leather journal and notebook cover pattern (PDF)](https://www.leathercompass.com/en/design/notebook-cover.png)
 
 Finished cover for a 5.83 × 8.27 × 0.59 in (148 × 210 × 15 mm) notebook: 13.06 × 9.06 in (331.8 × 230.1 mm) open, spine 0.69 in (17.5 mm), flaps 3 in (76.3 mm) wide. Pieces: 4, stitching holes across all pieces: 550, thread: 4.6 yd, leather: 1.21 sq ft (11.25 dm²).
 
@@ -15,7 +15,7 @@ Finished cover for a 5.83 × 8.27 × 0.59 in (148 × 210 × 15 mm) notebook: 13.
 | Right flap | 76.3 × 230.1 | 3.01 × 9.06 | 3 oz (1.2 mm) | 1 | 108 |
 | Pen loop | 53.3 × 20.3 | 2.1 × 0.8 | 3 oz (1.2 mm) | 1 | 12 |
 
-![Leather journal and notebook cover pattern: PDF](https://www.leathercompass.com/en/design/notebook-cover-pattern.png)
+![Free leather journal and notebook cover pattern (PDF): PDF](https://www.leathercompass.com/en/design/notebook-cover-pattern.png)
 
 ## Parameters
 

@@ -1,10 +1,10 @@
-# Patrón de bolso para móvil de cuero
+# Patrón gratis (PDF) de bolso para móvil de cuero
 
 [English](../../patterns/phone-bag.md) · **Español** · [Русский](../../ru/patterns/phone-bag.md)
 
 [Cambiar las medidas](https://www.leathercompass.com/es/design/phone-bag/?utm_source=github&utm_medium=referral) · PDF: [A4](https://www.leathercompass.com/es/design/phone-bag-a4.pdf) · [Letter](https://www.leathercompass.com/es/design/phone-bag-letter.pdf)
 
-![Patrón de bolso para móvil de cuero](https://www.leathercompass.com/es/design/phone-bag.png)
+![Patrón gratis (PDF) de bolso para móvil de cuero](https://www.leathercompass.com/es/design/phone-bag.png)
 
 Bolso terminado, ancho × alto: 135 × 180,7 mm (5,31 × 7,11 in), con unos 28 mm de grosor lleno. Caben un móvil de hasta 82 × 168 × 12 mm y un pasaporte de 88 × 125 × 5 mm. Piezas: 9, agujeros en todas las piezas: 714, hilo: 8,2 m, cuero: 12,97 dm² (1,4 pies²).
 
@@ -19,7 +19,7 @@ Bolso terminado, ancho × alto: 135 × 180,7 mm (5,31 × 7,11 in), con unos 28 m
 | Correa, parte larga | 12 × 1012 | 0,47 × 39,84 | 2 mm (5 oz) | 1 | 28 |
 | Pasador | 10 × 44 | 0,39 × 1,73 | 1,4 mm (3,5 oz) | 2 | 4 |
 
-![Patrón de bolso para móvil de cuero: PDF](https://www.leathercompass.com/es/design/phone-bag-pattern.png)
+![Patrón gratis (PDF) de bolso para móvil de cuero: PDF](https://www.leathercompass.com/es/design/phone-bag-pattern.png)
 
 ## Parámetros
 

@@ -1,10 +1,10 @@
-# Patrón de llavero de cuero
+# Patrón gratis (PDF) de llavero de cuero
 
 [English](../../patterns/key-holder.md) · **Español** · [Русский](../../ru/patterns/key-holder.md)
 
 [Cambiar las medidas](https://www.leathercompass.com/es/design/key-holder/?utm_source=github&utm_medium=referral) · PDF: [A4](https://www.leathercompass.com/es/design/key-holder-a4.pdf) · [Letter](https://www.leathercompass.com/es/design/key-holder-letter.pdf)
 
-![Patrón de llavero de cuero](https://www.leathercompass.com/es/design/key-holder.png)
+![Patrón gratis (PDF) de llavero de cuero](https://www.leathercompass.com/es/design/key-holder.png)
 
 Portallaves terminado: 209,5 × 107,4 mm (8,25 × 4,23 in) abierto y 84,9 × 107,4 mm (3,34 × 4,23 in) cerrado, ganchos: 6, llaves de hasta 67 mm (2,64 in) de largo. Piezas: 4, agujeros en todas las piezas: 532, hilo: 4,2 m, cuero: 4 dm² (0,43 pies²).
 
@@ -15,7 +15,7 @@ Portallaves terminado: 209,5 × 107,4 mm (8,25 × 4,23 in) abierto y 84,9 × 107
 | Interior con la barra | 70,2 × 107,4 | 2,76 × 4,23 | 1 mm (2,5 oz) | 1 | 98 |
 | Interior de la solapa | 22,9 × 107,4 | 0,9 × 4,23 | 1 mm (2,5 oz) | 1 | 70 |
 
-![Patrón de llavero de cuero: PDF](https://www.leathercompass.com/es/design/key-holder-pattern.png)
+![Patrón gratis (PDF) de llavero de cuero: PDF](https://www.leathercompass.com/es/design/key-holder-pattern.png)
 
 ## Parámetros
 

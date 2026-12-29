@@ -4,7 +4,7 @@
 
 [Читать на LeatherCompass](https://www.leathercompass.com/ru/guide/types-of-leather-wallets/?utm_source=github&utm_medium=referral)
 
-LeatherCompass · Опубликовано 22 декабря 2026 г.
+LeatherCompass · Опубликовано 22 декабря 2026 г. · Обновлено 29 декабря 2026 г.
 
 Основные виды кошельков — бифолд, трифолд, лонгер и тонкий минималистичный кошелёк. Бифолд складывается пополам, трифолд — втрое, в лонгере купюры лежат во всю длину, а в минималистичный помещаются несколько карт и сложенные купюры. Вертикальный кошелёк и тракер — разновидности этих моделей, а монетница — отдельный кошелёчек для мелочи.
 
@@ -34,6 +34,7 @@ LeatherCompass · Опубликовано 22 декабря 2026 г.
 ## Источники
 
 - [Von Baer: Types of Wallets](https://vonbaer.com/blogs/blog/types-of-wallets) — как устроены бифолд, лонгер и зажим для денег и где их носят (на английском)
+- [Von Baer: What Is a Long Wallet Called](https://vonbaer.com/blogs/blog/what-is-a-long-wallet-called) — как ещё называют лонгер по-английски (на английском)
 - [Von Baer: Bifold vs Trifold Wallets](https://vonbaer.com/blogs/blog/bifold-vs-trifold-wallets) — почему трифолд уже, но толще (на английском)
 - [IgnisCraft: Vertical vs Horizontal Bifold Wallet](https://igniscraft.com/vertical-vs-horizontal-bifold-wallet/) — каким карманам подходит вертикальный кошелёк и как в нём лежат купюры (на английском)
 - [Fox Creek Leather: Trucker Wallet, Biker Wallet](https://www.foxcreekleather.com/blog/trucker-wallet-biker-wallet-a-riders-guide/) — две кнопки, цепочка и её крепление у тракера (на английском)

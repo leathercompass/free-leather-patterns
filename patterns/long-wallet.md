@@ -1,10 +1,10 @@
-# Leather long wallet pattern
+# Free leather long wallet pattern (PDF)
 
 **English** · [Español](../es/patterns/long-wallet.md) · [Русский](../ru/patterns/long-wallet.md)
 
 [Change the sizes](https://www.leathercompass.com/en/design/long-wallet/?utm_source=github&utm_medium=referral) · PDF: [A4](https://www.leathercompass.com/en/design/long-wallet-a4.pdf) · [Letter](https://www.leathercompass.com/en/design/long-wallet-letter.pdf)
 
-![Leather long wallet pattern](https://www.leathercompass.com/en/design/long-wallet.png)
+![Free leather long wallet pattern (PDF)](https://www.leathercompass.com/en/design/long-wallet.png)
 
 Finished long wallet: 7.63 × 3.38 in (193.9 × 85.7 mm) closed, body cut at 10.37 × 7.63 in (263.5 × 193.9 mm), card slots: 12; bills up to 6.3 × 3.03 in (160 × 77 mm) lie flat. Pieces: 15, stitching holes across all pieces: 1636, thread: 18.9 yd, leather: 1.88 sq ft (17.49 dm²).
 
@@ -26,7 +26,7 @@ Finished long wallet: 7.63 × 3.38 in (193.9 × 85.7 mm) closed, body cut at 10.
 | Gusset 3 | 70 × 87.2 | 2.76 × 3.43 | 2 oz (0.8 mm) | 1 | 48 |
 | Gusset 4 | 70 × 87.2 | 2.76 × 3.43 | 2 oz (0.8 mm) | 1 | 48 |
 
-![Leather long wallet pattern: PDF](https://www.leathercompass.com/en/design/long-wallet-pattern.png)
+![Free leather long wallet pattern (PDF): PDF](https://www.leathercompass.com/en/design/long-wallet-pattern.png)
 
 ## Parameters
 

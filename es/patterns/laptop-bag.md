@@ -1,10 +1,10 @@
-# Patrón de bolso para portátil de cuero a tu medida
+# Patrón gratis (PDF) de bolso para portátil de cuero a tu medida
 
 [English](../../patterns/laptop-bag.md) · **Español** · [Русский](../../ru/patterns/laptop-bag.md)
 
 [Cambiar las medidas](https://www.leathercompass.com/es/design/laptop-bag/?utm_source=github&utm_medium=referral) · PDF: [A4](https://www.leathercompass.com/es/design/laptop-bag-a4.pdf) · [Letter](https://www.leathercompass.com/es/design/laptop-bag-letter.pdf)
 
-![Patrón de bolso para portátil de cuero a tu medida](https://www.leathercompass.com/es/design/laptop-bag.png)
+![Patrón gratis (PDF) de bolso para portátil de cuero a tu medida](https://www.leathercompass.com/es/design/laptop-bag.png)
 
 Bolso terminado, ancho × alto × fondo: 400 × 290 × 70 mm (15,75 × 11,42 × 2,76 in); capacidad de 8,1 l. La funda es para un portátil de 360 × 251 × 24 mm (14,17 × 9,88 × 0,94 in). Piezas: 29, agujeros en todas las piezas: 4378, hilo: 44,6 m, cuero: 90,32 dm² (9,72 pies²).
 
@@ -29,7 +29,7 @@ Bolso terminado, ancho × alto × fondo: 400 × 290 × 70 mm (15,75 × 11,42 × 
 | Trabilla de anilla | 30 × 110 | 1,18 × 4,33 | 1,4 mm (3,5 oz) | 4 | 64 |
 | Asa | 30 × 454 | 1,18 × 17,87 | 3 mm (7,6 oz) | 2 | 96 |
 
-![Patrón de bolso para portátil de cuero a tu medida: PDF](https://www.leathercompass.com/es/design/laptop-bag-pattern.png)
+![Patrón gratis (PDF) de bolso para portátil de cuero a tu medida: PDF](https://www.leathercompass.com/es/design/laptop-bag-pattern.png)
 
 ## Parámetros
 

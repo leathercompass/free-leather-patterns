@@ -1,10 +1,10 @@
-# Leather phone bag pattern
+# Free leather phone bag pattern (PDF)
 
 **English** · [Español](../es/patterns/phone-bag.md) · [Русский](../ru/patterns/phone-bag.md)
 
 [Change the sizes](https://www.leathercompass.com/en/design/phone-bag/?utm_source=github&utm_medium=referral) · PDF: [A4](https://www.leathercompass.com/en/design/phone-bag-a4.pdf) · [Letter](https://www.leathercompass.com/en/design/phone-bag-letter.pdf)
 
-![Leather phone bag pattern](https://www.leathercompass.com/en/design/phone-bag.png)
+![Free leather phone bag pattern (PDF)](https://www.leathercompass.com/en/design/phone-bag.png)
 
 Finished bag, width × height: 5.31 × 7.12 in (135 × 181 mm), about 1.1 in thick when full. It holds a phone up to 3.23 × 6.61 × 0.47 in and a passport of 3.46 × 4.92 × 0.2 in. Pieces: 9, stitching holes across all pieces: 714, thread: 8.9 yd, leather: 1.41 sq ft (13.09 dm²).
 
@@ -19,7 +19,7 @@ Finished bag, width × height: 5.31 × 7.12 in (135 × 181 mm), about 1.1 in thi
 | Strap, long part | 12.7 × 1,018.5 | 0.5 × 40.1 | 5 oz (2 mm) | 1 | 28 |
 | Keeper | 10 × 45 | 0.39 × 1.77 | 3.5 oz (1.4 mm) | 2 | 4 |
 
-![Leather phone bag pattern: PDF](https://www.leathercompass.com/en/design/phone-bag-pattern.png)
+![Free leather phone bag pattern (PDF): PDF](https://www.leathercompass.com/en/design/phone-bag-pattern.png)
 
 ## Parameters
 

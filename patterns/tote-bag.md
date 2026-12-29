@@ -1,10 +1,10 @@
-# Leather tote bag pattern
+# Free leather tote bag pattern (PDF)
 
 **English** · [Español](../es/patterns/tote-bag.md) · [Русский](../ru/patterns/tote-bag.md)
 
 [Change the sizes](https://www.leathercompass.com/en/design/tote-bag/?utm_source=github&utm_medium=referral) · PDF: [A4](https://www.leathercompass.com/en/design/tote-bag-a4.pdf) · [Letter](https://www.leathercompass.com/en/design/tote-bag-letter.pdf)
 
-![Leather tote bag pattern](https://www.leathercompass.com/en/design/tote-bag.png)
+![Free leather tote bag pattern (PDF)](https://www.leathercompass.com/en/design/tote-bag.png)
 
 Finished tote, width × height × depth: 12 × 10 × 3 in (304.8 × 254 × 76.2 mm); capacity 5.9 L. Pieces: 5, stitching holes across all pieces: 1052, thread: 16.2 yd, leather: 3.07 sq ft (28.5 dm²).
 
@@ -14,7 +14,7 @@ Finished tote, width × height × depth: 12 × 10 × 3 in (304.8 × 254 × 76.2 
 | Panel | 393.7 × 226.8 | 15.5 × 8.93 | 4.5 oz (1.8 mm) | 2 | 324 |
 | Handle | 19.1 × 692.2 | 0.75 × 27.25 | 5 oz (2 mm) | 2 | 36 |
 
-![Leather tote bag pattern: PDF](https://www.leathercompass.com/en/design/tote-bag-pattern.png)
+![Free leather tote bag pattern (PDF): PDF](https://www.leathercompass.com/en/design/tote-bag-pattern.png)
 
 ## Parameters
 
