@@ -781,6 +781,155 @@
       ]
     },
     {
+      "id": "messenger-bag",
+      "name": "Free leather messenger bag and satchel pattern (PDF)",
+      "adjustable": true,
+      "url": "https://www.leathercompass.com/en/design/messenger-bag/",
+      "pdf": {
+        "A4": "https://www.leathercompass.com/en/design/messenger-bag-a4.pdf",
+        "Letter": "https://www.leathercompass.com/en/design/messenger-bag-letter.pdf"
+      },
+      "default_result": "Finished bag, width × height × depth: 14 × 10.5 × 4 in; capacity 9.6 L, strap adjusts from 41.63 in to 49.5 in. Pieces: 11, leather: 5.65 sq ft.",
+      "pieces": [
+        {
+          "Piece": "Back panel",
+          "Size, in": "14.5 × 10.75",
+          "Leather thickness": "3.8 oz",
+          "Cut": "1"
+        },
+        {
+          "Piece": "Front panel",
+          "Size, in": "14.5 × 10.75",
+          "Leather thickness": "3.8 oz",
+          "Cut": "1"
+        },
+        {
+          "Piece": "Gusset",
+          "Size, in": "4.5 × 33.71",
+          "Leather thickness": "3.8 oz",
+          "Cut": "1"
+        },
+        {
+          "Piece": "Flap",
+          "Size, in": "14 × 12.61",
+          "Leather thickness": "3.8 oz",
+          "Cut": "1"
+        },
+        {
+          "Piece": "Pocket",
+          "Size, in": "14.5 × 6.75",
+          "Leather thickness": "3.8 oz",
+          "Cut": "1"
+        },
+        {
+          "Piece": "D-ring tab",
+          "Size, in": "1.56 × 2.83",
+          "Leather thickness": "3.8 oz",
+          "Cut": "2"
+        },
+        {
+          "Piece": "Strap, short part",
+          "Size, in": "1.25 × 14.49",
+          "Leather thickness": "6 oz",
+          "Cut": "1"
+        },
+        {
+          "Piece": "Strap, long part",
+          "Size, in": "1.25 × 42.1",
+          "Leather thickness": "6 oz",
+          "Cut": "1"
+        },
+        {
+          "Piece": "Keeper",
+          "Size, in": "0.39 × 3.39",
+          "Leather thickness": "3.8 oz",
+          "Cut": "2"
+        }
+      ],
+      "parameters": [
+        {
+          "Parameter": "Width",
+          "Range": "210–420 mm",
+          "Default": "355.6 mm"
+        },
+        {
+          "Parameter": "Height",
+          "Range": "160–340 mm",
+          "Default": "266.7 mm"
+        },
+        {
+          "Parameter": "Depth",
+          "Range": "45–150 mm",
+          "Default": "101.6 mm"
+        },
+        {
+          "Parameter": "Corner radius",
+          "Range": "15–80 mm",
+          "Default": "38.1 mm"
+        },
+        {
+          "Parameter": "Flap and closure: front drop",
+          "Range": "60–300 mm",
+          "Default": "190.5 mm"
+        },
+        {
+          "Parameter": "Flap and closure: corner radius",
+          "Range": "5–80 mm",
+          "Default": "38.1 mm"
+        },
+        {
+          "Parameter": "Pocket height",
+          "Range": "60–300 mm",
+          "Default": "165.1 mm"
+        },
+        {
+          "Parameter": "Handle length",
+          "Range": "130–260 mm",
+          "Default": "203.2 mm"
+        },
+        {
+          "Parameter": "Strap: longest length",
+          "Range": "800–1,600 mm",
+          "Default": "1,257.3 mm"
+        },
+        {
+          "Parameter": "Strap: adjustment",
+          "Range": "50–300 mm",
+          "Default": "203.2 mm"
+        },
+        {
+          "Parameter": "Strap: width",
+          "Range": "15–40 mm",
+          "Default": "31.75 mm"
+        },
+        {
+          "Parameter": "Turned seam allowance",
+          "Range": "4–12 mm",
+          "Default": "6.35 mm"
+        },
+        {
+          "Parameter": "Iron spacing",
+          "Range": "2–7 mm",
+          "Default": "3.38 mm"
+        },
+        {
+          "Parameter": "Stitch margin",
+          "Range": "2–6 mm",
+          "Default": "3 mm"
+        },
+        {
+          "Parameter": "Leather thickness: body",
+          "Range": "1–2 mm",
+          "Default": "1.5 mm"
+        },
+        {
+          "Parameter": "Leather thickness: strap",
+          "Range": "1.4–4 mm",
+          "Default": "2.4 mm"
+        }
+      ]
+    },
+    {
       "id": "laptop-bag",
       "name": "Free leather laptop bag pattern (PDF) sized to your laptop",
       "adjustable": true,
