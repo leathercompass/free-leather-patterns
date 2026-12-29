@@ -6,14 +6,14 @@
 
 ![Patrón gratis (PDF) de etiqueta de equipaje de cuero](https://www.leathercompass.com/es/design/luggage-tag.png)
 
-Etiqueta terminada: 67,3 × 114,9 mm (2,65 × 4,52 in). Admite una tarjeta de hasta 88,9 × 55 mm y la correa abarca asas de 100 mm a 140 mm de contorno. Piezas: 4, agujeros en todas las piezas: 180, hilo: 2,5 m, cuero: 1,94 dm² (0,21 pies²).
+Etiqueta terminada: 67 × 115 mm. Admite una tarjeta de hasta 89 × 55 mm y la correa abarca asas de 100 mm a 140 mm de contorno. Piezas: 4, cuero: 1,94 dm².
 
-| Pieza | Tamaño, mm | Tamaño, in | Grosor del cuero | Cortar | Agujeros |
-| --- | --- | --- | --- | --- | --- |
-| Frente | 67,3 × 114,9 | 2,65 × 4,52 | 1,6 mm (4 oz) | 1 | 72 |
-| Trasera | 67,3 × 114,9 | 2,65 × 4,52 | 1,6 mm (4 oz) | 1 | 72 |
-| Correa | 16 × 258,9 | 0,63 × 10,19 | 2 mm (5 oz) | 1 | 32 |
-| Trabilla | 8 × 52 | 0,31 × 2,05 | 1,6 mm (4 oz) | 1 | 4 |
+| Pieza | Tamaño, mm | Grosor del cuero | Cortar |
+| --- | --- | --- | --- |
+| Frente | 67 × 115 | 1,6 mm | 1 |
+| Trasera | 67 × 115 | 1,6 mm | 1 |
+| Correa | 16 × 259 | 2 mm | 1 |
+| Trabilla | 8 × 52 | 1,6 mm | 1 |
 
 ![Patrón gratis (PDF) de etiqueta de equipaje de cuero: PDF](https://www.leathercompass.com/es/design/luggage-tag-pattern.png)
 

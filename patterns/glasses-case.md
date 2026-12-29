@@ -6,12 +6,12 @@
 
 ![Free leather glasses case pattern (PDF)](https://www.leathercompass.com/en/design/glasses-case.png)
 
-Glasses case for 5.51 × 1.77 × 1.38 in (140 × 45 × 35 mm) glasses: 7.5 × 3.5 in (190.4 × 89 mm) empty, about 6.22 × 2.2 × 1.59 in (158 × 55.8 × 40.4 mm) with the glasses inside. Pieces: 2, stitching holes across all pieces: 166, thread: 1.8 yd, leather: 0.38 sq ft (3.56 dm²).
+Glasses case for 5.51 × 1.77 × 1.38 in glasses: 7.5 × 3.5 in empty, about 6.22 × 2.2 × 1.59 in with the glasses inside. Pieces: 2, leather: 0.38 sq ft.
 
-| Piece | Size, mm | Size, in | Leather thickness | Cut | Holes |
-| --- | --- | --- | --- | --- | --- |
-| Front panel | 190.4 × 61.6 | 7.5 × 2.43 | 4.5 oz (1.8 mm) | 1 | 83 |
-| Back panel with flap | 190.4 × 147.5 | 7.5 × 5.81 | 4.5 oz (1.8 mm) | 1 | 83 |
+| Piece | Size, in | Leather thickness | Cut |
+| --- | --- | --- | --- |
+| Front panel | 7.5 × 2.43 | 4.5 oz | 1 |
+| Back panel with flap | 7.5 × 5.81 | 4.5 oz | 1 |
 
 ![Free leather glasses case pattern (PDF): PDF](https://www.leathercompass.com/en/design/glasses-case-pattern.png)
 

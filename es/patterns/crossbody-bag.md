@@ -6,23 +6,23 @@
 
 ![Patrón gratis (PDF) de bolso bandolera de cuero](https://www.leathercompass.com/es/design/crossbody-bag.png)
 
-Bolso terminado, ancho × alto × fondo: 240 × 170 × 70 mm (9,45 × 6,69 × 2,76 in); capacidad de 2,8 l, correa regulable de 1050 mm a 1250 mm. Piezas: 19, agujeros en todas las piezas: 2056, hilo: 22,2 m, cuero: 27,38 dm² (2,95 pies²).
+Bolso terminado, ancho × alto × fondo: 240 × 170 × 70 mm; capacidad de 2,8 l, correa regulable de 1050 mm a 1250 mm. Piezas: 19, cuero: 27,38 dm².
 
-| Pieza | Tamaño, mm | Tamaño, in | Grosor del cuero | Cortar | Agujeros |
-| --- | --- | --- | --- | --- | --- |
-| Panel trasero | 254 × 184 | 10 × 7,24 | 1,2 mm (3 oz) | 1 | 329 |
-| Frente: arriba | 254 × 51,6 | 10 × 2,03 | 1,2 mm (3 oz) | 1 | 156 |
-| Frente: abajo | 254 × 133 | 10 × 5,24 | 1,2 mm (3 oz) | 1 | 204 |
-| Trasera del bolsillo | 254 × 148,4 | 10 × 5,84 | 0,6 mm (1,5 oz) | 1 | 214 |
-| Tira de la cremallera | 39,1 × 354 | 1,54 × 13,94 | 1,2 mm (3 oz) | 2 | 213 |
-| Fuelle inferior | 84 × 454 | 3,31 × 17,87 | 1,2 mm (3 oz) | 1 | 344 |
-| Trabilla | 28 × 72 | 1,1 × 2,83 | 1,2 mm (3 oz) | 2 | 52 |
-| Vivo | 18,1 × 392 | 0,71 × 15,43 | 0,6 mm (1,5 oz) | 4 | 0 |
-| Correa, parte corta | 20 × 368 | 0,79 × 14,49 | 2,4 mm (6 oz) | 1 | 92 |
-| Correa, parte larga | 20 × 1062 | 0,79 × 41,81 | 2,4 mm (6 oz) | 1 | 44 |
-| Pasador | 10 × 61 | 0,39 × 2,4 | 1,2 mm (3 oz) | 2 | 4 |
-| Tirador | 10 × 77 | 0,39 × 3,03 | 0,8 mm (2 oz) | 1 | 30 |
-| Bolsillo interior | 176,4 × 104 | 6,94 × 4,1 | 1,2 mm (3 oz) | 1 | 105 |
+| Pieza | Tamaño, mm | Grosor del cuero | Cortar |
+| --- | --- | --- | --- |
+| Panel trasero | 254 × 184 | 1,2 mm | 1 |
+| Frente: arriba | 254 × 52 | 1,2 mm | 1 |
+| Frente: abajo | 254 × 133 | 1,2 mm | 1 |
+| Trasera del bolsillo | 254 × 148 | 0,6 mm | 1 |
+| Tira de la cremallera | 39 × 354 | 1,2 mm | 2 |
+| Fuelle inferior | 84 × 454 | 1,2 mm | 1 |
+| Trabilla | 28 × 72 | 1,2 mm | 2 |
+| Vivo | 18 × 392 | 0,6 mm | 4 |
+| Correa, parte corta | 20 × 368 | 2,4 mm | 1 |
+| Correa, parte larga | 20 × 1062 | 2,4 mm | 1 |
+| Pasador | 10 × 61 | 1,2 mm | 2 |
+| Tirador | 10 × 77 | 0,8 mm | 1 |
+| Bolsillo interior | 176 × 104 | 1,2 mm | 1 |
 
 ![Patrón gratis (PDF) de bolso bandolera de cuero: PDF](https://www.leathercompass.com/es/design/crossbody-bag-pattern.png)
 

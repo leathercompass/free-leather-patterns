@@ -6,20 +6,20 @@
 
 ![Patrón gratis (PDF) de billetera bifold de cuero](https://www.leathercompass.com/es/design/bifold.png)
 
-Billetera bifold terminada: 235,1 × 91 mm (9,26 × 3,58 in) abierta y 109,6 × 91 mm (4,31 × 3,58 in) cerrada, ranuras para tarjetas: 6 y un compartimento para billetes a lo largo. Piezas: 10, agujeros en todas las piezas: 706, hilo: 6,5 m, cuero: 7,6 dm² (0,82 pies²).
+Billetera bifold terminada: 235 × 91 mm abierta y 110 × 91 mm cerrada, ranuras para tarjetas: 6 y un compartimento para billetes a lo largo. Piezas: 10, cuero: 8,23 dm².
 
-| Pieza | Tamaño, mm | Tamaño, in | Grosor del cuero | Cortar | Agujeros |
-| --- | --- | --- | --- | --- | --- |
-| Pieza exterior | 235,1 × 91 | 9,26 × 3,58 | 1,2 mm (3 oz) | 1 | 106 |
-| Pared del compartimento para billetes | 222,4 × 91 | 8,76 × 3,58 | 1 mm (2,5 oz) | 1 | 208 |
-| Forro izquierdo | 100,7 × 91 | 3,96 × 3,58 | 1 mm (2,5 oz) | 1 | 116 |
-| Forro derecho | 100,7 × 91 | 3,96 × 3,58 | 1 mm (2,5 oz) | 1 | 116 |
-| Ranura izquierda 1 | 100,7 × 46,3 | 3,96 × 1,82 | 0,8 mm (2 oz) | 1 | 14 |
-| Ranura izquierda 2 | 100,7 × 46,3 | 3,96 × 1,82 | 0,8 mm (2 oz) | 1 | 14 |
-| Ranura izquierda 3 | 100,7 × 46,3 | 3,96 × 1,82 | 0,8 mm (2 oz) | 1 | 52 |
-| Ranura derecha 1 | 100,7 × 46,3 | 3,96 × 1,82 | 0,8 mm (2 oz) | 1 | 14 |
-| Ranura derecha 2 | 100,7 × 46,3 | 3,96 × 1,82 | 0,8 mm (2 oz) | 1 | 14 |
-| Ranura derecha 3 | 100,7 × 46,3 | 3,96 × 1,82 | 0,8 mm (2 oz) | 1 | 52 |
+| Pieza | Tamaño, mm | Grosor del cuero | Cortar |
+| --- | --- | --- | --- |
+| Pieza exterior | 243 × 95 | 1,2 mm | 1 |
+| Pared del compartimento para billetes | 230 × 95 | 1 mm | 1 |
+| Forro izquierdo | 105 × 95 | 1 mm | 1 |
+| Forro derecho | 105 × 95 | 1 mm | 1 |
+| Ranura izquierda 1 | 105 × 46 | 0,8 mm | 1 |
+| Ranura izquierda 2 | 105 × 46 | 0,8 mm | 1 |
+| Ranura izquierda 3 | 105 × 50 | 0,8 mm | 1 |
+| Ranura derecha 1 | 105 × 46 | 0,8 mm | 1 |
+| Ranura derecha 2 | 105 × 46 | 0,8 mm | 1 |
+| Ranura derecha 3 | 105 × 50 | 0,8 mm | 1 |
 
 ![Patrón gratis (PDF) de billetera bifold de cuero: PDF](https://www.leathercompass.com/es/design/bifold-pattern.png)
 
@@ -45,6 +45,8 @@ Billetera bifold terminada: 235,1 × 91 mm (9,26 × 3,58 in) abierta y 109,6 × 
 | Radio de las esquinas | 0–20 mm | 6 mm |
 
 Cincel de costura: francés (3,38 mm), rombo (4 mm), oliva (3,85 mm), redondo (3 mm). Por defecto: francés, 3,38 mm.
+
+El margen de recorte por los lados y por abajo es de 2–10 mm, 4 mm por defecto: se pegan las capas y después se recorta el borde y se perfora la costura. Se puede desactivar.
 
 ## Cómo está hecha la billetera bifold
 

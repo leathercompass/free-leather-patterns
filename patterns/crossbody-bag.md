@@ -6,23 +6,23 @@
 
 ![Free leather crossbody bag pattern (PDF)](https://www.leathercompass.com/en/design/crossbody-bag.png)
 
-Finished bag, width × height × depth: 9.5 × 6.75 × 2.75 in (241.3 × 171.5 × 69.9 mm); capacity 2.8 L, strap adjusts from 41.63 in to 49.5 in. Pieces: 19, stitching holes across all pieces: 2063, thread: 24.4 yd, leather: 2.91 sq ft (27.04 dm²).
+Finished bag, width × height × depth: 9.5 × 6.75 × 2.75 in; capacity 2.8 L, strap adjusts from 41.63 in to 49.5 in. Pieces: 19, leather: 2.91 sq ft.
 
-| Piece | Size, mm | Size, in | Leather thickness | Cut | Holes |
-| --- | --- | --- | --- | --- | --- |
-| Back panel | 254 × 184.2 | 10 × 7.25 | 3 oz (1.2 mm) | 1 | 330 |
-| Front: top | 254 × 49.8 | 10 × 1.96 | 3 oz (1.2 mm) | 1 | 156 |
-| Front: bottom | 254 × 135 | 10 × 5.31 | 3 oz (1.2 mm) | 1 | 207 |
-| Pocket back | 254 × 150.4 | 10 × 5.92 | 1.5 oz (0.6 mm) | 1 | 216 |
-| Zipper gusset strip | 38.4 × 356 | 1.51 × 14.01 | 3 oz (1.2 mm) | 2 | 214 |
-| Lower gusset | 82.6 × 457.6 | 3.25 × 18.01 | 3 oz (1.2 mm) | 1 | 344 |
-| D-ring tab | 27.1 × 72 | 1.06 × 2.83 | 3 oz (1.2 mm) | 2 | 52 |
-| Piping | 16.8 × 394.8 | 0.66 × 15.54 | 1.5 oz (0.6 mm) | 4 | 0 |
-| Strap, short part | 19.1 × 368 | 0.75 × 14.49 | 6 oz (2.4 mm) | 1 | 92 |
-| Strap, long part | 19.1 × 1,069.3 | 0.75 × 42.1 | 6 oz (2.4 mm) | 1 | 44 |
-| Keeper | 10 × 59 | 0.39 × 2.32 | 3 oz (1.2 mm) | 2 | 4 |
-| Zipper pull | 10 × 77 | 0.39 × 3.03 | 2 oz (0.8 mm) | 1 | 30 |
-| Inner pocket | 175.1 × 104 | 6.89 × 4.1 | 3 oz (1.2 mm) | 1 | 104 |
+| Piece | Size, in | Leather thickness | Cut |
+| --- | --- | --- | --- |
+| Back panel | 10 × 7.25 | 3 oz | 1 |
+| Front: top | 10 × 1.96 | 3 oz | 1 |
+| Front: bottom | 10 × 5.31 | 3 oz | 1 |
+| Pocket back | 10 × 5.92 | 1.5 oz | 1 |
+| Zipper gusset strip | 1.51 × 14.01 | 3 oz | 2 |
+| Lower gusset | 3.25 × 18.01 | 3 oz | 1 |
+| D-ring tab | 1.06 × 2.83 | 3 oz | 2 |
+| Piping | 0.66 × 15.54 | 1.5 oz | 4 |
+| Strap, short part | 0.75 × 14.49 | 6 oz | 1 |
+| Strap, long part | 0.75 × 42.1 | 6 oz | 1 |
+| Keeper | 0.39 × 2.32 | 3 oz | 2 |
+| Zipper pull | 0.39 × 3.03 | 2 oz | 1 |
+| Inner pocket | 6.89 × 4.1 | 3 oz | 1 |
 
 ![Free leather crossbody bag pattern (PDF): PDF](https://www.leathercompass.com/en/design/crossbody-bag-pattern.png)
 

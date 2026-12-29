@@ -6,18 +6,18 @@
 
 ![Patrón gratis (PDF) de bolso para móvil de cuero](https://www.leathercompass.com/es/design/phone-bag.png)
 
-Bolso terminado, ancho × alto: 135 × 180,7 mm (5,31 × 7,11 in), con unos 28 mm de grosor lleno. Caben un móvil de hasta 82 × 168 × 12 mm y un pasaporte de 88 × 125 × 5 mm. Piezas: 9, agujeros en todas las piezas: 714, hilo: 8,2 m, cuero: 12,97 dm² (1,4 pies²).
+Bolso terminado, ancho × alto: 135 × 181 mm, con unos 28 mm de grosor lleno. Caben un móvil de hasta 82 × 168 × 12 mm y un pasaporte de 88 × 125 × 5 mm. Piezas: 9, cuero: 12,97 dm².
 
-| Pieza | Tamaño, mm | Tamaño, in | Grosor del cuero | Cortar | Agujeros |
-| --- | --- | --- | --- | --- | --- |
-| Trasera con solapa | 135 × 282,6 | 5,31 × 11,13 | 1,4 mm (3,5 oz) | 1 | 149 |
-| Frente | 135 × 168,7 | 5,31 × 6,64 | 1,4 mm (3,5 oz) | 1 | 112 |
-| Bolsillo del pasaporte | 135 × 148,7 | 5,31 × 5,85 | 1,4 mm (3,5 oz) | 1 | 102 |
-| Bolsillo para tarjetas | 103 × 63 | 4,06 × 2,48 | 1,4 mm (3,5 oz) | 1 | 53 |
-| Trasera rígida | 177 × 180,7 | 6,97 × 7,11 | 2,5 mm (6,3 oz) | 1 | 202 |
-| Correa, parte corta | 12 × 368 | 0,47 × 14,49 | 2 mm (5 oz) | 1 | 60 |
-| Correa, parte larga | 12 × 1012 | 0,47 × 39,84 | 2 mm (5 oz) | 1 | 28 |
-| Pasador | 10 × 44 | 0,39 × 1,73 | 1,4 mm (3,5 oz) | 2 | 4 |
+| Pieza | Tamaño, mm | Grosor del cuero | Cortar |
+| --- | --- | --- | --- |
+| Trasera con solapa | 135 × 283 | 1,4 mm | 1 |
+| Frente | 135 × 169 | 1,4 mm | 1 |
+| Bolsillo del pasaporte | 135 × 149 | 1,4 mm | 1 |
+| Bolsillo para tarjetas | 103 × 63 | 1,4 mm | 1 |
+| Trasera rígida | 177 × 181 | 2,5 mm | 1 |
+| Correa, parte corta | 12 × 368 | 2 mm | 1 |
+| Correa, parte larga | 12 × 1012 | 2 mm | 1 |
+| Pasador | 10 × 44 | 1,4 mm | 2 |
 
 ![Patrón gratis (PDF) de bolso para móvil de cuero: PDF](https://www.leathercompass.com/es/design/phone-bag-pattern.png)
 

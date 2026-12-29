@@ -6,18 +6,18 @@
 
 ![Free leather phone bag pattern (PDF)](https://www.leathercompass.com/en/design/phone-bag.png)
 
-Finished bag, width × height: 5.31 × 7.12 in (135 × 181 mm), about 1.1 in thick when full. It holds a phone up to 3.23 × 6.61 × 0.47 in and a passport of 3.46 × 4.92 × 0.2 in. Pieces: 9, stitching holes across all pieces: 714, thread: 8.9 yd, leather: 1.41 sq ft (13.09 dm²).
+Finished bag, width × height: 5.31 × 7.12 in, about 1.1 in thick when full. It holds a phone up to 3.23 × 6.61 × 0.47 in and a passport of 3.46 × 4.92 × 0.2 in. Pieces: 9, leather: 1.41 sq ft.
 
-| Piece | Size, mm | Size, in | Leather thickness | Cut | Holes |
-| --- | --- | --- | --- | --- | --- |
-| Back with flap | 135 × 282.9 | 5.31 × 11.14 | 3.5 oz (1.4 mm) | 1 | 149 |
-| Front | 135 × 169 | 5.31 × 6.65 | 3.5 oz (1.4 mm) | 1 | 112 |
-| Passport pocket | 135 × 149 | 5.31 × 5.86 | 3.5 oz (1.4 mm) | 1 | 102 |
-| Card pocket | 103 × 63 | 4.06 × 2.48 | 3.5 oz (1.4 mm) | 1 | 53 |
-| Stiff back plate | 177 × 181 | 6.97 × 7.12 | 6.3 oz (2.5 mm) | 1 | 202 |
-| Strap, short part | 12.7 × 368 | 0.5 × 14.49 | 5 oz (2 mm) | 1 | 60 |
-| Strap, long part | 12.7 × 1,018.5 | 0.5 × 40.1 | 5 oz (2 mm) | 1 | 28 |
-| Keeper | 10 × 45 | 0.39 × 1.77 | 3.5 oz (1.4 mm) | 2 | 4 |
+| Piece | Size, in | Leather thickness | Cut |
+| --- | --- | --- | --- |
+| Back with flap | 5.31 × 11.14 | 3.5 oz | 1 |
+| Front | 5.31 × 6.65 | 3.5 oz | 1 |
+| Passport pocket | 5.31 × 5.86 | 3.5 oz | 1 |
+| Card pocket | 4.06 × 2.48 | 3.5 oz | 1 |
+| Stiff back plate | 6.97 × 7.12 | 6.3 oz | 1 |
+| Strap, short part | 0.5 × 14.49 | 5 oz | 1 |
+| Strap, long part | 0.5 × 40.1 | 5 oz | 1 |
+| Keeper | 0.39 × 1.77 | 3.5 oz | 2 |
 
 ![Free leather phone bag pattern (PDF): PDF](https://www.leathercompass.com/en/design/phone-bag-pattern.png)
 

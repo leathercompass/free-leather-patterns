@@ -6,14 +6,14 @@
 
 ![Patrón gratis (PDF) de funda de cuero para libreta o cuaderno](https://www.leathercompass.com/es/design/notebook-cover.png)
 
-Funda terminada para una libreta de 148 × 210 × 15 mm (5,83 × 8,27 × 0,59 in): 331,8 × 230,1 mm (13,06 × 9,06 in) abierta, lomo de 17,5 mm (0,69 in), solapas de 76,3 mm (3 in). Piezas: 4, agujeros en todas las piezas: 550, hilo: 4,2 m, cuero: 11,25 dm² (1,21 pies²).
+Funda terminada para una libreta de 148 × 210 × 15 mm: 332 × 230 mm abierta, lomo de 18 mm, solapas de 76 mm. Piezas: 4, cuero: 11,25 dm².
 
-| Pieza | Tamaño, mm | Tamaño, in | Grosor del cuero | Cortar | Agujeros |
-| --- | --- | --- | --- | --- | --- |
-| Pieza exterior | 331,8 × 230,1 | 13,06 × 9,06 | 1,6 mm (4 oz) | 1 | 322 |
-| Solapa izquierda | 76,3 × 230,1 | 3,01 × 9,06 | 1,2 mm (3 oz) | 1 | 108 |
-| Solapa derecha | 76,3 × 230,1 | 3,01 × 9,06 | 1,2 mm (3 oz) | 1 | 108 |
-| Portabolígrafos | 53,3 × 20,3 | 2,1 × 0,8 | 1,2 mm (3 oz) | 1 | 12 |
+| Pieza | Tamaño, mm | Grosor del cuero | Cortar |
+| --- | --- | --- | --- |
+| Pieza exterior | 332 × 230 | 1,6 mm | 1 |
+| Solapa izquierda | 76 × 230 | 1,2 mm | 1 |
+| Solapa derecha | 76 × 230 | 1,2 mm | 1 |
+| Portabolígrafos | 53 × 20 | 1,2 mm | 1 |
 
 ![Patrón gratis (PDF) de funda de cuero para libreta o cuaderno: PDF](https://www.leathercompass.com/es/design/notebook-cover-pattern.png)
 

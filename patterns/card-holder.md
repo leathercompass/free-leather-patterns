@@ -6,16 +6,16 @@
 
 ![Free leather card holder pattern (PDF)](https://www.leathercompass.com/en/design/card-holder.png)
 
-Finished card holder: 3.92 × 3.05 in (99.6 × 77.5 mm), card slots: 4, plus a bill compartment between the panels. Pieces: 6, stitching holes across all pieces: 356, thread: 3.6 yd, leather: 0.32 sq ft (2.98 dm²).
+Finished card holder: 3.92 × 3.05 in, card slots: 4, plus a bill compartment between the panels. Pieces: 6, leather: 0.35 sq ft.
 
-| Piece | Size, mm | Size, in | Leather thickness | Cut | Holes |
-| --- | --- | --- | --- | --- | --- |
-| Back panel | 99.6 × 77.5 | 3.92 × 3.05 | 2.5 oz (1 mm) | 1 | 94 |
-| Front panel | 99.6 × 77.5 | 3.92 × 3.05 | 2.5 oz (1 mm) | 1 | 94 |
-| Front slot 1 | 99.6 × 44.9 | 3.92 × 1.77 | 2 oz (0.8 mm) | 1 | 33 |
-| Front slot 2 | 99.6 × 44.9 | 3.92 × 1.77 | 2 oz (0.8 mm) | 1 | 51 |
-| Back slot 1 | 99.6 × 44.9 | 3.92 × 1.77 | 2 oz (0.8 mm) | 1 | 33 |
-| Back slot 2 | 99.6 × 44.9 | 3.92 × 1.77 | 2 oz (0.8 mm) | 1 | 51 |
+| Piece | Size, in | Leather thickness | Cut |
+| --- | --- | --- | --- |
+| Back panel | 4.17 × 3.18 | 2.5 oz | 1 |
+| Front panel | 4.17 × 3.18 | 2.5 oz | 1 |
+| Front slot 1 | 4.17 × 1.77 | 2 oz | 1 |
+| Front slot 2 | 4.17 × 1.89 | 2 oz | 1 |
+| Back slot 1 | 4.17 × 1.77 | 2 oz | 1 |
+| Back slot 2 | 4.17 × 1.89 | 2 oz | 1 |
 
 ![Free leather card holder pattern (PDF): PDF](https://www.leathercompass.com/en/design/card-holder-pattern.png)
 
@@ -40,6 +40,8 @@ Finished card holder: 3.92 × 3.05 in (99.6 × 77.5 mm), card slots: 4, plus a b
 | Corner radius | 0–20 mm | 6 mm |
 
 Stitching iron: French (3.38 mm), Diamond (4 mm), Olive (3.85 mm), Round (3 mm). Default: French, 3.38 mm.
+
+Trimming allowance at the sides and bottom is 2–10 mm, 1/8 in by default: glue the layers, then trim the edge and punch the seam. It can be turned off.
 
 ## How the card holder is built
 

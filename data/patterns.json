@@ -12,55 +12,43 @@
         "A4": "https://www.leathercompass.com/en/design/card-holder-a4.pdf",
         "Letter": "https://www.leathercompass.com/en/design/card-holder-letter.pdf"
       },
-      "default_result": "Finished card holder: 3.92 × 3.05 in (99.6 × 77.5 mm), card slots: 4, plus a bill compartment between the panels. Pieces: 6, stitching holes across all pieces: 356, thread: 3.6 yd, leather: 0.32 sq ft (2.98 dm²).",
+      "default_result": "Finished card holder: 3.92 × 3.05 in, card slots: 4, plus a bill compartment between the panels. Pieces: 6, leather: 0.35 sq ft.",
       "pieces": [
         {
           "Piece": "Back panel",
-          "Size, mm": "99.6 × 77.5",
-          "Size, in": "3.92 × 3.05",
-          "Leather thickness": "2.5 oz (1 mm)",
-          "Cut": "1",
-          "Holes": "94"
+          "Size, in": "4.17 × 3.18",
+          "Leather thickness": "2.5 oz",
+          "Cut": "1"
         },
         {
           "Piece": "Front panel",
-          "Size, mm": "99.6 × 77.5",
-          "Size, in": "3.92 × 3.05",
-          "Leather thickness": "2.5 oz (1 mm)",
-          "Cut": "1",
-          "Holes": "94"
+          "Size, in": "4.17 × 3.18",
+          "Leather thickness": "2.5 oz",
+          "Cut": "1"
         },
         {
           "Piece": "Front slot 1",
-          "Size, mm": "99.6 × 44.9",
-          "Size, in": "3.92 × 1.77",
-          "Leather thickness": "2 oz (0.8 mm)",
-          "Cut": "1",
-          "Holes": "33"
+          "Size, in": "4.17 × 1.77",
+          "Leather thickness": "2 oz",
+          "Cut": "1"
         },
         {
           "Piece": "Front slot 2",
-          "Size, mm": "99.6 × 44.9",
-          "Size, in": "3.92 × 1.77",
-          "Leather thickness": "2 oz (0.8 mm)",
-          "Cut": "1",
-          "Holes": "51"
+          "Size, in": "4.17 × 1.89",
+          "Leather thickness": "2 oz",
+          "Cut": "1"
         },
         {
           "Piece": "Back slot 1",
-          "Size, mm": "99.6 × 44.9",
-          "Size, in": "3.92 × 1.77",
-          "Leather thickness": "2 oz (0.8 mm)",
-          "Cut": "1",
-          "Holes": "33"
+          "Size, in": "4.17 × 1.77",
+          "Leather thickness": "2 oz",
+          "Cut": "1"
         },
         {
           "Piece": "Back slot 2",
-          "Size, mm": "99.6 × 44.9",
-          "Size, in": "3.92 × 1.77",
-          "Leather thickness": "2 oz (0.8 mm)",
-          "Cut": "1",
-          "Holes": "51"
+          "Size, in": "4.17 × 1.89",
+          "Leather thickness": "2 oz",
+          "Cut": "1"
         }
       ],
       "parameters": [
@@ -150,87 +138,67 @@
         "A4": "https://www.leathercompass.com/en/design/bifold-a4.pdf",
         "Letter": "https://www.leathercompass.com/en/design/bifold-letter.pdf"
       },
-      "default_result": "Finished bifold wallet: 9.26 × 3.58 in (235.1 × 91 mm) open and 4.31 × 3.58 in (109.6 × 91 mm) folded, card slots: 6, plus a full-length bill compartment. Pieces: 10, stitching holes across all pieces: 706, thread: 7.1 yd, leather: 0.82 sq ft (7.6 dm²).",
+      "default_result": "Finished bifold wallet: 9.26 × 3.58 in open and 4.31 × 3.58 in folded, card slots: 6, plus a full-length bill compartment. Pieces: 10, leather: 0.87 sq ft.",
       "pieces": [
         {
           "Piece": "Outer panel",
-          "Size, mm": "235.1 × 91",
-          "Size, in": "9.26 × 3.58",
-          "Leather thickness": "3 oz (1.2 mm)",
-          "Cut": "1",
-          "Holes": "106"
+          "Size, in": "9.51 × 3.71",
+          "Leather thickness": "3 oz",
+          "Cut": "1"
         },
         {
           "Piece": "Bill pocket wall",
-          "Size, mm": "222.4 × 91",
-          "Size, in": "8.76 × 3.58",
-          "Leather thickness": "2.5 oz (1 mm)",
-          "Cut": "1",
-          "Holes": "208"
+          "Size, in": "9.01 × 3.71",
+          "Leather thickness": "2.5 oz",
+          "Cut": "1"
         },
         {
           "Piece": "Left lining",
-          "Size, mm": "100.7 × 91",
-          "Size, in": "3.96 × 3.58",
-          "Leather thickness": "2.5 oz (1 mm)",
-          "Cut": "1",
-          "Holes": "116"
+          "Size, in": "4.09 × 3.71",
+          "Leather thickness": "2.5 oz",
+          "Cut": "1"
         },
         {
           "Piece": "Right lining",
-          "Size, mm": "100.7 × 91",
-          "Size, in": "3.96 × 3.58",
-          "Leather thickness": "2.5 oz (1 mm)",
-          "Cut": "1",
-          "Holes": "116"
+          "Size, in": "4.09 × 3.71",
+          "Leather thickness": "2.5 oz",
+          "Cut": "1"
         },
         {
           "Piece": "Left slot 1",
-          "Size, mm": "100.7 × 46.3",
-          "Size, in": "3.96 × 1.82",
-          "Leather thickness": "2 oz (0.8 mm)",
-          "Cut": "1",
-          "Holes": "14"
+          "Size, in": "4.09 × 1.82",
+          "Leather thickness": "2 oz",
+          "Cut": "1"
         },
         {
           "Piece": "Left slot 2",
-          "Size, mm": "100.7 × 46.3",
-          "Size, in": "3.96 × 1.82",
-          "Leather thickness": "2 oz (0.8 mm)",
-          "Cut": "1",
-          "Holes": "14"
+          "Size, in": "4.09 × 1.82",
+          "Leather thickness": "2 oz",
+          "Cut": "1"
         },
         {
           "Piece": "Left slot 3",
-          "Size, mm": "100.7 × 46.3",
-          "Size, in": "3.96 × 1.82",
-          "Leather thickness": "2 oz (0.8 mm)",
-          "Cut": "1",
-          "Holes": "52"
+          "Size, in": "4.09 × 1.95",
+          "Leather thickness": "2 oz",
+          "Cut": "1"
         },
         {
           "Piece": "Right slot 1",
-          "Size, mm": "100.7 × 46.3",
-          "Size, in": "3.96 × 1.82",
-          "Leather thickness": "2 oz (0.8 mm)",
-          "Cut": "1",
-          "Holes": "14"
+          "Size, in": "4.09 × 1.82",
+          "Leather thickness": "2 oz",
+          "Cut": "1"
         },
         {
           "Piece": "Right slot 2",
-          "Size, mm": "100.7 × 46.3",
-          "Size, in": "3.96 × 1.82",
-          "Leather thickness": "2 oz (0.8 mm)",
-          "Cut": "1",
-          "Holes": "14"
+          "Size, in": "4.09 × 1.82",
+          "Leather thickness": "2 oz",
+          "Cut": "1"
         },
         {
           "Piece": "Right slot 3",
-          "Size, mm": "100.7 × 46.3",
-          "Size, in": "3.96 × 1.82",
-          "Leather thickness": "2 oz (0.8 mm)",
-          "Cut": "1",
-          "Holes": "52"
+          "Size, in": "4.09 × 1.95",
+          "Leather thickness": "2 oz",
+          "Cut": "1"
         }
       ],
       "parameters": [
@@ -325,127 +293,97 @@
         "A4": "https://www.leathercompass.com/en/design/long-wallet-a4.pdf",
         "Letter": "https://www.leathercompass.com/en/design/long-wallet-letter.pdf"
       },
-      "default_result": "Finished long wallet: 7.63 × 3.38 in (193.9 × 85.7 mm) closed, body cut at 10.37 × 7.63 in (263.5 × 193.9 mm), card slots: 12; bills up to 6.3 × 3.03 in (160 × 77 mm) lie flat. Pieces: 15, stitching holes across all pieces: 1636, thread: 18.9 yd, leather: 1.88 sq ft (17.49 dm²).",
+      "default_result": "Finished long wallet: 7.63 × 3.38 in closed, body cut at 10.37 × 7.63 in, card slots: 12; bills up to 6.3 × 3.03 in lie flat. Pieces: 15, leather: 1.88 sq ft.",
       "pieces": [
         {
           "Piece": "Body with flap",
-          "Size, mm": "263.5 × 193.9",
           "Size, in": "10.37 × 7.63",
-          "Leather thickness": "3 oz (1.2 mm)",
-          "Cut": "1",
-          "Holes": "220"
+          "Leather thickness": "3 oz",
+          "Cut": "1"
         },
         {
           "Piece": "Flap lining",
-          "Size, mm": "54 × 193.9",
           "Size, in": "2.13 × 7.63",
-          "Leather thickness": "2.5 oz (1 mm)",
-          "Cut": "1",
-          "Holes": "124"
+          "Leather thickness": "2.5 oz",
+          "Cut": "1"
         },
         {
           "Piece": "Back wall panel",
-          "Size, mm": "85.7 × 193.9",
           "Size, in": "3.38 × 7.63",
-          "Leather thickness": "2.5 oz (1 mm)",
-          "Cut": "1",
-          "Holes": "217"
+          "Leather thickness": "2.5 oz",
+          "Cut": "1"
         },
         {
           "Piece": "Back wall slot 1",
-          "Size, mm": "47.3 × 193.9",
           "Size, in": "1.86 × 7.63",
-          "Leather thickness": "2 oz (0.8 mm)",
-          "Cut": "1",
-          "Holes": "68"
+          "Leather thickness": "2 oz",
+          "Cut": "1"
         },
         {
           "Piece": "Back wall slot 2",
-          "Size, mm": "47.3 × 193.9",
           "Size, in": "1.86 × 7.63",
-          "Leather thickness": "2 oz (0.8 mm)",
-          "Cut": "1",
-          "Holes": "68"
+          "Leather thickness": "2 oz",
+          "Cut": "1"
         },
         {
           "Piece": "Back wall slot 3",
-          "Size, mm": "46.3 × 193.9",
           "Size, in": "1.82 × 7.63",
-          "Leather thickness": "2 oz (0.8 mm)",
-          "Cut": "1",
-          "Holes": "92"
+          "Leather thickness": "2 oz",
+          "Cut": "1"
         },
         {
           "Piece": "Divider, rear side",
-          "Size, mm": "85.7 × 193.9",
           "Size, in": "3.38 × 7.63",
-          "Leather thickness": "2.5 oz (1 mm)",
-          "Cut": "1",
-          "Holes": "156"
+          "Leather thickness": "2.5 oz",
+          "Cut": "1"
         },
         {
           "Piece": "Divider, front side",
-          "Size, mm": "85.7 × 193.9",
           "Size, in": "3.38 × 7.63",
-          "Leather thickness": "2.5 oz (1 mm)",
-          "Cut": "1",
-          "Holes": "271"
+          "Leather thickness": "2.5 oz",
+          "Cut": "1"
         },
         {
           "Piece": "Divider slot 1",
-          "Size, mm": "47.3 × 193.9",
           "Size, in": "1.86 × 7.63",
-          "Leather thickness": "2 oz (0.8 mm)",
-          "Cut": "1",
-          "Holes": "68"
+          "Leather thickness": "2 oz",
+          "Cut": "1"
         },
         {
           "Piece": "Divider slot 2",
-          "Size, mm": "47.3 × 193.9",
           "Size, in": "1.86 × 7.63",
-          "Leather thickness": "2 oz (0.8 mm)",
-          "Cut": "1",
-          "Holes": "68"
+          "Leather thickness": "2 oz",
+          "Cut": "1"
         },
         {
           "Piece": "Divider slot 3",
-          "Size, mm": "46.3 × 193.9",
           "Size, in": "1.82 × 7.63",
-          "Leather thickness": "2 oz (0.8 mm)",
-          "Cut": "1",
-          "Holes": "92"
+          "Leather thickness": "2 oz",
+          "Cut": "1"
         },
         {
           "Piece": "Gusset 1",
-          "Size, mm": "70 × 87.2",
           "Size, in": "2.76 × 3.43",
-          "Leather thickness": "2 oz (0.8 mm)",
-          "Cut": "1",
-          "Holes": "48"
+          "Leather thickness": "2 oz",
+          "Cut": "1"
         },
         {
           "Piece": "Gusset 2",
-          "Size, mm": "70 × 87.2",
           "Size, in": "2.76 × 3.43",
-          "Leather thickness": "2 oz (0.8 mm)",
-          "Cut": "1",
-          "Holes": "48"
+          "Leather thickness": "2 oz",
+          "Cut": "1"
         },
         {
           "Piece": "Gusset 3",
-          "Size, mm": "70 × 87.2",
           "Size, in": "2.76 × 3.43",
-          "Leather thickness": "2 oz (0.8 mm)",
-          "Cut": "1",
-          "Holes": "48"
+          "Leather thickness": "2 oz",
+          "Cut": "1"
         },
         {
           "Piece": "Gusset 4",
-          "Size, mm": "70 × 87.2",
           "Size, in": "2.76 × 3.43",
-          "Leather thickness": "2 oz (0.8 mm)",
-          "Cut": "1",
-          "Holes": "48"
+          "Leather thickness": "2 oz",
+          "Cut": "1"
         }
       ],
       "parameters": [
@@ -560,31 +498,25 @@
         "A4": "https://www.leathercompass.com/en/design/tote-bag-a4.pdf",
         "Letter": "https://www.leathercompass.com/en/design/tote-bag-letter.pdf"
       },
-      "default_result": "Finished tote, width × height × depth: 12 × 10 × 3 in (304.8 × 254 × 76.2 mm); capacity 5.9 L. Pieces: 5, stitching holes across all pieces: 1052, thread: 16.2 yd, leather: 3.07 sq ft (28.5 dm²).",
+      "default_result": "Finished tote, width × height × depth: 12 × 10 × 3 in; capacity 5.9 L. Pieces: 5, leather: 3.07 sq ft.",
       "pieces": [
         {
           "Piece": "Bottom",
-          "Size, mm": "393.7 × 216.2",
           "Size, in": "15.5 × 8.51",
-          "Leather thickness": "4.5 oz (1.8 mm)",
-          "Cut": "1",
-          "Holes": "332"
+          "Leather thickness": "4.5 oz",
+          "Cut": "1"
         },
         {
           "Piece": "Panel",
-          "Size, mm": "393.7 × 226.8",
           "Size, in": "15.5 × 8.93",
-          "Leather thickness": "4.5 oz (1.8 mm)",
-          "Cut": "2",
-          "Holes": "324"
+          "Leather thickness": "4.5 oz",
+          "Cut": "2"
         },
         {
           "Piece": "Handle",
-          "Size, mm": "19.1 × 692.2",
           "Size, in": "0.75 × 27.25",
-          "Leather thickness": "5 oz (2 mm)",
-          "Cut": "2",
-          "Holes": "36"
+          "Leather thickness": "5 oz",
+          "Cut": "2"
         }
       ],
       "parameters": [
@@ -664,111 +596,85 @@
         "A4": "https://www.leathercompass.com/en/design/crossbody-bag-a4.pdf",
         "Letter": "https://www.leathercompass.com/en/design/crossbody-bag-letter.pdf"
       },
-      "default_result": "Finished bag, width × height × depth: 9.5 × 6.75 × 2.75 in (241.3 × 171.5 × 69.9 mm); capacity 2.8 L, strap adjusts from 41.63 in to 49.5 in. Pieces: 19, stitching holes across all pieces: 2063, thread: 24.4 yd, leather: 2.91 sq ft (27.04 dm²).",
+      "default_result": "Finished bag, width × height × depth: 9.5 × 6.75 × 2.75 in; capacity 2.8 L, strap adjusts from 41.63 in to 49.5 in. Pieces: 19, leather: 2.91 sq ft.",
       "pieces": [
         {
           "Piece": "Back panel",
-          "Size, mm": "254 × 184.2",
           "Size, in": "10 × 7.25",
-          "Leather thickness": "3 oz (1.2 mm)",
-          "Cut": "1",
-          "Holes": "330"
+          "Leather thickness": "3 oz",
+          "Cut": "1"
         },
         {
           "Piece": "Front: top",
-          "Size, mm": "254 × 49.8",
           "Size, in": "10 × 1.96",
-          "Leather thickness": "3 oz (1.2 mm)",
-          "Cut": "1",
-          "Holes": "156"
+          "Leather thickness": "3 oz",
+          "Cut": "1"
         },
         {
           "Piece": "Front: bottom",
-          "Size, mm": "254 × 135",
           "Size, in": "10 × 5.31",
-          "Leather thickness": "3 oz (1.2 mm)",
-          "Cut": "1",
-          "Holes": "207"
+          "Leather thickness": "3 oz",
+          "Cut": "1"
         },
         {
           "Piece": "Pocket back",
-          "Size, mm": "254 × 150.4",
           "Size, in": "10 × 5.92",
-          "Leather thickness": "1.5 oz (0.6 mm)",
-          "Cut": "1",
-          "Holes": "216"
+          "Leather thickness": "1.5 oz",
+          "Cut": "1"
         },
         {
           "Piece": "Zipper gusset strip",
-          "Size, mm": "38.4 × 356",
           "Size, in": "1.51 × 14.01",
-          "Leather thickness": "3 oz (1.2 mm)",
-          "Cut": "2",
-          "Holes": "214"
+          "Leather thickness": "3 oz",
+          "Cut": "2"
         },
         {
           "Piece": "Lower gusset",
-          "Size, mm": "82.6 × 457.6",
           "Size, in": "3.25 × 18.01",
-          "Leather thickness": "3 oz (1.2 mm)",
-          "Cut": "1",
-          "Holes": "344"
+          "Leather thickness": "3 oz",
+          "Cut": "1"
         },
         {
           "Piece": "D-ring tab",
-          "Size, mm": "27.1 × 72",
           "Size, in": "1.06 × 2.83",
-          "Leather thickness": "3 oz (1.2 mm)",
-          "Cut": "2",
-          "Holes": "52"
+          "Leather thickness": "3 oz",
+          "Cut": "2"
         },
         {
           "Piece": "Piping",
-          "Size, mm": "16.8 × 394.8",
           "Size, in": "0.66 × 15.54",
-          "Leather thickness": "1.5 oz (0.6 mm)",
-          "Cut": "4",
-          "Holes": "0"
+          "Leather thickness": "1.5 oz",
+          "Cut": "4"
         },
         {
           "Piece": "Strap, short part",
-          "Size, mm": "19.1 × 368",
           "Size, in": "0.75 × 14.49",
-          "Leather thickness": "6 oz (2.4 mm)",
-          "Cut": "1",
-          "Holes": "92"
+          "Leather thickness": "6 oz",
+          "Cut": "1"
         },
         {
           "Piece": "Strap, long part",
-          "Size, mm": "19.1 × 1,069.3",
           "Size, in": "0.75 × 42.1",
-          "Leather thickness": "6 oz (2.4 mm)",
-          "Cut": "1",
-          "Holes": "44"
+          "Leather thickness": "6 oz",
+          "Cut": "1"
         },
         {
           "Piece": "Keeper",
-          "Size, mm": "10 × 59",
           "Size, in": "0.39 × 2.32",
-          "Leather thickness": "3 oz (1.2 mm)",
-          "Cut": "2",
-          "Holes": "4"
+          "Leather thickness": "3 oz",
+          "Cut": "2"
         },
         {
           "Piece": "Zipper pull",
-          "Size, mm": "10 × 77",
           "Size, in": "0.39 × 3.03",
-          "Leather thickness": "2 oz (0.8 mm)",
-          "Cut": "1",
-          "Holes": "30"
+          "Leather thickness": "2 oz",
+          "Cut": "1"
         },
         {
           "Piece": "Inner pocket",
-          "Size, mm": "175.1 × 104",
           "Size, in": "6.89 × 4.1",
-          "Leather thickness": "3 oz (1.2 mm)",
-          "Cut": "1",
-          "Holes": "104"
+          "Leather thickness": "3 oz",
+          "Cut": "1"
         }
       ],
       "parameters": [
@@ -883,151 +789,115 @@
         "A4": "https://www.leathercompass.com/en/design/laptop-bag-a4.pdf",
         "Letter": "https://www.leathercompass.com/en/design/laptop-bag-letter.pdf"
       },
-      "default_result": "Finished bag, width × height × depth: 15.75 × 11.5 × 2.75 in (400.1 × 292.1 × 69.9 mm); capacity 8.1 L. The sleeve is made for a laptop of 14.17 × 9.88 × 0.94 in (360 × 251 × 24 mm). Pieces: 29, stitching holes across all pieces: 4382, thread: 48.9 yd, leather: 9.69 sq ft (90.05 dm²).",
+      "default_result": "Finished bag, width × height × depth: 15.75 × 11.5 × 2.75 in; capacity 8.1 L. The sleeve is made for a laptop of 14.17 × 9.88 × 0.94 in. Pieces: 29, leather: 9.69 sq ft.",
       "pieces": [
         {
           "Piece": "Back panel",
-          "Size, mm": "412.8 × 304.8",
           "Size, in": "16.25 × 12",
-          "Leather thickness": "3.5 oz (1.4 mm)",
-          "Cut": "1",
-          "Holes": "614"
+          "Leather thickness": "3.5 oz",
+          "Cut": "1"
         },
         {
           "Piece": "Front: top",
-          "Size, mm": "412.8 × 113.3",
           "Size, in": "16.25 × 4.46",
-          "Leather thickness": "3.5 oz (1.4 mm)",
-          "Cut": "1",
-          "Holes": "310"
+          "Leather thickness": "3.5 oz",
+          "Cut": "1"
         },
         {
           "Piece": "Front: bottom",
-          "Size, mm": "412.8 × 192.2",
           "Size, in": "16.25 × 7.56",
-          "Leather thickness": "3.5 oz (1.4 mm)",
-          "Cut": "1",
-          "Holes": "282"
+          "Leather thickness": "3.5 oz",
+          "Cut": "1"
         },
         {
           "Piece": "Zipper gusset strip",
-          "Size, mm": "38.4 × 536.5",
           "Size, in": "1.51 × 21.12",
-          "Leather thickness": "3.5 oz (1.4 mm)",
-          "Cut": "2",
-          "Holes": "274"
+          "Leather thickness": "3.5 oz",
+          "Cut": "2"
         },
         {
           "Piece": "Lower gusset",
-          "Size, mm": "82.6 × 841.3",
           "Size, in": "3.25 × 33.12",
-          "Leather thickness": "3.5 oz (1.4 mm)",
-          "Cut": "1",
-          "Holes": "502"
+          "Leather thickness": "3.5 oz",
+          "Cut": "1"
         },
         {
           "Piece": "D-ring tab",
-          "Size, mm": "39.8 × 72",
           "Size, in": "1.56 × 2.83",
-          "Leather thickness": "3.5 oz (1.4 mm)",
-          "Cut": "2",
-          "Holes": "58"
+          "Leather thickness": "3.5 oz",
+          "Cut": "2"
         },
         {
           "Piece": "Charger pocket",
-          "Size, mm": "210.5 × 126",
           "Size, in": "8.29 × 4.96",
-          "Leather thickness": "3.5 oz (1.4 mm)",
-          "Cut": "1",
-          "Holes": "110"
+          "Leather thickness": "3.5 oz",
+          "Cut": "1"
         },
         {
           "Piece": "Snap strap",
-          "Size, mm": "35 × 170",
           "Size, in": "1.38 × 6.69",
-          "Leather thickness": "3.5 oz (1.4 mm)",
-          "Cut": "1",
-          "Holes": "22"
+          "Leather thickness": "3.5 oz",
+          "Cut": "1"
         },
         {
           "Piece": "Pocket back",
-          "Size, mm": "412.8 × 207.6",
           "Size, in": "16.25 × 8.17",
-          "Leather thickness": "2 oz (0.8 mm)",
-          "Cut": "1",
-          "Holes": "402"
+          "Leather thickness": "2 oz",
+          "Cut": "1"
         },
         {
           "Piece": "Sleeve front",
-          "Size, mm": "428.8 × 214",
           "Size, in": "16.88 × 8.43",
-          "Leather thickness": "2 oz (0.8 mm)",
-          "Cut": "2",
-          "Holes": "303"
+          "Leather thickness": "2 oz",
+          "Cut": "2"
         },
         {
           "Piece": "Sleeve back",
-          "Size, mm": "378 × 257",
           "Size, in": "14.88 × 10.12",
-          "Leather thickness": "2 oz (0.8 mm)",
-          "Cut": "1",
-          "Holes": "240"
+          "Leather thickness": "2 oz",
+          "Cut": "1"
         },
         {
           "Piece": "Piping",
-          "Size, mm": "16.8 × 676.9",
           "Size, in": "0.66 × 26.65",
-          "Leather thickness": "1.5 oz (0.6 mm)",
-          "Cut": "4",
-          "Holes": "0"
+          "Leather thickness": "1.5 oz",
+          "Cut": "4"
         },
         {
           "Piece": "Strap, short part",
-          "Size, mm": "31.8 × 368",
           "Size, in": "1.25 × 14.49",
-          "Leather thickness": "7.6 oz (3 mm)",
-          "Cut": "1",
-          "Holes": "100"
+          "Leather thickness": "7.6 oz",
+          "Cut": "1"
         },
         {
           "Piece": "Strap, long part",
-          "Size, mm": "31.8 × 1,107.4",
           "Size, in": "1.25 × 43.6",
-          "Leather thickness": "7.6 oz (3 mm)",
-          "Cut": "1",
-          "Holes": "48"
+          "Leather thickness": "7.6 oz",
+          "Cut": "1"
         },
         {
           "Piece": "Keeper",
-          "Size, mm": "10 × 89",
           "Size, in": "0.39 × 3.5",
-          "Leather thickness": "3.5 oz (1.4 mm)",
-          "Cut": "2",
-          "Holes": "4"
+          "Leather thickness": "3.5 oz",
+          "Cut": "2"
         },
         {
           "Piece": "Zipper pull",
-          "Size, mm": "10 × 77",
           "Size, in": "0.39 × 3.03",
-          "Leather thickness": "2 oz (0.8 mm)",
-          "Cut": "1",
-          "Holes": "26"
+          "Leather thickness": "2 oz",
+          "Cut": "1"
         },
         {
           "Piece": "Ring tab",
-          "Size, mm": "31.8 × 110",
           "Size, in": "1.25 × 4.33",
-          "Leather thickness": "3.5 oz (1.4 mm)",
-          "Cut": "4",
-          "Holes": "64"
+          "Leather thickness": "3.5 oz",
+          "Cut": "4"
         },
         {
           "Piece": "Handle",
-          "Size, mm": "31.8 × 455",
           "Size, in": "1.25 × 17.91",
-          "Leather thickness": "7.6 oz (3 mm)",
-          "Cut": "2",
-          "Holes": "96"
+          "Leather thickness": "7.6 oz",
+          "Cut": "2"
         }
       ],
       "parameters": [
@@ -1182,71 +1052,55 @@
         "A4": "https://www.leathercompass.com/en/design/shoulder-bag-a4.pdf",
         "Letter": "https://www.leathercompass.com/en/design/shoulder-bag-letter.pdf"
       },
-      "default_result": "Finished bag, width × height × depth: 10.25 × 5.5 × 2.38 in (260.4 × 139.7 × 60.3 mm); capacity 1.5 L, handle 22 in long, drop 8.86 in. Pieces: 12, stitching holes across all pieces: 1024, thread: 12 yd, leather: 1.79 sq ft (16.65 dm²).",
+      "default_result": "Finished bag, width × height × depth: 10.25 × 5.5 × 2.38 in; capacity 1.5 L, handle 22 in long, drop 8.86 in. Pieces: 12, leather: 1.79 sq ft.",
       "pieces": [
         {
           "Piece": "Back with flap",
-          "Size, mm": "260.4 × 262",
           "Size, in": "10.25 × 10.31",
-          "Leather thickness": "4 oz (1.6 mm)",
-          "Cut": "1",
-          "Holes": "287"
+          "Leather thickness": "4 oz",
+          "Cut": "1"
         },
         {
           "Piece": "Front",
-          "Size, mm": "260.4 × 139.7",
           "Size, in": "10.25 × 5.5",
-          "Leather thickness": "4 oz (1.6 mm)",
-          "Cut": "1",
-          "Holes": "197"
+          "Leather thickness": "4 oz",
+          "Cut": "1"
         },
         {
           "Piece": "Sides and bottom",
-          "Size, mm": "71.5 × 501.9",
           "Size, in": "2.82 × 19.76",
-          "Leather thickness": "4 oz (1.6 mm)",
-          "Cut": "1",
-          "Holes": "298"
+          "Leather thickness": "4 oz",
+          "Cut": "1"
         },
         {
           "Piece": "Inner pocket",
-          "Size, mm": "151.3 × 83.7",
           "Size, in": "5.96 × 3.3",
-          "Leather thickness": "4 oz (1.6 mm)",
-          "Cut": "1",
-          "Holes": "90"
+          "Leather thickness": "4 oz",
+          "Cut": "1"
         },
         {
           "Piece": "Magnet patch",
-          "Size, mm": "26.3 × 26.3",
           "Size, in": "1.03 × 1.03",
-          "Leather thickness": "2 oz (0.8 mm)",
-          "Cut": "4",
-          "Holes": "24"
+          "Leather thickness": "2 oz",
+          "Cut": "4"
         },
         {
           "Piece": "Short part of handle",
-          "Size, mm": "19.1 × 271",
           "Size, in": "0.75 × 10.67",
-          "Leather thickness": "6 oz (2.4 mm)",
-          "Cut": "1",
-          "Holes": "48"
+          "Leather thickness": "6 oz",
+          "Cut": "1"
         },
         {
           "Piece": "Long part of handle",
-          "Size, mm": "19.1 × 518.8",
           "Size, in": "0.75 × 20.43",
-          "Leather thickness": "6 oz (2.4 mm)",
-          "Cut": "1",
-          "Holes": "0"
+          "Leather thickness": "6 oz",
+          "Cut": "1"
         },
         {
           "Piece": "Keeper",
-          "Size, mm": "10 × 61",
           "Size, in": "0.39 × 2.4",
-          "Leather thickness": "4 oz (1.6 mm)",
-          "Cut": "2",
-          "Holes": "4"
+          "Leather thickness": "4 oz",
+          "Cut": "2"
         }
       ],
       "parameters": [
@@ -1341,71 +1195,55 @@
         "A4": "https://www.leathercompass.com/en/design/belt-bag-a4.pdf",
         "Letter": "https://www.leathercompass.com/en/design/belt-bag-letter.pdf"
       },
-      "default_result": "Finished bag, width × height × depth: 14 × 7 × 2 in (355.6 × 177.8 × 50.8 mm); capacity 1.9 L, fits 36 in to 44 in around, bag included. Pieces: 13, stitching holes across all pieces: 1702, thread: 22.1 yd, leather: 2.27 sq ft (21.06 dm²).",
+      "default_result": "Finished bag, width × height × depth: 14 × 7 × 2 in; capacity 1.9 L, fits 36 in to 44 in around, bag included. Pieces: 13, leather: 2.27 sq ft.",
       "pieces": [
         {
           "Piece": "Body",
-          "Size, mm": "367.6 × 398.3",
           "Size, in": "14.47 × 15.68",
-          "Leather thickness": "4 oz (1.6 mm)",
-          "Cut": "1",
-          "Holes": "771"
+          "Leather thickness": "4 oz",
+          "Cut": "1"
         },
         {
           "Piece": "Side piece, pair",
-          "Size, mm": "117.7 × 160.7",
           "Size, in": "4.64 × 6.33",
-          "Leather thickness": "4 oz (1.6 mm)",
-          "Cut": "2",
-          "Holes": "104"
+          "Leather thickness": "4 oz",
+          "Cut": "2"
         },
         {
           "Piece": "Pocket",
-          "Size, mm": "239 × 129.5",
           "Size, in": "9.41 × 5.1",
-          "Leather thickness": "2 oz (0.8 mm)",
-          "Cut": "1",
-          "Holes": "201"
+          "Leather thickness": "2 oz",
+          "Cut": "1"
         },
         {
           "Piece": "Ring tab",
-          "Size, mm": "25.4 × 66",
           "Size, in": "1 × 2.6",
-          "Leather thickness": "4 oz (1.6 mm)",
-          "Cut": "2",
-          "Holes": "0"
+          "Leather thickness": "4 oz",
+          "Cut": "2"
         },
         {
           "Piece": "Piping",
-          "Size, mm": "16.8 × 237.1",
           "Size, in": "0.66 × 9.33",
-          "Leather thickness": "1.5 oz (0.6 mm)",
-          "Cut": "2",
-          "Holes": "0"
+          "Leather thickness": "1.5 oz",
+          "Cut": "2"
         },
         {
           "Piece": "Strap",
-          "Size, mm": "25.4 × 892",
           "Size, in": "1 × 35.12",
-          "Leather thickness": "4.5 oz (1.8 mm)",
-          "Cut": "1",
-          "Holes": "470"
+          "Leather thickness": "4.5 oz",
+          "Cut": "1"
         },
         {
           "Piece": "Strap sleeve",
-          "Size, mm": "42 × 88",
           "Size, in": "1.65 × 3.46",
-          "Leather thickness": "4 oz (1.6 mm)",
-          "Cut": "2",
-          "Holes": "0"
+          "Leather thickness": "4 oz",
+          "Cut": "2"
         },
         {
           "Piece": "Zipper pull",
-          "Size, mm": "10 × 77",
           "Size, in": "0.39 × 3.03",
-          "Leather thickness": "2 oz (0.8 mm)",
-          "Cut": "2",
-          "Holes": "26"
+          "Leather thickness": "2 oz",
+          "Cut": "2"
         }
       ],
       "parameters": [
@@ -1505,135 +1343,103 @@
         "A4": "https://www.leathercompass.com/en/design/backpack-a4.pdf",
         "Letter": "https://www.leathercompass.com/en/design/backpack-letter.pdf"
       },
-      "default_result": "Finished backpack, width × height × depth: 12 × 15 × 5 in (304.8 × 381 × 127 mm); capacity 13 L, straps adjust from 25.5 in to 35.5 in. Pieces: 26, stitching holes across all pieces: 4296, thread: 43.8 yd, leather: 7.73 sq ft (71.78 dm²).",
+      "default_result": "Finished backpack, width × height × depth: 12 × 15 × 5 in; capacity 13 L, straps adjust from 25.5 in to 35.5 in. Pieces: 26, leather: 7.73 sq ft.",
       "pieces": [
         {
           "Piece": "Front with sides",
-          "Size, mm": "542.1 × 326.9",
           "Size, in": "21.34 × 12.87",
-          "Leather thickness": "3.5 oz (1.4 mm)",
-          "Cut": "1",
-          "Holes": "605"
+          "Leather thickness": "3.5 oz",
+          "Cut": "1"
         },
         {
           "Piece": "Top",
-          "Size, mm": "668.8 × 140.4",
           "Size, in": "26.33 × 5.53",
-          "Leather thickness": "3.5 oz (1.4 mm)",
-          "Cut": "1",
-          "Holes": "362"
+          "Leather thickness": "3.5 oz",
+          "Cut": "1"
         },
         {
           "Piece": "Back",
-          "Size, mm": "317.5 × 393.7",
           "Size, in": "12.5 × 15.5",
-          "Leather thickness": "3.5 oz (1.4 mm)",
-          "Cut": "1",
-          "Holes": "329"
+          "Leather thickness": "3.5 oz",
+          "Cut": "1"
         },
         {
           "Piece": "Bottom",
-          "Size, mm": "317.5 × 139.7",
           "Size, in": "12.5 × 5.5",
-          "Leather thickness": "3.5 oz (1.4 mm)",
-          "Cut": "1",
-          "Holes": "217"
+          "Leather thickness": "3.5 oz",
+          "Cut": "1"
         },
         {
           "Piece": "Pocket face",
-          "Size, mm": "241.3 × 171.5",
           "Size, in": "9.5 × 6.75",
-          "Leather thickness": "3.5 oz (1.4 mm)",
-          "Cut": "1",
-          "Holes": "199"
+          "Leather thickness": "3.5 oz",
+          "Cut": "1"
         },
         {
           "Piece": "Pocket side strip",
-          "Size, mm": "44.5 × 556",
           "Size, in": "1.75 × 21.89",
-          "Leather thickness": "3.5 oz (1.4 mm)",
-          "Cut": "1",
-          "Holes": "300"
+          "Leather thickness": "3.5 oz",
+          "Cut": "1"
         },
         {
           "Piece": "Pocket top strip",
-          "Size, mm": "241.3 × 22.7",
           "Size, in": "9.5 × 0.89",
-          "Leather thickness": "3.5 oz (1.4 mm)",
-          "Cut": "1",
-          "Holes": "122"
+          "Leather thickness": "3.5 oz",
+          "Cut": "1"
         },
         {
           "Piece": "Strap",
-          "Size, mm": "60.3 × 525.9",
           "Size, in": "2.38 × 20.71",
-          "Leather thickness": "3.5 oz (1.4 mm)",
-          "Cut": "2",
-          "Holes": "291"
+          "Leather thickness": "3.5 oz",
+          "Cut": "2"
         },
         {
           "Piece": "Strap backing",
-          "Size, mm": "60.3 × 525.9",
           "Size, in": "2.38 × 20.71",
-          "Leather thickness": "2 oz (0.8 mm)",
-          "Cut": "2",
-          "Holes": "291"
+          "Leather thickness": "2 oz",
+          "Cut": "2"
         },
         {
           "Piece": "Strap padding",
-          "Size, mm": "46.3 × 457.1",
           "Size, in": "1.82 × 18",
-          "Leather thickness": "0.12 in (3 mm)",
-          "Cut": "2",
-          "Holes": "0"
+          "Leather thickness": "0.12 in",
+          "Cut": "2"
         },
         {
           "Piece": "Strap loop",
-          "Size, mm": "25 × 80",
           "Size, in": "0.98 × 3.15",
-          "Leather thickness": "3.5 oz (1.4 mm)",
-          "Cut": "2",
-          "Holes": "22"
+          "Leather thickness": "3.5 oz",
+          "Cut": "2"
         },
         {
           "Piece": "Triangle",
-          "Size, mm": "66.4 × 90",
           "Size, in": "2.61 × 3.54",
-          "Leather thickness": "3.5 oz (1.4 mm)",
-          "Cut": "4",
-          "Holes": "68"
+          "Leather thickness": "3.5 oz",
+          "Cut": "4"
         },
         {
           "Piece": "Handle",
-          "Size, mm": "22 × 256.6",
           "Size, in": "0.87 × 10.1",
-          "Leather thickness": "3.5 oz (1.4 mm)",
-          "Cut": "2",
-          "Holes": "126"
+          "Leather thickness": "3.5 oz",
+          "Cut": "2"
         },
         {
           "Piece": "Zipper pull",
-          "Size, mm": "10 × 77",
           "Size, in": "0.39 × 3.03",
-          "Leather thickness": "2 oz (0.8 mm)",
-          "Cut": "3",
-          "Holes": "26"
+          "Leather thickness": "2 oz",
+          "Cut": "3"
         },
         {
           "Piece": "Laptop sleeve",
-          "Size, mm": "317.5 × 230.4",
           "Size, in": "12.5 × 9.07",
-          "Leather thickness": "2 oz (0.8 mm)",
-          "Cut": "1",
-          "Holes": "194"
+          "Leather thickness": "2 oz",
+          "Cut": "1"
         },
         {
           "Piece": "Wall pocket",
-          "Size, mm": "317.5 × 158.8",
           "Size, in": "12.5 × 6.25",
-          "Leather thickness": "2 oz (0.8 mm)",
-          "Cut": "1",
-          "Holes": "158"
+          "Leather thickness": "2 oz",
+          "Cut": "1"
         }
       ],
       "parameters": [
@@ -1743,71 +1549,55 @@
         "A4": "https://www.leathercompass.com/en/design/phone-bag-a4.pdf",
         "Letter": "https://www.leathercompass.com/en/design/phone-bag-letter.pdf"
       },
-      "default_result": "Finished bag, width × height: 5.31 × 7.12 in (135 × 181 mm), about 1.1 in thick when full. It holds a phone up to 3.23 × 6.61 × 0.47 in and a passport of 3.46 × 4.92 × 0.2 in. Pieces: 9, stitching holes across all pieces: 714, thread: 8.9 yd, leather: 1.41 sq ft (13.09 dm²).",
+      "default_result": "Finished bag, width × height: 5.31 × 7.12 in, about 1.1 in thick when full. It holds a phone up to 3.23 × 6.61 × 0.47 in and a passport of 3.46 × 4.92 × 0.2 in. Pieces: 9, leather: 1.41 sq ft.",
       "pieces": [
         {
           "Piece": "Back with flap",
-          "Size, mm": "135 × 282.9",
           "Size, in": "5.31 × 11.14",
-          "Leather thickness": "3.5 oz (1.4 mm)",
-          "Cut": "1",
-          "Holes": "149"
+          "Leather thickness": "3.5 oz",
+          "Cut": "1"
         },
         {
           "Piece": "Front",
-          "Size, mm": "135 × 169",
           "Size, in": "5.31 × 6.65",
-          "Leather thickness": "3.5 oz (1.4 mm)",
-          "Cut": "1",
-          "Holes": "112"
+          "Leather thickness": "3.5 oz",
+          "Cut": "1"
         },
         {
           "Piece": "Passport pocket",
-          "Size, mm": "135 × 149",
           "Size, in": "5.31 × 5.86",
-          "Leather thickness": "3.5 oz (1.4 mm)",
-          "Cut": "1",
-          "Holes": "102"
+          "Leather thickness": "3.5 oz",
+          "Cut": "1"
         },
         {
           "Piece": "Card pocket",
-          "Size, mm": "103 × 63",
           "Size, in": "4.06 × 2.48",
-          "Leather thickness": "3.5 oz (1.4 mm)",
-          "Cut": "1",
-          "Holes": "53"
+          "Leather thickness": "3.5 oz",
+          "Cut": "1"
         },
         {
           "Piece": "Stiff back plate",
-          "Size, mm": "177 × 181",
           "Size, in": "6.97 × 7.12",
-          "Leather thickness": "6.3 oz (2.5 mm)",
-          "Cut": "1",
-          "Holes": "202"
+          "Leather thickness": "6.3 oz",
+          "Cut": "1"
         },
         {
           "Piece": "Strap, short part",
-          "Size, mm": "12.7 × 368",
           "Size, in": "0.5 × 14.49",
-          "Leather thickness": "5 oz (2 mm)",
-          "Cut": "1",
-          "Holes": "60"
+          "Leather thickness": "5 oz",
+          "Cut": "1"
         },
         {
           "Piece": "Strap, long part",
-          "Size, mm": "12.7 × 1,018.5",
           "Size, in": "0.5 × 40.1",
-          "Leather thickness": "5 oz (2 mm)",
-          "Cut": "1",
-          "Holes": "28"
+          "Leather thickness": "5 oz",
+          "Cut": "1"
         },
         {
           "Piece": "Keeper",
-          "Size, mm": "10 × 45",
           "Size, in": "0.39 × 1.77",
-          "Leather thickness": "3.5 oz (1.4 mm)",
-          "Cut": "2",
-          "Holes": "4"
+          "Leather thickness": "3.5 oz",
+          "Cut": "2"
         }
       ],
       "parameters": [
@@ -1912,39 +1702,31 @@
         "A4": "https://www.leathercompass.com/en/design/dopp-kit-a4.pdf",
         "Letter": "https://www.leathercompass.com/en/design/dopp-kit-letter.pdf"
       },
-      "default_result": "Finished dopp kit: 9.95 × 4 × 3.5 in (252.7 × 101.6 × 88.9 mm) along the stitch lines, 9.85 × 3.91 × 3.41 in (250.3 × 99.2 × 86.5 mm) inside. Pieces: 4, stitching holes across all pieces: 594, thread: 12.6 yd, leather: 1.42 sq ft (13.21 dm²).",
+      "default_result": "Finished dopp kit: 9.95 × 4 × 3.5 in along the stitch lines, 9.85 × 3.91 × 3.41 in inside. Pieces: 4, leather: 1.42 sq ft.",
       "pieces": [
         {
           "Piece": "Dopp kit body",
-          "Size, mm": "352 × 377.2",
           "Size, in": "13.86 × 14.85",
-          "Leather thickness": "3 oz (1.2 mm)",
-          "Cut": "1",
-          "Holes": "406"
+          "Leather thickness": "3 oz",
+          "Cut": "1"
         },
         {
           "Piece": "Handle",
-          "Size, mm": "40.2 × 226",
           "Size, in": "1.58 × 8.9",
-          "Leather thickness": "2 oz (0.8 mm)",
-          "Cut": "1",
-          "Holes": "114"
+          "Leather thickness": "2 oz",
+          "Cut": "1"
         },
         {
           "Piece": "Finger loop",
-          "Size, mm": "52.5 × 84",
           "Size, in": "2.07 × 3.31",
-          "Leather thickness": "2 oz (0.8 mm)",
-          "Cut": "1",
-          "Holes": "48"
+          "Leather thickness": "2 oz",
+          "Cut": "1"
         },
         {
           "Piece": "Zipper pull",
-          "Size, mm": "10 × 77",
           "Size, in": "0.39 × 3.03",
-          "Leather thickness": "3 oz (1.2 mm)",
-          "Cut": "1",
-          "Holes": "26"
+          "Leather thickness": "3 oz",
+          "Cut": "1"
         }
       ],
       "parameters": [
@@ -1999,39 +1781,31 @@
         "A4": "https://www.leathercompass.com/en/design/zipper-pouch-a4.pdf",
         "Letter": "https://www.leathercompass.com/en/design/zipper-pouch-letter.pdf"
       },
-      "default_result": "Finished pouch: 8.66 × 3.53 in (220 × 89.7 mm). It takes a flat item up to 7.8 × 2.8 in when it is 0.39 in thick, or up to 7.32 × 2.44 in at 0.98 in thick. Pieces: 5, stitching holes across all pieces: 502, thread: 9.2 yd, leather: 0.58 sq ft (5.38 dm²).",
+      "default_result": "Finished pouch: 8.66 × 3.53 in. It takes a flat item up to 7.8 × 2.8 in when it is 0.39 in thick, or up to 7.32 × 2.44 in at 0.98 in thick. Pieces: 5, leather: 0.58 sq ft.",
       "pieces": [
         {
           "Piece": "Panel",
-          "Size, mm": "220 × 97.7",
           "Size, in": "8.66 × 3.85",
-          "Leather thickness": "3 oz (1.2 mm)",
-          "Cut": "2",
-          "Holes": "145"
+          "Leather thickness": "3 oz",
+          "Cut": "2"
         },
         {
           "Piece": "D-ring tab",
-          "Size, mm": "27.3 × 36",
           "Size, in": "1.08 × 1.42",
-          "Leather thickness": "2 oz (0.8 mm)",
-          "Cut": "1",
-          "Holes": "18"
+          "Leather thickness": "2 oz",
+          "Cut": "1"
         },
         {
           "Piece": "Wrist strap",
-          "Size, mm": "27.3 × 342",
           "Size, in": "1.08 × 13.46",
-          "Leather thickness": "2 oz (0.8 mm)",
-          "Cut": "1",
-          "Holes": "168"
+          "Leather thickness": "2 oz",
+          "Cut": "1"
         },
         {
           "Piece": "Zipper pull",
-          "Size, mm": "10 × 77",
           "Size, in": "0.39 × 3.03",
-          "Leather thickness": "3 oz (1.2 mm)",
-          "Cut": "1",
-          "Holes": "26"
+          "Leather thickness": "3 oz",
+          "Cut": "1"
         }
       ],
       "parameters": [
@@ -2091,47 +1865,37 @@
         "A4": "https://www.leathercompass.com/en/design/passport-cover-a4.pdf",
         "Letter": "https://www.leathercompass.com/en/design/passport-cover-letter.pdf"
       },
-      "default_result": "Finished passport cover: 9.01 × 5.86 in (228.8 × 148.9 mm) open and 4.3 × 5.86 in (109.2 × 148.9 mm) closed, passports: 2, card slots: 3. Pieces: 5, stitching holes across all pieces: 608, thread: 4.9 yd, leather: 0.81 sq ft (7.48 dm²).",
+      "default_result": "Finished passport cover: 9.01 × 5.86 in open and 4.3 × 5.86 in closed, passports: 2, card slots: 3. Pieces: 5, leather: 0.81 sq ft.",
       "pieces": [
         {
           "Piece": "Outer panel",
-          "Size, mm": "228.8 × 148.9",
           "Size, in": "9.01 × 5.86",
-          "Leather thickness": "3 oz (1.2 mm)",
-          "Cut": "1",
-          "Holes": "213"
+          "Leather thickness": "3 oz",
+          "Cut": "1"
         },
         {
           "Piece": "Left passport pocket",
-          "Size, mm": "87 × 148.9",
           "Size, in": "3.43 × 5.86",
-          "Leather thickness": "2.5 oz (1 mm)",
-          "Cut": "1",
-          "Holes": "99"
+          "Leather thickness": "2.5 oz",
+          "Cut": "1"
         },
         {
           "Piece": "Left two-slot pocket",
-          "Size, mm": "76.4 × 148.9",
           "Size, in": "3.01 × 5.86",
-          "Leather thickness": "2 oz (0.8 mm)",
-          "Cut": "1",
-          "Holes": "97"
+          "Leather thickness": "2 oz",
+          "Cut": "1"
         },
         {
           "Piece": "Right passport pocket",
-          "Size, mm": "87 × 148.9",
           "Size, in": "3.43 × 5.86",
-          "Leather thickness": "2.5 oz (1 mm)",
-          "Cut": "1",
-          "Holes": "142"
+          "Leather thickness": "2.5 oz",
+          "Cut": "1"
         },
         {
           "Piece": "Right card slot",
-          "Size, mm": "56 × 99.8",
           "Size, in": "2.2 × 3.93",
-          "Leather thickness": "2 oz (0.8 mm)",
-          "Cut": "1",
-          "Holes": "57"
+          "Leather thickness": "2 oz",
+          "Cut": "1"
         }
       ],
       "parameters": [
@@ -2226,39 +1990,31 @@
         "A4": "https://www.leathercompass.com/en/design/notebook-cover-a4.pdf",
         "Letter": "https://www.leathercompass.com/en/design/notebook-cover-letter.pdf"
       },
-      "default_result": "Finished cover for a 5.83 × 8.27 × 0.59 in (148 × 210 × 15 mm) notebook: 13.06 × 9.06 in (331.8 × 230.1 mm) open, spine 0.69 in (17.5 mm), flaps 3 in (76.3 mm) wide. Pieces: 4, stitching holes across all pieces: 550, thread: 4.6 yd, leather: 1.21 sq ft (11.25 dm²).",
+      "default_result": "Finished cover for a 5.83 × 8.27 × 0.59 in notebook: 13.06 × 9.06 in open, spine 0.69 in, flaps 3 in wide. Pieces: 4, leather: 1.21 sq ft.",
       "pieces": [
         {
           "Piece": "Outer panel",
-          "Size, mm": "331.8 × 230.1",
           "Size, in": "13.06 × 9.06",
-          "Leather thickness": "4 oz (1.6 mm)",
-          "Cut": "1",
-          "Holes": "322"
+          "Leather thickness": "4 oz",
+          "Cut": "1"
         },
         {
           "Piece": "Left flap",
-          "Size, mm": "76.3 × 230.1",
           "Size, in": "3.01 × 9.06",
-          "Leather thickness": "3 oz (1.2 mm)",
-          "Cut": "1",
-          "Holes": "108"
+          "Leather thickness": "3 oz",
+          "Cut": "1"
         },
         {
           "Piece": "Right flap",
-          "Size, mm": "76.3 × 230.1",
           "Size, in": "3.01 × 9.06",
-          "Leather thickness": "3 oz (1.2 mm)",
-          "Cut": "1",
-          "Holes": "108"
+          "Leather thickness": "3 oz",
+          "Cut": "1"
         },
         {
           "Piece": "Pen loop",
-          "Size, mm": "53.3 × 20.3",
           "Size, in": "2.1 × 0.8",
-          "Leather thickness": "3 oz (1.2 mm)",
-          "Cut": "1",
-          "Holes": "12"
+          "Leather thickness": "3 oz",
+          "Cut": "1"
         }
       ],
       "parameters": [
@@ -2358,15 +2114,13 @@
         "A4": "https://www.leathercompass.com/en/design/keychain-a4.pdf",
         "Letter": "https://www.leathercompass.com/en/design/keychain-letter.pdf"
       },
-      "default_result": "Finished keychain: 3.5 in of leather, 4.35 in overall. The pattern is one piece, 0.75 × 8.65 in (19.1 × 219.6 mm). Pieces: 1, leather: 0.04 sq ft (0.41 dm²).",
+      "default_result": "Finished keychain: 3.5 in of leather, 4.35 in overall. The pattern is one piece, 0.75 × 8.65 in. Pieces: 1, leather: 0.04 sq ft.",
       "pieces": [
         {
           "Piece": "Keychain",
-          "Size, mm": "19.1 × 219.6",
           "Size, in": "0.75 × 8.65",
-          "Leather thickness": "5 oz (2 mm)",
-          "Cut": "1",
-          "Holes": "0"
+          "Leather thickness": "5 oz",
+          "Cut": "1"
         }
       ],
       "parameters": [
@@ -2421,39 +2175,31 @@
         "A4": "https://www.leathercompass.com/en/design/key-holder-a4.pdf",
         "Letter": "https://www.leathercompass.com/en/design/key-holder-letter.pdf"
       },
-      "default_result": "Finished key holder: 8.25 × 4.23 in (209.5 × 107.4 mm) open and 3.34 × 4.23 in (84.9 × 107.4 mm) closed, hooks: 6, keys up to 2.64 in (67 mm) long. Pieces: 4, stitching holes across all pieces: 532, thread: 4.6 yd, leather: 0.43 sq ft (4 dm²).",
+      "default_result": "Finished key holder: 8.25 × 4.23 in open and 3.34 × 4.23 in closed, hooks: 6, keys up to 2.64 in long. Pieces: 4, leather: 0.43 sq ft.",
       "pieces": [
         {
           "Piece": "Outer panel",
-          "Size, mm": "209.5 × 107.4",
           "Size, in": "8.25 × 4.23",
-          "Leather thickness": "3 oz (1.2 mm)",
-          "Cut": "1",
-          "Holes": "266"
+          "Leather thickness": "3 oz",
+          "Cut": "1"
         },
         {
           "Piece": "Left lining",
-          "Size, mm": "70.2 × 107.4",
           "Size, in": "2.76 × 4.23",
-          "Leather thickness": "2.5 oz (1 mm)",
-          "Cut": "1",
-          "Holes": "98"
+          "Leather thickness": "2.5 oz",
+          "Cut": "1"
         },
         {
           "Piece": "Center lining, key bar",
-          "Size, mm": "70.2 × 107.4",
           "Size, in": "2.76 × 4.23",
-          "Leather thickness": "2.5 oz (1 mm)",
-          "Cut": "1",
-          "Holes": "98"
+          "Leather thickness": "2.5 oz",
+          "Cut": "1"
         },
         {
           "Piece": "Flap lining",
-          "Size, mm": "22.9 × 107.4",
           "Size, in": "0.9 × 4.23",
-          "Leather thickness": "2.5 oz (1 mm)",
-          "Cut": "1",
-          "Holes": "70"
+          "Leather thickness": "2.5 oz",
+          "Cut": "1"
         }
       ],
       "parameters": [
@@ -2538,23 +2284,19 @@
         "A4": "https://www.leathercompass.com/en/design/glasses-case-a4.pdf",
         "Letter": "https://www.leathercompass.com/en/design/glasses-case-letter.pdf"
       },
-      "default_result": "Glasses case for 5.51 × 1.77 × 1.38 in (140 × 45 × 35 mm) glasses: 7.5 × 3.5 in (190.4 × 89 mm) empty, about 6.22 × 2.2 × 1.59 in (158 × 55.8 × 40.4 mm) with the glasses inside. Pieces: 2, stitching holes across all pieces: 166, thread: 1.8 yd, leather: 0.38 sq ft (3.56 dm²).",
+      "default_result": "Glasses case for 5.51 × 1.77 × 1.38 in glasses: 7.5 × 3.5 in empty, about 6.22 × 2.2 × 1.59 in with the glasses inside. Pieces: 2, leather: 0.38 sq ft.",
       "pieces": [
         {
           "Piece": "Front panel",
-          "Size, mm": "190.4 × 61.6",
           "Size, in": "7.5 × 2.43",
-          "Leather thickness": "4.5 oz (1.8 mm)",
-          "Cut": "1",
-          "Holes": "83"
+          "Leather thickness": "4.5 oz",
+          "Cut": "1"
         },
         {
           "Piece": "Back panel with flap",
-          "Size, mm": "190.4 × 147.5",
           "Size, in": "7.5 × 5.81",
-          "Leather thickness": "4.5 oz (1.8 mm)",
-          "Cut": "1",
-          "Holes": "83"
+          "Leather thickness": "4.5 oz",
+          "Cut": "1"
         }
       ],
       "parameters": [
@@ -2619,39 +2361,31 @@
         "A4": "https://www.leathercompass.com/en/design/luggage-tag-a4.pdf",
         "Letter": "https://www.leathercompass.com/en/design/luggage-tag-letter.pdf"
       },
-      "default_result": "Finished tag: 2.66 × 4.53 in (67.7 × 115.1 mm). It holds a card up to 3.5 × 2.17 in, and the strap fits handles from 3.98 in to 5.55 in around. Pieces: 4, stitching holes across all pieces: 180, thread: 2.8 yd, leather: 0.21 sq ft (1.94 dm²).",
+      "default_result": "Finished tag: 2.66 × 4.53 in. It holds a card up to 3.5 × 2.17 in, and the strap fits handles from 3.98 in to 5.55 in around. Pieces: 4, leather: 0.21 sq ft.",
       "pieces": [
         {
           "Piece": "Front",
-          "Size, mm": "67.7 × 115.1",
           "Size, in": "2.66 × 4.53",
-          "Leather thickness": "4 oz (1.6 mm)",
-          "Cut": "1",
-          "Holes": "72"
+          "Leather thickness": "4 oz",
+          "Cut": "1"
         },
         {
           "Piece": "Back",
-          "Size, mm": "67.7 × 115.1",
           "Size, in": "2.66 × 4.53",
-          "Leather thickness": "4 oz (1.6 mm)",
-          "Cut": "1",
-          "Holes": "72"
+          "Leather thickness": "4 oz",
+          "Cut": "1"
         },
         {
           "Piece": "Strap",
-          "Size, mm": "16 × 258.9",
           "Size, in": "0.63 × 10.19",
-          "Leather thickness": "5 oz (2 mm)",
-          "Cut": "1",
-          "Holes": "32"
+          "Leather thickness": "5 oz",
+          "Cut": "1"
         },
         {
           "Piece": "Keeper",
-          "Size, mm": "8 × 52",
           "Size, in": "0.31 × 2.05",
-          "Leather thickness": "4 oz (1.6 mm)",
-          "Cut": "1",
-          "Holes": "4"
+          "Leather thickness": "4 oz",
+          "Cut": "1"
         }
       ],
       "parameters": [

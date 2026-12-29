@@ -6,14 +6,14 @@
 
 ![Patrón gratis (PDF) de neceser de cuero](https://www.leathercompass.com/es/design/dopp-kit.png)
 
-Neceser terminado: 248,6 × 100 × 85 mm (9,79 × 3,94 × 3,35 in) por las costuras, 246,2 × 97,6 × 82,6 mm (9,69 × 3,84 × 3,25 in) por dentro. Piezas: 4, agujeros en todas las piezas: 590, hilo: 11,5 m, cuero: 12,57 dm² (1,35 pies²).
+Neceser terminado: 249 × 100 × 85 mm por las costuras, 246 × 98 × 83 mm por dentro. Piezas: 4, cuero: 12,57 dm².
 
-| Pieza | Tamaño, mm | Tamaño, in | Grosor del cuero | Cortar | Agujeros |
-| --- | --- | --- | --- | --- | --- |
-| Cuerpo del neceser | 344 × 366,2 | 13,54 × 14,42 | 1,2 mm (3 oz) | 1 | 402 |
-| Asa | 36,3 × 226 | 1,43 × 8,9 | 0,8 mm (2 oz) | 1 | 114 |
-| Trabilla | 52,5 × 84 | 2,07 × 3,31 | 0,8 mm (2 oz) | 1 | 48 |
-| Tirador de la cremallera | 10 × 77 | 0,39 × 3,03 | 1,2 mm (3 oz) | 1 | 26 |
+| Pieza | Tamaño, mm | Grosor del cuero | Cortar |
+| --- | --- | --- | --- |
+| Cuerpo del neceser | 344 × 366 | 1,2 mm | 1 |
+| Asa | 36 × 226 | 0,8 mm | 1 |
+| Trabilla | 53 × 84 | 0,8 mm | 1 |
+| Tirador de la cremallera | 10 × 77 | 1,2 mm | 1 |
 
 ![Patrón gratis (PDF) de neceser de cuero: PDF](https://www.leathercompass.com/es/design/dopp-kit-pattern.png)
 

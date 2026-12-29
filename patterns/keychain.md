@@ -6,11 +6,11 @@
 
 ![Free leather keychain pattern (PDF)](https://www.leathercompass.com/en/design/keychain.png)
 
-Finished keychain: 3.5 in of leather, 4.35 in overall. The pattern is one piece, 0.75 × 8.65 in (19.1 × 219.6 mm). Pieces: 1, leather: 0.04 sq ft (0.41 dm²).
+Finished keychain: 3.5 in of leather, 4.35 in overall. The pattern is one piece, 0.75 × 8.65 in. Pieces: 1, leather: 0.04 sq ft.
 
-| Piece | Size, mm | Size, in | Leather thickness | Cut | Holes |
-| --- | --- | --- | --- | --- | --- |
-| Keychain | 19.1 × 219.6 | 0.75 × 8.65 | 5 oz (2 mm) | 1 | 0 |
+| Piece | Size, in | Leather thickness | Cut |
+| --- | --- | --- | --- |
+| Keychain | 0.75 × 8.65 | 5 oz | 1 |
 
 ![Free leather keychain pattern (PDF): PDF](https://www.leathercompass.com/en/design/keychain-pattern.png)
 

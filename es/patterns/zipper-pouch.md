@@ -6,14 +6,14 @@
 
 ![Patrón gratis (PDF) de estuche de cuero con cremallera](https://www.leathercompass.com/es/design/zipper-pouch.png)
 
-Estuche terminado: 220 × 89,4 mm (8,66 × 3,52 in). Cabe un objeto plano de hasta 199 × 70 mm con 10 mm de grosor, o de hasta 186 × 61 mm con 25 mm. Piezas: 5, agujeros en todas las piezas: 504, hilo: 8,4 m, cuero: 5,38 dm² (0,58 pies²).
+Estuche terminado: 220 × 89 mm. Cabe un objeto plano de hasta 199 × 70 mm con 10 mm de grosor, o de hasta 186 × 61 mm con 25 mm. Piezas: 5, cuero: 5,38 dm².
 
-| Pieza | Tamaño, mm | Tamaño, in | Grosor del cuero | Cortar | Agujeros |
-| --- | --- | --- | --- | --- | --- |
-| Panel | 220 × 97,4 | 8,66 × 3,84 | 1,2 mm (3 oz) | 2 | 145 |
-| Trabilla | 27,3 × 36 | 1,08 × 1,42 | 0,8 mm (2 oz) | 1 | 18 |
-| Correa | 27,3 × 346 | 1,08 × 13,62 | 0,8 mm (2 oz) | 1 | 170 |
-| Tirador | 10 × 77 | 0,39 × 3,03 | 1,2 mm (3 oz) | 1 | 26 |
+| Pieza | Tamaño, mm | Grosor del cuero | Cortar |
+| --- | --- | --- | --- |
+| Panel | 220 × 97 | 1,2 mm | 2 |
+| Trabilla | 27 × 36 | 0,8 mm | 1 |
+| Correa | 27 × 346 | 0,8 mm | 1 |
+| Tirador | 10 × 77 | 1,2 mm | 1 |
 
 ![Patrón gratis (PDF) de estuche de cuero con cremallera: PDF](https://www.leathercompass.com/es/design/zipper-pouch-pattern.png)
 

@@ -6,12 +6,12 @@
 
 ![Patrón gratis (PDF) de funda para gafas de cuero](https://www.leathercompass.com/es/design/glasses-case.png)
 
-Funda para gafas de 140 × 45 × 35 mm (5,51 × 1,77 × 1,38 in): vacía, 190,4 × 89 mm (7,5 × 3,5 in); con las gafas dentro, unos 158 × 55,8 × 40,4 mm (6,22 × 2,2 × 1,59 in). Piezas: 2, agujeros en todas las piezas: 166, hilo: 1,6 m, cuero: 3,56 dm² (0,38 pies²).
+Funda para gafas de 140 × 45 × 35 mm: vacía, 190 × 89 mm; con las gafas dentro, unos 158 × 56 × 40 mm. Piezas: 2, cuero: 3,56 dm².
 
-| Pieza | Tamaño, mm | Tamaño, in | Grosor del cuero | Cortar | Agujeros |
-| --- | --- | --- | --- | --- | --- |
-| Panel delantero | 190,4 × 61,6 | 7,5 × 2,43 | 1,8 mm (4,5 oz) | 1 | 83 |
-| Panel trasero con solapa | 190,4 × 147,5 | 7,5 × 5,81 | 1,8 mm (4,5 oz) | 1 | 83 |
+| Pieza | Tamaño, mm | Grosor del cuero | Cortar |
+| --- | --- | --- | --- |
+| Panel delantero | 190 × 62 | 1,8 mm | 1 |
+| Panel trasero con solapa | 190 × 148 | 1,8 mm | 1 |
 
 ![Patrón gratis (PDF) de funda para gafas de cuero: PDF](https://www.leathercompass.com/es/design/glasses-case-pattern.png)
 

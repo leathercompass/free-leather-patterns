@@ -6,18 +6,18 @@
 
 ![Free leather shoulder bag pattern (PDF)](https://www.leathercompass.com/en/design/shoulder-bag.png)
 
-Finished bag, width × height × depth: 10.25 × 5.5 × 2.38 in (260.4 × 139.7 × 60.3 mm); capacity 1.5 L, handle 22 in long, drop 8.86 in. Pieces: 12, stitching holes across all pieces: 1024, thread: 12 yd, leather: 1.79 sq ft (16.65 dm²).
+Finished bag, width × height × depth: 10.25 × 5.5 × 2.38 in; capacity 1.5 L, handle 22 in long, drop 8.86 in. Pieces: 12, leather: 1.79 sq ft.
 
-| Piece | Size, mm | Size, in | Leather thickness | Cut | Holes |
-| --- | --- | --- | --- | --- | --- |
-| Back with flap | 260.4 × 262 | 10.25 × 10.31 | 4 oz (1.6 mm) | 1 | 287 |
-| Front | 260.4 × 139.7 | 10.25 × 5.5 | 4 oz (1.6 mm) | 1 | 197 |
-| Sides and bottom | 71.5 × 501.9 | 2.82 × 19.76 | 4 oz (1.6 mm) | 1 | 298 |
-| Inner pocket | 151.3 × 83.7 | 5.96 × 3.3 | 4 oz (1.6 mm) | 1 | 90 |
-| Magnet patch | 26.3 × 26.3 | 1.03 × 1.03 | 2 oz (0.8 mm) | 4 | 24 |
-| Short part of handle | 19.1 × 271 | 0.75 × 10.67 | 6 oz (2.4 mm) | 1 | 48 |
-| Long part of handle | 19.1 × 518.8 | 0.75 × 20.43 | 6 oz (2.4 mm) | 1 | 0 |
-| Keeper | 10 × 61 | 0.39 × 2.4 | 4 oz (1.6 mm) | 2 | 4 |
+| Piece | Size, in | Leather thickness | Cut |
+| --- | --- | --- | --- |
+| Back with flap | 10.25 × 10.31 | 4 oz | 1 |
+| Front | 10.25 × 5.5 | 4 oz | 1 |
+| Sides and bottom | 2.82 × 19.76 | 4 oz | 1 |
+| Inner pocket | 5.96 × 3.3 | 4 oz | 1 |
+| Magnet patch | 1.03 × 1.03 | 2 oz | 4 |
+| Short part of handle | 0.75 × 10.67 | 6 oz | 1 |
+| Long part of handle | 0.75 × 20.43 | 6 oz | 1 |
+| Keeper | 0.39 × 2.4 | 4 oz | 2 |
 
 ![Free leather shoulder bag pattern (PDF): PDF](https://www.leathercompass.com/en/design/shoulder-bag-pattern.png)
 

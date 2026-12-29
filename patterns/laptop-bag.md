@@ -6,28 +6,28 @@
 
 ![Free leather laptop bag pattern (PDF) sized to your laptop](https://www.leathercompass.com/en/design/laptop-bag.png)
 
-Finished bag, width × height × depth: 15.75 × 11.5 × 2.75 in (400.1 × 292.1 × 69.9 mm); capacity 8.1 L. The sleeve is made for a laptop of 14.17 × 9.88 × 0.94 in (360 × 251 × 24 mm). Pieces: 29, stitching holes across all pieces: 4382, thread: 48.9 yd, leather: 9.69 sq ft (90.05 dm²).
+Finished bag, width × height × depth: 15.75 × 11.5 × 2.75 in; capacity 8.1 L. The sleeve is made for a laptop of 14.17 × 9.88 × 0.94 in. Pieces: 29, leather: 9.69 sq ft.
 
-| Piece | Size, mm | Size, in | Leather thickness | Cut | Holes |
-| --- | --- | --- | --- | --- | --- |
-| Back panel | 412.8 × 304.8 | 16.25 × 12 | 3.5 oz (1.4 mm) | 1 | 614 |
-| Front: top | 412.8 × 113.3 | 16.25 × 4.46 | 3.5 oz (1.4 mm) | 1 | 310 |
-| Front: bottom | 412.8 × 192.2 | 16.25 × 7.56 | 3.5 oz (1.4 mm) | 1 | 282 |
-| Zipper gusset strip | 38.4 × 536.5 | 1.51 × 21.12 | 3.5 oz (1.4 mm) | 2 | 274 |
-| Lower gusset | 82.6 × 841.3 | 3.25 × 33.12 | 3.5 oz (1.4 mm) | 1 | 502 |
-| D-ring tab | 39.8 × 72 | 1.56 × 2.83 | 3.5 oz (1.4 mm) | 2 | 58 |
-| Charger pocket | 210.5 × 126 | 8.29 × 4.96 | 3.5 oz (1.4 mm) | 1 | 110 |
-| Snap strap | 35 × 170 | 1.38 × 6.69 | 3.5 oz (1.4 mm) | 1 | 22 |
-| Pocket back | 412.8 × 207.6 | 16.25 × 8.17 | 2 oz (0.8 mm) | 1 | 402 |
-| Sleeve front | 428.8 × 214 | 16.88 × 8.43 | 2 oz (0.8 mm) | 2 | 303 |
-| Sleeve back | 378 × 257 | 14.88 × 10.12 | 2 oz (0.8 mm) | 1 | 240 |
-| Piping | 16.8 × 676.9 | 0.66 × 26.65 | 1.5 oz (0.6 mm) | 4 | 0 |
-| Strap, short part | 31.8 × 368 | 1.25 × 14.49 | 7.6 oz (3 mm) | 1 | 100 |
-| Strap, long part | 31.8 × 1,107.4 | 1.25 × 43.6 | 7.6 oz (3 mm) | 1 | 48 |
-| Keeper | 10 × 89 | 0.39 × 3.5 | 3.5 oz (1.4 mm) | 2 | 4 |
-| Zipper pull | 10 × 77 | 0.39 × 3.03 | 2 oz (0.8 mm) | 1 | 26 |
-| Ring tab | 31.8 × 110 | 1.25 × 4.33 | 3.5 oz (1.4 mm) | 4 | 64 |
-| Handle | 31.8 × 455 | 1.25 × 17.91 | 7.6 oz (3 mm) | 2 | 96 |
+| Piece | Size, in | Leather thickness | Cut |
+| --- | --- | --- | --- |
+| Back panel | 16.25 × 12 | 3.5 oz | 1 |
+| Front: top | 16.25 × 4.46 | 3.5 oz | 1 |
+| Front: bottom | 16.25 × 7.56 | 3.5 oz | 1 |
+| Zipper gusset strip | 1.51 × 21.12 | 3.5 oz | 2 |
+| Lower gusset | 3.25 × 33.12 | 3.5 oz | 1 |
+| D-ring tab | 1.56 × 2.83 | 3.5 oz | 2 |
+| Charger pocket | 8.29 × 4.96 | 3.5 oz | 1 |
+| Snap strap | 1.38 × 6.69 | 3.5 oz | 1 |
+| Pocket back | 16.25 × 8.17 | 2 oz | 1 |
+| Sleeve front | 16.88 × 8.43 | 2 oz | 2 |
+| Sleeve back | 14.88 × 10.12 | 2 oz | 1 |
+| Piping | 0.66 × 26.65 | 1.5 oz | 4 |
+| Strap, short part | 1.25 × 14.49 | 7.6 oz | 1 |
+| Strap, long part | 1.25 × 43.6 | 7.6 oz | 1 |
+| Keeper | 0.39 × 3.5 | 3.5 oz | 2 |
+| Zipper pull | 0.39 × 3.03 | 2 oz | 1 |
+| Ring tab | 1.25 × 4.33 | 3.5 oz | 4 |
+| Handle | 1.25 × 17.91 | 7.6 oz | 2 |
 
 ![Free leather laptop bag pattern (PDF) sized to your laptop: PDF](https://www.leathercompass.com/en/design/laptop-bag-pattern.png)
 

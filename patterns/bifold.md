@@ -6,20 +6,20 @@
 
 ![Free leather bifold wallet pattern (PDF)](https://www.leathercompass.com/en/design/bifold.png)
 
-Finished bifold wallet: 9.26 × 3.58 in (235.1 × 91 mm) open and 4.31 × 3.58 in (109.6 × 91 mm) folded, card slots: 6, plus a full-length bill compartment. Pieces: 10, stitching holes across all pieces: 706, thread: 7.1 yd, leather: 0.82 sq ft (7.6 dm²).
+Finished bifold wallet: 9.26 × 3.58 in open and 4.31 × 3.58 in folded, card slots: 6, plus a full-length bill compartment. Pieces: 10, leather: 0.87 sq ft.
 
-| Piece | Size, mm | Size, in | Leather thickness | Cut | Holes |
-| --- | --- | --- | --- | --- | --- |
-| Outer panel | 235.1 × 91 | 9.26 × 3.58 | 3 oz (1.2 mm) | 1 | 106 |
-| Bill pocket wall | 222.4 × 91 | 8.76 × 3.58 | 2.5 oz (1 mm) | 1 | 208 |
-| Left lining | 100.7 × 91 | 3.96 × 3.58 | 2.5 oz (1 mm) | 1 | 116 |
-| Right lining | 100.7 × 91 | 3.96 × 3.58 | 2.5 oz (1 mm) | 1 | 116 |
-| Left slot 1 | 100.7 × 46.3 | 3.96 × 1.82 | 2 oz (0.8 mm) | 1 | 14 |
-| Left slot 2 | 100.7 × 46.3 | 3.96 × 1.82 | 2 oz (0.8 mm) | 1 | 14 |
-| Left slot 3 | 100.7 × 46.3 | 3.96 × 1.82 | 2 oz (0.8 mm) | 1 | 52 |
-| Right slot 1 | 100.7 × 46.3 | 3.96 × 1.82 | 2 oz (0.8 mm) | 1 | 14 |
-| Right slot 2 | 100.7 × 46.3 | 3.96 × 1.82 | 2 oz (0.8 mm) | 1 | 14 |
-| Right slot 3 | 100.7 × 46.3 | 3.96 × 1.82 | 2 oz (0.8 mm) | 1 | 52 |
+| Piece | Size, in | Leather thickness | Cut |
+| --- | --- | --- | --- |
+| Outer panel | 9.51 × 3.71 | 3 oz | 1 |
+| Bill pocket wall | 9.01 × 3.71 | 2.5 oz | 1 |
+| Left lining | 4.09 × 3.71 | 2.5 oz | 1 |
+| Right lining | 4.09 × 3.71 | 2.5 oz | 1 |
+| Left slot 1 | 4.09 × 1.82 | 2 oz | 1 |
+| Left slot 2 | 4.09 × 1.82 | 2 oz | 1 |
+| Left slot 3 | 4.09 × 1.95 | 2 oz | 1 |
+| Right slot 1 | 4.09 × 1.82 | 2 oz | 1 |
+| Right slot 2 | 4.09 × 1.82 | 2 oz | 1 |
+| Right slot 3 | 4.09 × 1.95 | 2 oz | 1 |
 
 ![Free leather bifold wallet pattern (PDF): PDF](https://www.leathercompass.com/en/design/bifold-pattern.png)
 
@@ -45,6 +45,8 @@ Finished bifold wallet: 9.26 × 3.58 in (235.1 × 91 mm) open and 4.31 × 3.58 i
 | Corner radius | 0–20 mm | 6 mm |
 
 Stitching iron: French (3.38 mm), Diamond (4 mm), Olive (3.85 mm), Round (3 mm). Default: French, 3.38 mm.
+
+Trimming allowance at the sides and bottom is 2–10 mm, 1/8 in by default: glue the layers, then trim the edge and punch the seam. It can be turned off.
 
 ## How the bifold wallet is built
 

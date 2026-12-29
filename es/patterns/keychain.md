@@ -6,11 +6,11 @@
 
 ![Patrón gratis (PDF) de llavero de cuero](https://www.leathercompass.com/es/design/keychain.png)
 
-Llavero terminado: 90 mm de cuero y 111 mm en total. El patrón es una sola pieza de 20 × 221,1 mm (0,79 × 8,7 in). Piezas: 1, cuero: 0,43 dm² (0,05 pies²).
+Llavero terminado: 90 mm de cuero y 111 mm en total. El patrón es una sola pieza de 20 × 221 mm. Piezas: 1, cuero: 0,43 dm².
 
-| Pieza | Tamaño, mm | Tamaño, in | Grosor del cuero | Cortar | Agujeros |
-| --- | --- | --- | --- | --- | --- |
-| Llavero | 20 × 221,1 | 0,79 × 8,7 | 2 mm (5 oz) | 1 | 0 |
+| Pieza | Tamaño, mm | Grosor del cuero | Cortar |
+| --- | --- | --- | --- |
+| Llavero | 20 × 221 | 2 mm | 1 |
 
 ![Patrón gratis (PDF) de llavero de cuero: PDF](https://www.leathercompass.com/es/design/keychain-pattern.png)
 

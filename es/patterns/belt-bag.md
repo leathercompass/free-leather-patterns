@@ -6,18 +6,18 @@
 
 ![Patrón gratis (PDF) de riñonera de cuero](https://www.leathercompass.com/es/design/belt-bag.png)
 
-Riñonera terminada, ancho × alto × fondo: 360 × 180 × 50 mm (14,17 × 7,09 × 1,97 in); capacidad de 1,9 l, contorno de 900 mm a 1100 mm con el bolso incluido. Piezas: 13, agujeros en todas las piezas: 1690, hilo: 20,1 m, cuero: 21,05 dm² (2,27 pies²).
+Riñonera terminada, ancho × alto × fondo: 360 × 180 × 50 mm; capacidad de 1,9 l, contorno de 900 mm a 1100 mm con el bolso incluido. Piezas: 13, cuero: 21,05 dm².
 
-| Pieza | Tamaño, mm | Tamaño, in | Grosor del cuero | Cortar | Agujeros |
-| --- | --- | --- | --- | --- | --- |
-| Cuerpo | 371,3 × 401,4 | 14,62 × 15,8 | 1,6 mm (4 oz) | 1 | 769 |
-| Lateral, par | 119,1 × 162,2 | 4,69 × 6,39 | 1,6 mm (4 oz) | 2 | 106 |
-| Bolsillo | 235,8 × 130,2 | 9,28 × 5,13 | 0,8 mm (2 oz) | 1 | 199 |
-| Lengüeta de anilla | 25 × 66 | 0,98 × 2,6 | 1,6 mm (4 oz) | 2 | 0 |
-| Vivo | 16,1 × 239,2 | 0,63 × 9,42 | 0,6 mm (1,5 oz) | 2 | 0 |
-| Correa | 25 × 870 | 0,98 × 34,25 | 1,8 mm (4,5 oz) | 1 | 458 |
-| Pasador de la correa | 42 × 87 | 1,65 × 3,43 | 1,6 mm (4 oz) | 2 | 0 |
-| Tirador | 10 × 77 | 0,39 × 3,03 | 0,8 mm (2 oz) | 2 | 26 |
+| Pieza | Tamaño, mm | Grosor del cuero | Cortar |
+| --- | --- | --- | --- |
+| Cuerpo | 371 × 401 | 1,6 mm | 1 |
+| Lateral, par | 119 × 162 | 1,6 mm | 2 |
+| Bolsillo | 236 × 130 | 0,8 mm | 1 |
+| Lengüeta de anilla | 25 × 66 | 1,6 mm | 2 |
+| Vivo | 16 × 239 | 0,6 mm | 2 |
+| Correa | 25 × 870 | 1,8 mm | 1 |
+| Pasador de la correa | 42 × 87 | 1,6 mm | 2 |
+| Tirador | 10 × 77 | 0,8 mm | 2 |
 
 ![Patrón gratis (PDF) de riñonera de cuero: PDF](https://www.leathercompass.com/es/design/belt-bag-pattern.png)
 

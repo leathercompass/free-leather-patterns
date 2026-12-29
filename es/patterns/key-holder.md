@@ -6,14 +6,14 @@
 
 ![Patrón gratis (PDF) de llavero de cuero](https://www.leathercompass.com/es/design/key-holder.png)
 
-Portallaves terminado: 209,5 × 107,4 mm (8,25 × 4,23 in) abierto y 84,9 × 107,4 mm (3,34 × 4,23 in) cerrado, ganchos: 6, llaves de hasta 67 mm (2,64 in) de largo. Piezas: 4, agujeros en todas las piezas: 532, hilo: 4,2 m, cuero: 4 dm² (0,43 pies²).
+Portallaves terminado: 210 × 107 mm abierto y 85 × 107 mm cerrado, ganchos: 6, llaves de hasta 67 mm de largo. Piezas: 4, cuero: 4 dm².
 
-| Pieza | Tamaño, mm | Tamaño, in | Grosor del cuero | Cortar | Agujeros |
-| --- | --- | --- | --- | --- | --- |
-| Pieza exterior | 209,5 × 107,4 | 8,25 × 4,23 | 1,2 mm (3 oz) | 1 | 266 |
-| Interior izquierda | 70,2 × 107,4 | 2,76 × 4,23 | 1 mm (2,5 oz) | 1 | 98 |
-| Interior con la barra | 70,2 × 107,4 | 2,76 × 4,23 | 1 mm (2,5 oz) | 1 | 98 |
-| Interior de la solapa | 22,9 × 107,4 | 0,9 × 4,23 | 1 mm (2,5 oz) | 1 | 70 |
+| Pieza | Tamaño, mm | Grosor del cuero | Cortar |
+| --- | --- | --- | --- |
+| Pieza exterior | 210 × 107 | 1,2 mm | 1 |
+| Interior izquierda | 70 × 107 | 1 mm | 1 |
+| Interior con la barra | 70 × 107 | 1 mm | 1 |
+| Interior de la solapa | 23 × 107 | 1 mm | 1 |
 
 ![Patrón gratis (PDF) de llavero de cuero: PDF](https://www.leathercompass.com/es/design/key-holder-pattern.png)
 

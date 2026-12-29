@@ -6,28 +6,28 @@
 
 ![Patrón gratis (PDF) de bolso para portátil de cuero a tu medida](https://www.leathercompass.com/es/design/laptop-bag.png)
 
-Bolso terminado, ancho × alto × fondo: 400 × 290 × 70 mm (15,75 × 11,42 × 2,76 in); capacidad de 8,1 l. La funda es para un portátil de 360 × 251 × 24 mm (14,17 × 9,88 × 0,94 in). Piezas: 29, agujeros en todas las piezas: 4378, hilo: 44,6 m, cuero: 90,32 dm² (9,72 pies²).
+Bolso terminado, ancho × alto × fondo: 400 × 290 × 70 mm; capacidad de 8,1 l. La funda es para un portátil de 360 × 251 × 24 mm. Piezas: 29, cuero: 90,32 dm².
 
-| Pieza | Tamaño, mm | Tamaño, in | Grosor del cuero | Cortar | Agujeros |
-| --- | --- | --- | --- | --- | --- |
-| Panel trasero | 414 × 304 | 16,3 × 11,97 | 1,4 mm (3,5 oz) | 1 | 614 |
-| Frente: arriba | 414 × 109,6 | 16,3 × 4,31 | 1,4 mm (3,5 oz) | 1 | 308 |
-| Frente: abajo | 414 × 195 | 16,3 × 7,68 | 1,4 mm (3,5 oz) | 1 | 284 |
-| Tira de la cremallera | 39,1 × 538,3 | 1,54 × 21,19 | 1,4 mm (3,5 oz) | 2 | 274 |
-| Fuelle inferior | 84 × 838,3 | 3,31 × 33 | 1,4 mm (3,5 oz) | 1 | 496 |
-| Trabilla | 38 × 72 | 1,5 × 2,83 | 1,4 mm (3,5 oz) | 2 | 56 |
-| Bolsillo del cargador | 210,3 × 130 | 8,28 × 5,12 | 1,4 mm (3,5 oz) | 1 | 112 |
-| Tira del broche | 35 × 170 | 1,38 × 6,69 | 1,4 mm (3,5 oz) | 1 | 22 |
-| Trasera del bolsillo | 414 × 210,4 | 16,3 × 8,28 | 0,8 mm (2 oz) | 1 | 406 |
-| Funda: frente | 428,8 × 214 | 16,88 × 8,43 | 0,8 mm (2 oz) | 2 | 303 |
-| Funda: trasera | 378 × 257 | 14,88 × 10,12 | 0,8 mm (2 oz) | 1 | 240 |
-| Vivo | 18,1 × 676,2 | 0,71 × 26,62 | 0,6 mm (1,5 oz) | 4 | 0 |
-| Correa, parte corta | 30 × 368 | 1,18 × 14,49 | 3 mm (7,6 oz) | 1 | 100 |
-| Correa, parte larga | 30 × 1112 | 1,18 × 43,78 | 3 mm (7,6 oz) | 1 | 48 |
-| Pasador | 10 × 86 | 0,39 × 3,39 | 1,4 mm (3,5 oz) | 2 | 4 |
-| Tirador | 10 × 77 | 0,39 × 3,03 | 0,8 mm (2 oz) | 1 | 26 |
-| Trabilla de anilla | 30 × 110 | 1,18 × 4,33 | 1,4 mm (3,5 oz) | 4 | 64 |
-| Asa | 30 × 454 | 1,18 × 17,87 | 3 mm (7,6 oz) | 2 | 96 |
+| Pieza | Tamaño, mm | Grosor del cuero | Cortar |
+| --- | --- | --- | --- |
+| Panel trasero | 414 × 304 | 1,4 mm | 1 |
+| Frente: arriba | 414 × 110 | 1,4 mm | 1 |
+| Frente: abajo | 414 × 195 | 1,4 mm | 1 |
+| Tira de la cremallera | 39 × 538 | 1,4 mm | 2 |
+| Fuelle inferior | 84 × 838 | 1,4 mm | 1 |
+| Trabilla | 38 × 72 | 1,4 mm | 2 |
+| Bolsillo del cargador | 210 × 130 | 1,4 mm | 1 |
+| Tira del broche | 35 × 170 | 1,4 mm | 1 |
+| Trasera del bolsillo | 414 × 210 | 0,8 mm | 1 |
+| Funda: frente | 429 × 214 | 0,8 mm | 2 |
+| Funda: trasera | 378 × 257 | 0,8 mm | 1 |
+| Vivo | 18 × 676 | 0,6 mm | 4 |
+| Correa, parte corta | 30 × 368 | 3 mm | 1 |
+| Correa, parte larga | 30 × 1112 | 3 mm | 1 |
+| Pasador | 10 × 86 | 1,4 mm | 2 |
+| Tirador | 10 × 77 | 0,8 mm | 1 |
+| Trabilla de anilla | 30 × 110 | 1,4 mm | 4 |
+| Asa | 30 × 454 | 3 mm | 2 |
 
 ![Patrón gratis (PDF) de bolso para portátil de cuero a tu medida: PDF](https://www.leathercompass.com/es/design/laptop-bag-pattern.png)
 

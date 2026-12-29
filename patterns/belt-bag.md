@@ -6,18 +6,18 @@
 
 ![Free leather belt bag pattern (PDF)](https://www.leathercompass.com/en/design/belt-bag.png)
 
-Finished bag, width × height × depth: 14 × 7 × 2 in (355.6 × 177.8 × 50.8 mm); capacity 1.9 L, fits 36 in to 44 in around, bag included. Pieces: 13, stitching holes across all pieces: 1702, thread: 22.1 yd, leather: 2.27 sq ft (21.06 dm²).
+Finished bag, width × height × depth: 14 × 7 × 2 in; capacity 1.9 L, fits 36 in to 44 in around, bag included. Pieces: 13, leather: 2.27 sq ft.
 
-| Piece | Size, mm | Size, in | Leather thickness | Cut | Holes |
-| --- | --- | --- | --- | --- | --- |
-| Body | 367.6 × 398.3 | 14.47 × 15.68 | 4 oz (1.6 mm) | 1 | 771 |
-| Side piece, pair | 117.7 × 160.7 | 4.64 × 6.33 | 4 oz (1.6 mm) | 2 | 104 |
-| Pocket | 239 × 129.5 | 9.41 × 5.1 | 2 oz (0.8 mm) | 1 | 201 |
-| Ring tab | 25.4 × 66 | 1 × 2.6 | 4 oz (1.6 mm) | 2 | 0 |
-| Piping | 16.8 × 237.1 | 0.66 × 9.33 | 1.5 oz (0.6 mm) | 2 | 0 |
-| Strap | 25.4 × 892 | 1 × 35.12 | 4.5 oz (1.8 mm) | 1 | 470 |
-| Strap sleeve | 42 × 88 | 1.65 × 3.46 | 4 oz (1.6 mm) | 2 | 0 |
-| Zipper pull | 10 × 77 | 0.39 × 3.03 | 2 oz (0.8 mm) | 2 | 26 |
+| Piece | Size, in | Leather thickness | Cut |
+| --- | --- | --- | --- |
+| Body | 14.47 × 15.68 | 4 oz | 1 |
+| Side piece, pair | 4.64 × 6.33 | 4 oz | 2 |
+| Pocket | 9.41 × 5.1 | 2 oz | 1 |
+| Ring tab | 1 × 2.6 | 4 oz | 2 |
+| Piping | 0.66 × 9.33 | 1.5 oz | 2 |
+| Strap | 1 × 35.12 | 4.5 oz | 1 |
+| Strap sleeve | 1.65 × 3.46 | 4 oz | 2 |
+| Zipper pull | 0.39 × 3.03 | 2 oz | 2 |
 
 ![Free leather belt bag pattern (PDF): PDF](https://www.leathercompass.com/en/design/belt-bag-pattern.png)
 

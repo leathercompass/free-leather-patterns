@@ -6,16 +6,16 @@
 
 ![Patrón gratis (PDF) de tarjetero de cuero](https://www.leathercompass.com/es/design/card-holder.png)
 
-Tarjetero terminado: 99,6 × 77,5 mm (3,92 × 3,05 in), ranuras para tarjetas: 4 y un compartimento para billetes entre los paneles. Piezas: 6, agujeros en todas las piezas: 356, hilo: 3,3 m, cuero: 2,98 dm² (0,32 pies²).
+Tarjetero terminado: 100 × 78 mm, ranuras para tarjetas: 4 y un compartimento para billetes entre los paneles. Piezas: 6, cuero: 3,37 dm².
 
-| Pieza | Tamaño, mm | Tamaño, in | Grosor del cuero | Cortar | Agujeros |
-| --- | --- | --- | --- | --- | --- |
-| Panel trasero | 99,6 × 77,5 | 3,92 × 3,05 | 1 mm (2,5 oz) | 1 | 94 |
-| Panel delantero | 99,6 × 77,5 | 3,92 × 3,05 | 1 mm (2,5 oz) | 1 | 94 |
-| Ranura delantera 1 | 99,6 × 44,9 | 3,92 × 1,77 | 0,8 mm (2 oz) | 1 | 33 |
-| Ranura delantera 2 | 99,6 × 44,9 | 3,92 × 1,77 | 0,8 mm (2 oz) | 1 | 51 |
-| Ranura trasera 1 | 99,6 × 44,9 | 3,92 × 1,77 | 0,8 mm (2 oz) | 1 | 33 |
-| Ranura trasera 2 | 99,6 × 44,9 | 3,92 × 1,77 | 0,8 mm (2 oz) | 1 | 51 |
+| Pieza | Tamaño, mm | Grosor del cuero | Cortar |
+| --- | --- | --- | --- |
+| Panel trasero | 108 × 82 | 1 mm | 1 |
+| Panel delantero | 108 × 82 | 1 mm | 1 |
+| Ranura delantera 1 | 108 × 45 | 0,8 mm | 1 |
+| Ranura delantera 2 | 108 × 49 | 0,8 mm | 1 |
+| Ranura trasera 1 | 108 × 45 | 0,8 mm | 1 |
+| Ranura trasera 2 | 108 × 49 | 0,8 mm | 1 |
 
 ![Patrón gratis (PDF) de tarjetero de cuero: PDF](https://www.leathercompass.com/es/design/card-holder-pattern.png)
 
@@ -40,6 +40,8 @@ Tarjetero terminado: 99,6 × 77,5 mm (3,92 × 3,05 in), ranuras para tarjetas: 4
 | Radio de las esquinas | 0–20 mm | 6 mm |
 
 Cincel de costura: francés (3,38 mm), rombo (4 mm), oliva (3,85 mm), redondo (3 mm). Por defecto: francés, 3,38 mm.
+
+El margen de recorte por los lados y por abajo es de 2–10 mm, 4 mm por defecto: se pegan las capas y después se recorta el borde y se perfora la costura. Se puede desactivar.
 
 ## Cómo está hecho el tarjetero
 

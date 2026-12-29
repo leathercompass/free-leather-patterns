@@ -6,26 +6,26 @@
 
 ![Patrón gratis (PDF) de mochila de cuero](https://www.leathercompass.com/es/design/backpack.png)
 
-Mochila terminada, ancho × alto × fondo: 300 × 380 × 130 mm (11,81 × 14,96 × 5,12 in); capacidad de 13,1 l, tirantes regulables de 650 mm a 900 mm. Piezas: 26, agujeros en todas las piezas: 4296, hilo: 40,1 m, cuero: 71,71 dm² (7,72 pies²).
+Mochila terminada, ancho × alto × fondo: 300 × 380 × 130 mm; capacidad de 13,1 l, tirantes regulables de 650 mm a 900 mm. Piezas: 26, cuero: 71,71 dm².
 
-| Pieza | Tamaño, mm | Tamaño, in | Grosor del cuero | Cortar | Agujeros |
-| --- | --- | --- | --- | --- | --- |
-| Frente con laterales | 543,9 × 326,7 | 21,41 × 12,86 | 1,4 mm (3,5 oz) | 1 | 604 |
-| Parte superior | 668,3 × 143,3 | 26,31 × 5,64 | 1,4 mm (3,5 oz) | 1 | 360 |
-| Espalda | 314 × 394 | 12,36 × 15,51 | 1,4 mm (3,5 oz) | 1 | 326 |
-| Base | 314 × 144 | 12,36 × 5,67 | 1,4 mm (3,5 oz) | 1 | 216 |
-| Bolsillo: cara | 244 × 172 | 9,61 × 6,77 | 1,4 mm (3,5 oz) | 1 | 200 |
-| Bolsillo: lados y base | 44 × 558,5 | 1,73 × 21,99 | 1,4 mm (3,5 oz) | 1 | 300 |
-| Bolsillo: tira superior | 244 × 21,6 | 9,61 × 0,85 | 1,4 mm (3,5 oz) | 1 | 124 |
-| Tirante | 60 × 529,1 | 2,36 × 20,83 | 1,4 mm (3,5 oz) | 2 | 293 |
-| Tirante: revés | 60 × 529,1 | 2,36 × 20,83 | 0,8 mm (2 oz) | 2 | 293 |
-| Acolchado | 46 × 459 | 1,81 × 18,07 | 3 mm (0,12 in) | 2 | 0 |
-| Presilla | 25 × 80 | 0,98 × 3,15 | 1,4 mm (3,5 oz) | 2 | 22 |
-| Triángulo | 67 × 90 | 2,64 × 3,54 | 1,4 mm (3,5 oz) | 4 | 68 |
-| Asa | 22 × 258,1 | 0,87 × 10,16 | 1,4 mm (3,5 oz) | 2 | 126 |
-| Tirador | 10 × 77 | 0,39 × 3,03 | 0,8 mm (2 oz) | 3 | 26 |
-| Funda del portátil | 314 × 231 | 12,36 × 9,09 | 0,8 mm (2 oz) | 1 | 193 |
-| Bolsillo interior | 314 × 157 | 12,36 × 6,18 | 0,8 mm (2 oz) | 1 | 155 |
+| Pieza | Tamaño, mm | Grosor del cuero | Cortar |
+| --- | --- | --- | --- |
+| Frente con laterales | 544 × 327 | 1,4 mm | 1 |
+| Parte superior | 668 × 143 | 1,4 mm | 1 |
+| Espalda | 314 × 394 | 1,4 mm | 1 |
+| Base | 314 × 144 | 1,4 mm | 1 |
+| Bolsillo: cara | 244 × 172 | 1,4 mm | 1 |
+| Bolsillo: lados y base | 44 × 559 | 1,4 mm | 1 |
+| Bolsillo: tira superior | 244 × 22 | 1,4 mm | 1 |
+| Tirante | 60 × 529 | 1,4 mm | 2 |
+| Tirante: revés | 60 × 529 | 0,8 mm | 2 |
+| Acolchado | 46 × 459 | 3 mm | 2 |
+| Presilla | 25 × 80 | 1,4 mm | 2 |
+| Triángulo | 67 × 90 | 1,4 mm | 4 |
+| Asa | 22 × 258 | 1,4 mm | 2 |
+| Tirador | 10 × 77 | 0,8 mm | 3 |
+| Funda del portátil | 314 × 231 | 0,8 mm | 1 |
+| Bolsillo interior | 314 × 157 | 0,8 mm | 1 |
 
 ![Patrón gratis (PDF) de mochila de cuero: PDF](https://www.leathercompass.com/es/design/backpack-pattern.png)
 

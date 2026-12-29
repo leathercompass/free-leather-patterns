@@ -6,14 +6,14 @@
 
 ![Free leather pencil case and zipper pouch pattern (PDF)](https://www.leathercompass.com/en/design/zipper-pouch.png)
 
-Finished pouch: 8.66 × 3.53 in (220 × 89.7 mm). It takes a flat item up to 7.8 × 2.8 in when it is 0.39 in thick, or up to 7.32 × 2.44 in at 0.98 in thick. Pieces: 5, stitching holes across all pieces: 502, thread: 9.2 yd, leather: 0.58 sq ft (5.38 dm²).
+Finished pouch: 8.66 × 3.53 in. It takes a flat item up to 7.8 × 2.8 in when it is 0.39 in thick, or up to 7.32 × 2.44 in at 0.98 in thick. Pieces: 5, leather: 0.58 sq ft.
 
-| Piece | Size, mm | Size, in | Leather thickness | Cut | Holes |
-| --- | --- | --- | --- | --- | --- |
-| Panel | 220 × 97.7 | 8.66 × 3.85 | 3 oz (1.2 mm) | 2 | 145 |
-| D-ring tab | 27.3 × 36 | 1.08 × 1.42 | 2 oz (0.8 mm) | 1 | 18 |
-| Wrist strap | 27.3 × 342 | 1.08 × 13.46 | 2 oz (0.8 mm) | 1 | 168 |
-| Zipper pull | 10 × 77 | 0.39 × 3.03 | 3 oz (1.2 mm) | 1 | 26 |
+| Piece | Size, in | Leather thickness | Cut |
+| --- | --- | --- | --- |
+| Panel | 8.66 × 3.85 | 3 oz | 2 |
+| D-ring tab | 1.08 × 1.42 | 2 oz | 1 |
+| Wrist strap | 1.08 × 13.46 | 2 oz | 1 |
+| Zipper pull | 0.39 × 3.03 | 3 oz | 1 |
 
 ![Free leather pencil case and zipper pouch pattern (PDF): PDF](https://www.leathercompass.com/en/design/zipper-pouch-pattern.png)
 

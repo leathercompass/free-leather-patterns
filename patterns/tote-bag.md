@@ -6,13 +6,13 @@
 
 ![Free leather tote bag pattern (PDF)](https://www.leathercompass.com/en/design/tote-bag.png)
 
-Finished tote, width × height × depth: 12 × 10 × 3 in (304.8 × 254 × 76.2 mm); capacity 5.9 L. Pieces: 5, stitching holes across all pieces: 1052, thread: 16.2 yd, leather: 3.07 sq ft (28.5 dm²).
+Finished tote, width × height × depth: 12 × 10 × 3 in; capacity 5.9 L. Pieces: 5, leather: 3.07 sq ft.
 
-| Piece | Size, mm | Size, in | Leather thickness | Cut | Holes |
-| --- | --- | --- | --- | --- | --- |
-| Bottom | 393.7 × 216.2 | 15.5 × 8.51 | 4.5 oz (1.8 mm) | 1 | 332 |
-| Panel | 393.7 × 226.8 | 15.5 × 8.93 | 4.5 oz (1.8 mm) | 2 | 324 |
-| Handle | 19.1 × 692.2 | 0.75 × 27.25 | 5 oz (2 mm) | 2 | 36 |
+| Piece | Size, in | Leather thickness | Cut |
+| --- | --- | --- | --- |
+| Bottom | 15.5 × 8.51 | 4.5 oz | 1 |
+| Panel | 15.5 × 8.93 | 4.5 oz | 2 |
+| Handle | 0.75 × 27.25 | 5 oz | 2 |
 
 ![Free leather tote bag pattern (PDF): PDF](https://www.leathercompass.com/en/design/tote-bag-pattern.png)
 

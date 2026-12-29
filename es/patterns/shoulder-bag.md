@@ -6,18 +6,18 @@
 
 ![Patrón gratis (PDF) de bolso de hombro de cuero](https://www.leathercompass.com/es/design/shoulder-bag.png)
 
-Bolso terminado, ancho × alto × fondo: 260 × 140 × 60 mm (10,24 × 5,51 × 2,36 in); capacidad de 1,6 l, asa de 560 mm con una caída de 225 mm. Piezas: 12, agujeros en todas las piezas: 1020, hilo: 11 m, cuero: 16,81 dm² (1,81 pies²).
+Bolso terminado, ancho × alto × fondo: 260 × 140 × 60 mm; capacidad de 1,6 l, asa de 560 mm con una caída de 225 mm. Piezas: 12, cuero: 16,81 dm².
 
-| Pieza | Tamaño, mm | Tamaño, in | Grosor del cuero | Cortar | Agujeros |
-| --- | --- | --- | --- | --- | --- |
-| Trasera con solapa | 260 × 266,6 | 10,24 × 10,5 | 1,6 mm (4 oz) | 1 | 285 |
-| Frente | 260 × 140 | 10,24 × 5,51 | 1,6 mm (4 oz) | 1 | 197 |
-| Lados y base | 71,2 × 503,9 | 2,8 × 19,84 | 1,6 mm (4 oz) | 1 | 298 |
-| Bolsillo interior | 151,3 × 80,4 | 5,96 × 3,16 | 1,6 mm (4 oz) | 1 | 88 |
-| Parche del imán | 26,3 × 26,3 | 1,03 × 1,03 | 0,8 mm (2 oz) | 4 | 24 |
-| Parte corta del asa | 20 × 271 | 0,79 × 10,67 | 2,4 mm (6 oz) | 1 | 48 |
-| Parte larga del asa | 20 × 520 | 0,79 × 20,47 | 2,4 mm (6 oz) | 1 | 0 |
-| Pasador | 10 × 63 | 0,39 × 2,48 | 1,6 mm (4 oz) | 2 | 4 |
+| Pieza | Tamaño, mm | Grosor del cuero | Cortar |
+| --- | --- | --- | --- |
+| Trasera con solapa | 260 × 267 | 1,6 mm | 1 |
+| Frente | 260 × 140 | 1,6 mm | 1 |
+| Lados y base | 71 × 504 | 1,6 mm | 1 |
+| Bolsillo interior | 151 × 80 | 1,6 mm | 1 |
+| Parche del imán | 26 × 26 | 0,8 mm | 4 |
+| Parte corta del asa | 20 × 271 | 2,4 mm | 1 |
+| Parte larga del asa | 20 × 520 | 2,4 mm | 1 |
+| Pasador | 10 × 63 | 1,6 mm | 2 |
 
 ![Patrón gratis (PDF) de bolso de hombro de cuero: PDF](https://www.leathercompass.com/es/design/shoulder-bag-pattern.png)
 

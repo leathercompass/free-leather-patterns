@@ -6,26 +6,26 @@
 
 ![Free leather backpack pattern (PDF)](https://www.leathercompass.com/en/design/backpack.png)
 
-Finished backpack, width × height × depth: 12 × 15 × 5 in (304.8 × 381 × 127 mm); capacity 13 L, straps adjust from 25.5 in to 35.5 in. Pieces: 26, stitching holes across all pieces: 4296, thread: 43.8 yd, leather: 7.73 sq ft (71.78 dm²).
+Finished backpack, width × height × depth: 12 × 15 × 5 in; capacity 13 L, straps adjust from 25.5 in to 35.5 in. Pieces: 26, leather: 7.73 sq ft.
 
-| Piece | Size, mm | Size, in | Leather thickness | Cut | Holes |
-| --- | --- | --- | --- | --- | --- |
-| Front with sides | 542.1 × 326.9 | 21.34 × 12.87 | 3.5 oz (1.4 mm) | 1 | 605 |
-| Top | 668.8 × 140.4 | 26.33 × 5.53 | 3.5 oz (1.4 mm) | 1 | 362 |
-| Back | 317.5 × 393.7 | 12.5 × 15.5 | 3.5 oz (1.4 mm) | 1 | 329 |
-| Bottom | 317.5 × 139.7 | 12.5 × 5.5 | 3.5 oz (1.4 mm) | 1 | 217 |
-| Pocket face | 241.3 × 171.5 | 9.5 × 6.75 | 3.5 oz (1.4 mm) | 1 | 199 |
-| Pocket side strip | 44.5 × 556 | 1.75 × 21.89 | 3.5 oz (1.4 mm) | 1 | 300 |
-| Pocket top strip | 241.3 × 22.7 | 9.5 × 0.89 | 3.5 oz (1.4 mm) | 1 | 122 |
-| Strap | 60.3 × 525.9 | 2.38 × 20.71 | 3.5 oz (1.4 mm) | 2 | 291 |
-| Strap backing | 60.3 × 525.9 | 2.38 × 20.71 | 2 oz (0.8 mm) | 2 | 291 |
-| Strap padding | 46.3 × 457.1 | 1.82 × 18 | 0.12 in (3 mm) | 2 | 0 |
-| Strap loop | 25 × 80 | 0.98 × 3.15 | 3.5 oz (1.4 mm) | 2 | 22 |
-| Triangle | 66.4 × 90 | 2.61 × 3.54 | 3.5 oz (1.4 mm) | 4 | 68 |
-| Handle | 22 × 256.6 | 0.87 × 10.1 | 3.5 oz (1.4 mm) | 2 | 126 |
-| Zipper pull | 10 × 77 | 0.39 × 3.03 | 2 oz (0.8 mm) | 3 | 26 |
-| Laptop sleeve | 317.5 × 230.4 | 12.5 × 9.07 | 2 oz (0.8 mm) | 1 | 194 |
-| Wall pocket | 317.5 × 158.8 | 12.5 × 6.25 | 2 oz (0.8 mm) | 1 | 158 |
+| Piece | Size, in | Leather thickness | Cut |
+| --- | --- | --- | --- |
+| Front with sides | 21.34 × 12.87 | 3.5 oz | 1 |
+| Top | 26.33 × 5.53 | 3.5 oz | 1 |
+| Back | 12.5 × 15.5 | 3.5 oz | 1 |
+| Bottom | 12.5 × 5.5 | 3.5 oz | 1 |
+| Pocket face | 9.5 × 6.75 | 3.5 oz | 1 |
+| Pocket side strip | 1.75 × 21.89 | 3.5 oz | 1 |
+| Pocket top strip | 9.5 × 0.89 | 3.5 oz | 1 |
+| Strap | 2.38 × 20.71 | 3.5 oz | 2 |
+| Strap backing | 2.38 × 20.71 | 2 oz | 2 |
+| Strap padding | 1.82 × 18 | 0.12 in | 2 |
+| Strap loop | 0.98 × 3.15 | 3.5 oz | 2 |
+| Triangle | 2.61 × 3.54 | 3.5 oz | 4 |
+| Handle | 0.87 × 10.1 | 3.5 oz | 2 |
+| Zipper pull | 0.39 × 3.03 | 2 oz | 3 |
+| Laptop sleeve | 12.5 × 9.07 | 2 oz | 1 |
+| Wall pocket | 12.5 × 6.25 | 2 oz | 1 |
 
 ![Free leather backpack pattern (PDF): PDF](https://www.leathercompass.com/en/design/backpack-pattern.png)
 

@@ -6,25 +6,25 @@
 
 ![Patrón gratis (PDF) de billetera larga de cuero](https://www.leathercompass.com/es/design/long-wallet.png)
 
-Billetera larga terminada: 193,9 × 85,7 mm (7,63 × 3,38 in) cerrada, cuerpo de 263,5 × 193,9 mm (10,37 × 7,63 in) extendido, ranuras para tarjetas: 12; los billetes de hasta 160 × 77 mm (6,3 × 3,03 in) van sin doblar. Piezas: 15, agujeros en todas las piezas: 1636, hilo: 17,2 m, cuero: 17,49 dm² (1,88 pies²).
+Billetera larga terminada: 194 × 86 mm cerrada, cuerpo de 263 × 194 mm extendido, ranuras para tarjetas: 12; los billetes de hasta 160 × 77 mm van sin doblar. Piezas: 15, cuero: 17,49 dm².
 
-| Pieza | Tamaño, mm | Tamaño, in | Grosor del cuero | Cortar | Agujeros |
-| --- | --- | --- | --- | --- | --- |
-| Cuerpo con solapa | 263,5 × 193,9 | 10,37 × 7,63 | 1,2 mm (3 oz) | 1 | 220 |
-| Forro de la solapa | 54 × 193,9 | 2,13 × 7,63 | 1 mm (2,5 oz) | 1 | 124 |
-| Panel del fondo | 85,7 × 193,9 | 3,38 × 7,63 | 1 mm (2,5 oz) | 1 | 217 |
-| Ranura 1, fondo | 47,3 × 193,9 | 1,86 × 7,63 | 0,8 mm (2 oz) | 1 | 68 |
-| Ranura 2, fondo | 47,3 × 193,9 | 1,86 × 7,63 | 0,8 mm (2 oz) | 1 | 68 |
-| Ranura 3, fondo | 46,3 × 193,9 | 1,82 × 7,63 | 0,8 mm (2 oz) | 1 | 92 |
-| Separador, cara trasera | 85,7 × 193,9 | 3,38 × 7,63 | 1 mm (2,5 oz) | 1 | 156 |
-| Separador, cara delantera | 85,7 × 193,9 | 3,38 × 7,63 | 1 mm (2,5 oz) | 1 | 271 |
-| Ranura 1, separador | 47,3 × 193,9 | 1,86 × 7,63 | 0,8 mm (2 oz) | 1 | 68 |
-| Ranura 2, separador | 47,3 × 193,9 | 1,86 × 7,63 | 0,8 mm (2 oz) | 1 | 68 |
-| Ranura 3, separador | 46,3 × 193,9 | 1,82 × 7,63 | 0,8 mm (2 oz) | 1 | 92 |
-| Fuelle 1 | 70 × 87,2 | 2,76 × 3,43 | 0,8 mm (2 oz) | 1 | 48 |
-| Fuelle 2 | 70 × 87,2 | 2,76 × 3,43 | 0,8 mm (2 oz) | 1 | 48 |
-| Fuelle 3 | 70 × 87,2 | 2,76 × 3,43 | 0,8 mm (2 oz) | 1 | 48 |
-| Fuelle 4 | 70 × 87,2 | 2,76 × 3,43 | 0,8 mm (2 oz) | 1 | 48 |
+| Pieza | Tamaño, mm | Grosor del cuero | Cortar |
+| --- | --- | --- | --- |
+| Cuerpo con solapa | 263 × 194 | 1,2 mm | 1 |
+| Forro de la solapa | 54 × 194 | 1 mm | 1 |
+| Panel del fondo | 86 × 194 | 1 mm | 1 |
+| Ranura 1, fondo | 47 × 194 | 0,8 mm | 1 |
+| Ranura 2, fondo | 47 × 194 | 0,8 mm | 1 |
+| Ranura 3, fondo | 46 × 194 | 0,8 mm | 1 |
+| Separador, cara trasera | 86 × 194 | 1 mm | 1 |
+| Separador, cara delantera | 86 × 194 | 1 mm | 1 |
+| Ranura 1, separador | 47 × 194 | 0,8 mm | 1 |
+| Ranura 2, separador | 47 × 194 | 0,8 mm | 1 |
+| Ranura 3, separador | 46 × 194 | 0,8 mm | 1 |
+| Fuelle 1 | 70 × 87 | 0,8 mm | 1 |
+| Fuelle 2 | 70 × 87 | 0,8 mm | 1 |
+| Fuelle 3 | 70 × 87 | 0,8 mm | 1 |
+| Fuelle 4 | 70 × 87 | 0,8 mm | 1 |
 
 ![Patrón gratis (PDF) de billetera larga de cuero: PDF](https://www.leathercompass.com/es/design/long-wallet-pattern.png)
 

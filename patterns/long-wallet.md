@@ -6,25 +6,25 @@
 
 ![Free leather long wallet pattern (PDF)](https://www.leathercompass.com/en/design/long-wallet.png)
 
-Finished long wallet: 7.63 × 3.38 in (193.9 × 85.7 mm) closed, body cut at 10.37 × 7.63 in (263.5 × 193.9 mm), card slots: 12; bills up to 6.3 × 3.03 in (160 × 77 mm) lie flat. Pieces: 15, stitching holes across all pieces: 1636, thread: 18.9 yd, leather: 1.88 sq ft (17.49 dm²).
+Finished long wallet: 7.63 × 3.38 in closed, body cut at 10.37 × 7.63 in, card slots: 12; bills up to 6.3 × 3.03 in lie flat. Pieces: 15, leather: 1.88 sq ft.
 
-| Piece | Size, mm | Size, in | Leather thickness | Cut | Holes |
-| --- | --- | --- | --- | --- | --- |
-| Body with flap | 263.5 × 193.9 | 10.37 × 7.63 | 3 oz (1.2 mm) | 1 | 220 |
-| Flap lining | 54 × 193.9 | 2.13 × 7.63 | 2.5 oz (1 mm) | 1 | 124 |
-| Back wall panel | 85.7 × 193.9 | 3.38 × 7.63 | 2.5 oz (1 mm) | 1 | 217 |
-| Back wall slot 1 | 47.3 × 193.9 | 1.86 × 7.63 | 2 oz (0.8 mm) | 1 | 68 |
-| Back wall slot 2 | 47.3 × 193.9 | 1.86 × 7.63 | 2 oz (0.8 mm) | 1 | 68 |
-| Back wall slot 3 | 46.3 × 193.9 | 1.82 × 7.63 | 2 oz (0.8 mm) | 1 | 92 |
-| Divider, rear side | 85.7 × 193.9 | 3.38 × 7.63 | 2.5 oz (1 mm) | 1 | 156 |
-| Divider, front side | 85.7 × 193.9 | 3.38 × 7.63 | 2.5 oz (1 mm) | 1 | 271 |
-| Divider slot 1 | 47.3 × 193.9 | 1.86 × 7.63 | 2 oz (0.8 mm) | 1 | 68 |
-| Divider slot 2 | 47.3 × 193.9 | 1.86 × 7.63 | 2 oz (0.8 mm) | 1 | 68 |
-| Divider slot 3 | 46.3 × 193.9 | 1.82 × 7.63 | 2 oz (0.8 mm) | 1 | 92 |
-| Gusset 1 | 70 × 87.2 | 2.76 × 3.43 | 2 oz (0.8 mm) | 1 | 48 |
-| Gusset 2 | 70 × 87.2 | 2.76 × 3.43 | 2 oz (0.8 mm) | 1 | 48 |
-| Gusset 3 | 70 × 87.2 | 2.76 × 3.43 | 2 oz (0.8 mm) | 1 | 48 |
-| Gusset 4 | 70 × 87.2 | 2.76 × 3.43 | 2 oz (0.8 mm) | 1 | 48 |
+| Piece | Size, in | Leather thickness | Cut |
+| --- | --- | --- | --- |
+| Body with flap | 10.37 × 7.63 | 3 oz | 1 |
+| Flap lining | 2.13 × 7.63 | 2.5 oz | 1 |
+| Back wall panel | 3.38 × 7.63 | 2.5 oz | 1 |
+| Back wall slot 1 | 1.86 × 7.63 | 2 oz | 1 |
+| Back wall slot 2 | 1.86 × 7.63 | 2 oz | 1 |
+| Back wall slot 3 | 1.82 × 7.63 | 2 oz | 1 |
+| Divider, rear side | 3.38 × 7.63 | 2.5 oz | 1 |
+| Divider, front side | 3.38 × 7.63 | 2.5 oz | 1 |
+| Divider slot 1 | 1.86 × 7.63 | 2 oz | 1 |
+| Divider slot 2 | 1.86 × 7.63 | 2 oz | 1 |
+| Divider slot 3 | 1.82 × 7.63 | 2 oz | 1 |
+| Gusset 1 | 2.76 × 3.43 | 2 oz | 1 |
+| Gusset 2 | 2.76 × 3.43 | 2 oz | 1 |
+| Gusset 3 | 2.76 × 3.43 | 2 oz | 1 |
+| Gusset 4 | 2.76 × 3.43 | 2 oz | 1 |
 
 ![Free leather long wallet pattern (PDF): PDF](https://www.leathercompass.com/en/design/long-wallet-pattern.png)
 
