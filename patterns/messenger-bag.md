@@ -51,7 +51,7 @@ Styles: a 14 × 10½ × 4 in messenger bag with two snaps (default) and an 11 ×
 
 Both share one construction: a front and a back panel, a single gusset strip that runs down one side, across the bottom and up the other, and a flap over the top. What differs is the proportions and the closure. The messenger bag is wider and taller, and its long flap is held by two snaps. The satchel is smaller, with a shorter flap on two buckled straps and a handle on top.
 
-The panels are sewn to the gusset grain sides together, then the bag is turned through its open top, which leaves the seam inside. Only the bottom corners are rounded. The gusset has to bend round them, so its allowance is snipped there.
+The panels are sewn to the gusset grain sides together, then the bag is turned through its open top. The stitching and the allowances end up inside. Outside, the two rolled edges meet in a groove that runs down the sides and along the bottom, with no stitches in it. Only the bottom corners are rounded. The gusset has to bend round them, so its allowance is snipped there.
 
 The flap is a separate piece. Two rows of stitching hold it to the outside of the back panel; from there it bends over the top and comes down on the front. The pattern maker works out how much leather the bend takes from the depth of the bag, the thickness of the leather and whether the flap rests on the pocket. The stitched end is slightly narrower, which keeps its rows clear of the side seams.
 

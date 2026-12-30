@@ -51,7 +51,7 @@ Modelos: mensajero de 360 × 270 × 100 mm con dos broches (por defecto) y satch
 
 Los dos comparten la misma construcción: un panel delantero y otro trasero, un fuelle de una sola tira que baja por un lateral, cruza la base y sube por el otro, y una solapa por encima. Cambian las proporciones y el cierre. El mensajero es más ancho y más alto, y su solapa larga se cierra con dos broches. El satchel es más pequeño, con una solapa más corta, dos correas con hebilla y un asa arriba.
 
-Los paneles se cosen al fuelle flor con flor y después el bolso se voltea por la abertura de arriba, así la costura queda dentro. Solo están redondeadas las esquinas de abajo. Ahí el fuelle se curva, y por eso se hacen cortes en su margen.
+Los paneles se cosen al fuelle flor con flor y después el bolso se voltea por la abertura de arriba. Las puntadas y los márgenes quedan dentro. Por fuera, los dos bordes curvados se juntan y dejan un surco sin puntadas a lo largo de los laterales y la base. Solo están redondeadas las esquinas de abajo. Ahí el fuelle se curva, y por eso se hacen cortes en su margen.
 
 La solapa es una pieza aparte. Va cosida con dos filas por fuera del panel trasero, se dobla sobre la parte de arriba y cae por delante. El generador calcula cuánto cuero necesita el doblez según el fondo del bolso, el grosor del cuero y si la solapa se apoya en el bolsillo. El extremo cosido es algo más estrecho para que sus filas no lleguen a las costuras laterales.
 
