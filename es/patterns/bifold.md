@@ -6,7 +6,7 @@
 
 ![Patrón gratis (PDF) de billetera bifold de cuero](https://www.leathercompass.com/es/design/bifold.png)
 
-Billetera bifold terminada: 235 × 92 mm abierta y 110 × 92 mm cerrada, ranuras para tarjetas: 6 y un compartimento para billetes a lo largo. Piezas: 10, cuero: 8,29 dm².
+Billetera bifold terminada: 235 × 92 mm abierta y 110 × 92 mm cerrada, ranuras para tarjetas: 6 y un compartimento para billetes a lo largo. Piezas: 10, cuero: 8,31 dm².
 
 | Pieza | Tamaño, mm | Grosor del cuero | Cortar |
 | --- | --- | --- | --- |

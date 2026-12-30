@@ -6,12 +6,12 @@
 
 ![Patrón gratis (PDF) de bolso tote de cuero](https://www.leathercompass.com/es/design/tote-bag.png)
 
-Bolso tote terminado, ancho × alto × fondo: 300 × 260 × 80 mm; capacidad de 6,2 l. Piezas: 5, cuero: 28,89 dm².
+Bolso tote terminado, ancho × alto × fondo: 300 × 260 × 80 mm; capacidad de 6,2 l. Piezas: 5, cuero: 28,97 dm².
 
 | Pieza | Tamaño, mm | Grosor del cuero | Cortar |
 | --- | --- | --- | --- |
 | Base | 392 × 220 | 1,8 mm | 1 |
-| Panel | 392 × 231 | 1,8 mm | 2 |
+| Panel | 392 × 232 | 1,8 mm | 2 |
 | Asa | 20 × 680 | 2 mm | 2 |
 
 ![Patrón gratis (PDF) de bolso tote de cuero: PDF](https://www.leathercompass.com/es/design/tote-bag-pattern.png)
