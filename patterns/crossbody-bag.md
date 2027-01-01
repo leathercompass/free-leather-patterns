@@ -49,7 +49,7 @@ Finished bag, width × height × depth: 9.5 × 6.75 × 2.75 in; capacity 2.8 L, 
 | Stitch margin | 2–6 mm | 3 mm |
 | Leather thickness: body | 0.8–2 mm | 1.2 mm |
 | Leather thickness: strap | 1.4–4 mm | 2.4 mm |
-| Leather thickness: lining | 0.2–1.2 mm | 0.6 mm |
+| Leather thickness: thin | 0.2–1.2 mm | 0.6 mm |
 
 Stitching iron: French (3.38 mm), Diamond (4 mm), Olive (3.85 mm), Round (3 mm). Default: French, 3.38 mm.
 

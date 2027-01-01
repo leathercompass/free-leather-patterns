@@ -6,14 +6,14 @@
 
 ![Free leather passport cover pattern (PDF)](https://www.leathercompass.com/en/design/passport-cover.png)
 
-Finished passport cover: 9.03 × 5.87 in open and 4.31 × 5.87 in closed, passports: 2, card slots: 3. Pieces: 5, leather: 0.81 sq ft.
+Finished passport cover: 9.03 × 5.87 in open and 4.31 × 5.87 in closed, passports: 2, card slots: 3. Pieces: 5, leather: 0.86 sq ft.
 
 | Piece | Size, in | Leather thickness | Cut |
 | --- | --- | --- | --- |
-| Outer panel | 9.03 × 5.87 | 3 oz | 1 |
-| Left passport pocket | 3.43 × 5.87 | 2.5 oz | 1 |
-| Left two-slot pocket | 3.01 × 5.87 | 2 oz | 1 |
-| Right passport pocket | 3.43 × 5.87 | 2.5 oz | 1 |
+| Outer panel | 9.28 × 6.12 | 3 oz | 1 |
+| Left passport pocket | 3.55 × 6.12 | 2.5 oz | 1 |
+| Left two-slot pocket | 3.14 × 6.12 | 2 oz | 1 |
+| Right passport pocket | 3.55 × 6.12 | 2.5 oz | 1 |
 | Right card slot | 2.2 × 3.93 | 2 oz | 1 |
 
 ![Free leather passport cover pattern (PDF): PDF](https://www.leathercompass.com/en/design/passport-cover-pattern.png)
@@ -28,7 +28,7 @@ Finished passport cover: 9.03 × 5.87 in open and 4.31 × 5.87 in closed, passpo
 | Clearance around the passport | 0–15 mm | 2 mm |
 | Card width | 40–120 mm | 85.6 mm |
 | Card height | 30–100 mm | 53.98 mm |
-| Pockets: thumb notch | 0–30 mm | 12 mm |
+| Slots: thumb notch | 0–30 mm | 12 mm |
 | Card slot opening | Straight; Semicircle; Wave; V-notch; Slanted, wider at top; Slanted, wider at bottom | Wave |
 | Slant | 0–20 mm | 8 mm |
 | Snap | 0–15 mm | 12.5 mm |
@@ -41,7 +41,7 @@ Finished passport cover: 9.03 × 5.87 in open and 4.31 × 5.87 in closed, passpo
 
 Stitching iron: French (3.38 mm), Diamond (4 mm), Olive (3.85 mm), Round (3 mm). Default: French, 3.38 mm.
 
-Pockets on each half: none, one card slot, a two-card pocket or a short classic-cover pocket. Snap: 10, 12.5 or 15 mm (Line 16, 20, 24) or none.
+Pockets on each half: none, one card slot, a two-card pocket or a short classic-cover pocket. Snap: 10, 12.5 or 15 mm (Line 16, 20, 24) or none. Trimming allowance along the shared edge is 2–10 mm, 1/8 in by default: glue the layers, then trim the edge and punch the seam. It can be turned off.
 
 ## How the passport cover is built
 

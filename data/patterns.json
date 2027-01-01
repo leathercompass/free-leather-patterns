@@ -293,71 +293,71 @@
         "A4": "https://www.leathercompass.com/en/design/long-wallet-a4.pdf",
         "Letter": "https://www.leathercompass.com/en/design/long-wallet-letter.pdf"
       },
-      "default_result": "Finished long wallet: 7.63 × 3.38 in closed, body cut at 10.37 × 7.63 in, card slots: 12; bills up to 6.3 × 3.03 in lie flat. Pieces: 15, leather: 1.88 sq ft.",
+      "default_result": "Finished long wallet: 7.63 × 3.38 in closed, body cut at 10.37 × 7.63 in, card slots: 12; bills up to 6.3 × 3.03 in lie flat. Pieces: 15, leather: 1.98 sq ft.",
       "pieces": [
         {
           "Piece": "Body with flap",
-          "Size, in": "10.37 × 7.63",
+          "Size, in": "10.49 × 7.88",
           "Leather thickness": "3 oz",
           "Cut": "1"
         },
         {
           "Piece": "Flap lining",
-          "Size, in": "2.13 × 7.63",
+          "Size, in": "2.24 × 7.88",
           "Leather thickness": "2.5 oz",
           "Cut": "1"
         },
         {
           "Piece": "Back wall panel",
-          "Size, in": "3.38 × 7.63",
+          "Size, in": "3.5 × 7.88",
           "Leather thickness": "2.5 oz",
           "Cut": "1"
         },
         {
           "Piece": "Back wall slot 1",
-          "Size, in": "1.86 × 7.63",
+          "Size, in": "1.86 × 7.88",
           "Leather thickness": "2 oz",
           "Cut": "1"
         },
         {
           "Piece": "Back wall slot 2",
-          "Size, in": "1.86 × 7.63",
+          "Size, in": "1.86 × 7.88",
           "Leather thickness": "2 oz",
           "Cut": "1"
         },
         {
           "Piece": "Back wall slot 3",
-          "Size, in": "1.82 × 7.63",
+          "Size, in": "1.95 × 7.88",
           "Leather thickness": "2 oz",
           "Cut": "1"
         },
         {
           "Piece": "Divider, rear side",
-          "Size, in": "3.38 × 7.63",
+          "Size, in": "3.5 × 7.88",
           "Leather thickness": "2.5 oz",
           "Cut": "1"
         },
         {
           "Piece": "Divider, front side",
-          "Size, in": "3.38 × 7.63",
+          "Size, in": "3.5 × 7.88",
           "Leather thickness": "2.5 oz",
           "Cut": "1"
         },
         {
           "Piece": "Divider slot 1",
-          "Size, in": "1.86 × 7.63",
+          "Size, in": "1.86 × 7.88",
           "Leather thickness": "2 oz",
           "Cut": "1"
         },
         {
           "Piece": "Divider slot 2",
-          "Size, in": "1.86 × 7.63",
+          "Size, in": "1.86 × 7.88",
           "Leather thickness": "2 oz",
           "Cut": "1"
         },
         {
           "Piece": "Divider slot 3",
-          "Size, in": "1.82 × 7.63",
+          "Size, in": "1.95 × 7.88",
           "Leather thickness": "2 oz",
           "Cut": "1"
         },
@@ -774,7 +774,7 @@
           "Default": "2.4 mm"
         },
         {
-          "Parameter": "Leather thickness: lining",
+          "Parameter": "Leather thickness: thin",
           "Range": "0.2–1.2 mm",
           "Default": "0.6 mm"
         }
@@ -1181,7 +1181,7 @@
           "Default": "1.4 mm"
         },
         {
-          "Parameter": "Leather thickness: handles",
+          "Parameter": "Leather thickness: handles and strap",
           "Range": "1.4–4 mm",
           "Default": "3 mm"
         },
@@ -1930,11 +1930,11 @@
         "A4": "https://www.leathercompass.com/en/design/zipper-pouch-a4.pdf",
         "Letter": "https://www.leathercompass.com/en/design/zipper-pouch-letter.pdf"
       },
-      "default_result": "Finished pouch: 8.66 × 3.54 in. It takes a flat item up to 7.8 × 2.8 in when it is 0.39 in thick, or up to 7.32 × 2.44 in at 0.98 in thick. Pieces: 5, leather: 0.58 sq ft.",
+      "default_result": "Finished pouch: 8.66 × 3.54 in. It takes a flat item up to 7.8 × 2.8 in when it is 0.39 in thick, or up to 7.32 × 2.44 in at 0.98 in thick. Pieces: 5, leather: 0.61 sq ft.",
       "pieces": [
         {
           "Piece": "Panel",
-          "Size, in": "8.66 × 3.85",
+          "Size, in": "8.91 × 3.98",
           "Leather thickness": "3 oz",
           "Cut": "2"
         },
@@ -2014,29 +2014,29 @@
         "A4": "https://www.leathercompass.com/en/design/passport-cover-a4.pdf",
         "Letter": "https://www.leathercompass.com/en/design/passport-cover-letter.pdf"
       },
-      "default_result": "Finished passport cover: 9.03 × 5.87 in open and 4.31 × 5.87 in closed, passports: 2, card slots: 3. Pieces: 5, leather: 0.81 sq ft.",
+      "default_result": "Finished passport cover: 9.03 × 5.87 in open and 4.31 × 5.87 in closed, passports: 2, card slots: 3. Pieces: 5, leather: 0.86 sq ft.",
       "pieces": [
         {
           "Piece": "Outer panel",
-          "Size, in": "9.03 × 5.87",
+          "Size, in": "9.28 × 6.12",
           "Leather thickness": "3 oz",
           "Cut": "1"
         },
         {
           "Piece": "Left passport pocket",
-          "Size, in": "3.43 × 5.87",
+          "Size, in": "3.55 × 6.12",
           "Leather thickness": "2.5 oz",
           "Cut": "1"
         },
         {
           "Piece": "Left two-slot pocket",
-          "Size, in": "3.01 × 5.87",
+          "Size, in": "3.14 × 6.12",
           "Leather thickness": "2 oz",
           "Cut": "1"
         },
         {
           "Piece": "Right passport pocket",
-          "Size, in": "3.43 × 5.87",
+          "Size, in": "3.55 × 6.12",
           "Leather thickness": "2.5 oz",
           "Cut": "1"
         },
@@ -2079,7 +2079,7 @@
           "Default": "53.98 mm"
         },
         {
-          "Parameter": "Pockets: thumb notch",
+          "Parameter": "Slots: thumb notch",
           "Range": "0–30 mm",
           "Default": "12 mm"
         },
@@ -2139,23 +2139,23 @@
         "A4": "https://www.leathercompass.com/en/design/notebook-cover-a4.pdf",
         "Letter": "https://www.leathercompass.com/en/design/notebook-cover-letter.pdf"
       },
-      "default_result": "Finished cover for a 5.83 × 8.27 × 0.59 in notebook: 13.02 × 9.01 in open, spine 0.69 in, flaps 2.98 in wide. Pieces: 4, leather: 1.2 sq ft.",
+      "default_result": "Finished cover for a 5.83 × 8.27 × 0.59 in notebook: 13.02 × 9.01 in open, spine 0.69 in, flaps 2.98 in wide. Pieces: 4, leather: 1.26 sq ft.",
       "pieces": [
         {
           "Piece": "Outer panel",
-          "Size, in": "13.02 × 9.01",
+          "Size, in": "13.27 × 9.26",
           "Leather thickness": "4 oz",
           "Cut": "1"
         },
         {
           "Piece": "Left flap",
-          "Size, in": "2.98 × 9.01",
+          "Size, in": "3.11 × 9.26",
           "Leather thickness": "3 oz",
           "Cut": "1"
         },
         {
           "Piece": "Right flap",
-          "Size, in": "2.98 × 9.01",
+          "Size, in": "3.11 × 9.26",
           "Leather thickness": "3 oz",
           "Cut": "1"
         },
@@ -2324,29 +2324,29 @@
         "A4": "https://www.leathercompass.com/en/design/key-holder-a4.pdf",
         "Letter": "https://www.leathercompass.com/en/design/key-holder-letter.pdf"
       },
-      "default_result": "Finished key holder: 8.25 × 4.23 in open and 3.34 × 4.23 in closed, hooks: 6, keys up to 2.64 in long. Pieces: 4, leather: 0.43 sq ft.",
+      "default_result": "Finished key holder: 8.25 × 4.23 in open and 3.34 × 4.23 in closed, hooks: 6, keys up to 2.64 in long. Pieces: 4, leather: 0.47 sq ft.",
       "pieces": [
         {
           "Piece": "Outer panel",
-          "Size, in": "8.25 × 4.23",
+          "Size, in": "8.5 × 4.48",
           "Leather thickness": "3 oz",
           "Cut": "1"
         },
         {
           "Piece": "Left lining",
-          "Size, in": "2.76 × 4.23",
+          "Size, in": "2.89 × 4.48",
           "Leather thickness": "2.5 oz",
           "Cut": "1"
         },
         {
           "Piece": "Center lining, key bar",
-          "Size, in": "2.76 × 4.23",
+          "Size, in": "2.76 × 4.48",
           "Leather thickness": "2.5 oz",
           "Cut": "1"
         },
         {
           "Piece": "Flap lining",
-          "Size, in": "0.9 × 4.23",
+          "Size, in": "1.03 × 4.48",
           "Leather thickness": "2.5 oz",
           "Cut": "1"
         }
@@ -2433,17 +2433,17 @@
         "A4": "https://www.leathercompass.com/en/design/glasses-case-a4.pdf",
         "Letter": "https://www.leathercompass.com/en/design/glasses-case-letter.pdf"
       },
-      "default_result": "Glasses case for 5.51 × 1.77 × 1.38 in glasses: 7.5 × 3.5 in empty, about 6.22 × 2.2 × 1.59 in with the glasses inside. Pieces: 2, leather: 0.38 sq ft.",
+      "default_result": "Glasses case for 5.51 × 1.77 × 1.38 in glasses: 7.5 × 3.5 in empty, about 6.22 × 2.2 × 1.59 in with the glasses inside. Pieces: 2, leather: 0.4 sq ft.",
       "pieces": [
         {
           "Piece": "Front panel",
-          "Size, in": "7.5 × 2.43",
+          "Size, in": "7.75 × 2.55",
           "Leather thickness": "4.5 oz",
           "Cut": "1"
         },
         {
           "Piece": "Back panel with flap",
-          "Size, in": "7.5 × 5.81",
+          "Size, in": "7.75 × 5.93",
           "Leather thickness": "4.5 oz",
           "Cut": "1"
         }
@@ -2510,17 +2510,17 @@
         "A4": "https://www.leathercompass.com/en/design/luggage-tag-a4.pdf",
         "Letter": "https://www.leathercompass.com/en/design/luggage-tag-letter.pdf"
       },
-      "default_result": "Finished tag: 2.66 × 4.53 in. It holds a card up to 3.5 × 2.17 in, and the strap fits handles from 3.98 in to 5.55 in around. Pieces: 4, leather: 0.21 sq ft.",
+      "default_result": "Finished tag: 2.66 × 4.53 in. It holds a card up to 3.5 × 2.17 in, and the strap fits handles from 3.98 in to 5.55 in around. Pieces: 4, leather: 0.23 sq ft.",
       "pieces": [
         {
           "Piece": "Front",
-          "Size, in": "2.66 × 4.53",
+          "Size, in": "2.91 × 4.66",
           "Leather thickness": "4 oz",
           "Cut": "1"
         },
         {
           "Piece": "Back",
-          "Size, in": "2.66 × 4.53",
+          "Size, in": "2.91 × 4.66",
           "Leather thickness": "4 oz",
           "Cut": "1"
         },

@@ -61,7 +61,7 @@ Bolso terminado, ancho × alto × fondo: 400 × 290 × 70 mm; capacidad de 8,1 l
 | Paso del cincel | 2–7 mm | 4 mm |
 | Desde el borde | 2–6 mm | 3 mm |
 | Grosor del cuero: cuerpo | 0,8–2 mm | 1,4 mm |
-| Grosor del cuero: asas | 1,4–4 mm | 3 mm |
+| Grosor del cuero: asas y correa | 1,4–4 mm | 3 mm |
 | Grosor del cuero: fino | 0,4–1,4 mm | 0,8 mm |
 
 Cincel de costura: francés (3,38 mm), rombo (4 mm), oliva (3,85 mm), redondo (3 mm). Por defecto: rombo, 4 mm.

@@ -30,7 +30,7 @@ Riñonera terminada, ancho × alto × fondo: 360 × 180 × 50 mm; capacidad de 1
 | Fondo | 30–80 mm | 50 mm |
 | Ancho de la base | 100–300 mm | 200 mm |
 | Ancho de la cremallera | 20–50 mm | 31,8 mm |
-| Abertura del bolsillo | 90–340 mm | 200 mm |
+| Boca del bolsillo | 90–340 mm | 200 mm |
 | Alto del bolsillo | 50–200 mm | 115 mm |
 | Ancho de esa cremallera | 20–50 mm | 31,8 mm |
 | Correa: contorno máximo | 700–1600 mm | 1100 mm |

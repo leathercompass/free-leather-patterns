@@ -6,11 +6,11 @@
 
 ![Free leather pencil case and zipper pouch pattern (PDF)](https://www.leathercompass.com/en/design/zipper-pouch.png)
 
-Finished pouch: 8.66 × 3.54 in. It takes a flat item up to 7.8 × 2.8 in when it is 0.39 in thick, or up to 7.32 × 2.44 in at 0.98 in thick. Pieces: 5, leather: 0.58 sq ft.
+Finished pouch: 8.66 × 3.54 in. It takes a flat item up to 7.8 × 2.8 in when it is 0.39 in thick, or up to 7.32 × 2.44 in at 0.98 in thick. Pieces: 5, leather: 0.61 sq ft.
 
 | Piece | Size, in | Leather thickness | Cut |
 | --- | --- | --- | --- |
-| Panel | 8.66 × 3.85 | 3 oz | 2 |
+| Panel | 8.91 × 3.98 | 3 oz | 2 |
 | D-ring tab | 1.08 × 1.42 | 2 oz | 1 |
 | Wrist strap | 1.08 × 13.46 | 2 oz | 1 |
 | Zipper pull | 0.39 × 3.03 | 3 oz | 1 |
@@ -33,7 +33,7 @@ Finished pouch: 8.66 × 3.54 in. It takes a flat item up to 7.8 × 2.8 in when i
 
 Stitching iron: French (3.38 mm), Diamond (4 mm), Olive (3.85 mm), Round (3 mm). Default: Diamond, 4 mm.
 
-Ready-made sizes: pencil case 8⅝ × 3½ in, cosmetic pouch 7¾ × 5½ in, clutch 10¾ × 7 in. Zipper: #3, #4.5, #5, #8, #10, with the width you measure with a ruler; the gap and the length to buy are worked out for you. Clip-on wrist strap: on by default; lining: optional.
+Ready-made sizes: pencil case 8⅝ × 3½ in, cosmetic pouch 7¾ × 5½ in, clutch 10¾ × 7 in. Zipper: #3, #4.5, #5, #8, #10, with the width you measure with a ruler; the gap and the length to buy are worked out for you. Clip-on wrist strap: on by default; lining: optional. Trimming allowance along the shared edge is 2–10 mm, 1/8 in by default: glue the layers, then trim the edge and punch the seam. It can be turned off.
 
 ## How the flat zipper pouch is built
 

@@ -6,11 +6,11 @@
 
 ![Patrón gratis (PDF) de estuche de cuero con cremallera](https://www.leathercompass.com/es/design/zipper-pouch.png)
 
-Estuche terminado: 220 × 90 mm. Cabe un objeto plano de hasta 199 × 71 mm con 10 mm de grosor, o de hasta 186 × 62 mm con 25 mm. Piezas: 5, cuero: 5,38 dm².
+Estuche terminado: 220 × 90 mm. Cabe un objeto plano de hasta 199 × 71 mm con 10 mm de grosor, o de hasta 186 × 62 mm con 25 mm. Piezas: 5, cuero: 5,71 dm².
 
 | Pieza | Tamaño, mm | Grosor del cuero | Cortar |
 | --- | --- | --- | --- |
-| Panel | 220 × 98 | 1,2 mm | 2 |
+| Panel | 228 × 102 | 1,2 mm | 2 |
 | Trabilla | 27 × 36 | 0,8 mm | 1 |
 | Correa | 27 × 346 | 0,8 mm | 1 |
 | Tirador | 10 × 77 | 1,2 mm | 1 |
@@ -33,7 +33,7 @@ Estuche terminado: 220 × 90 mm. Cabe un objeto plano de hasta 199 × 71 mm con 
 
 Cincel de costura: francés (3,38 mm), rombo (4 mm), oliva (3,85 mm), redondo (3 mm). Por defecto: rombo, 4 mm.
 
-Medidas listas: estuche para lápices de 220 × 90 mm, neceser plano de 200 × 140 mm y clutch de 270 × 180 mm. Cremallera: n.º 3, 4,5, 5, 8, 10, con el ancho que midas con una regla; el hueco y el largo los calcula el generador. Correa de mano: incluida por defecto; forro: opcional.
+Medidas listas: estuche para lápices de 220 × 90 mm, neceser plano de 200 × 140 mm y clutch de 270 × 180 mm. Cremallera: n.º 3, 4,5, 5, 8, 10, con el ancho que midas con una regla; el hueco y el largo los calcula el generador. Correa de mano: incluida por defecto; forro: opcional. El margen de recorte a lo largo del borde común es de 2–10 mm, 4 mm por defecto: se pegan las capas y después se recorta el borde y se perfora la costura. Se puede desactivar.
 
 ## Cómo está hecho el estuche plano con cremallera
 

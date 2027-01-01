@@ -6,12 +6,12 @@
 
 ![Free leather glasses case pattern (PDF)](https://www.leathercompass.com/en/design/glasses-case.png)
 
-Glasses case for 5.51 × 1.77 × 1.38 in glasses: 7.5 × 3.5 in empty, about 6.22 × 2.2 × 1.59 in with the glasses inside. Pieces: 2, leather: 0.38 sq ft.
+Glasses case for 5.51 × 1.77 × 1.38 in glasses: 7.5 × 3.5 in empty, about 6.22 × 2.2 × 1.59 in with the glasses inside. Pieces: 2, leather: 0.4 sq ft.
 
 | Piece | Size, in | Leather thickness | Cut |
 | --- | --- | --- | --- |
-| Front panel | 7.5 × 2.43 | 4.5 oz | 1 |
-| Back panel with flap | 7.5 × 5.81 | 4.5 oz | 1 |
+| Front panel | 7.75 × 2.55 | 4.5 oz | 1 |
+| Back panel with flap | 7.75 × 5.93 | 4.5 oz | 1 |
 
 ![Free leather glasses case pattern (PDF): PDF](https://www.leathercompass.com/en/design/glasses-case-pattern.png)
 
@@ -32,7 +32,7 @@ Glasses case for 5.51 × 1.77 × 1.38 in glasses: 7.5 × 3.5 in empty, about 6.2
 
 Stitching iron: French (3.38 mm), Diamond (4 mm), Olive (3.85 mm), Round (3 mm). Default: French, 3.38 mm.
 
-Case: a flap with a 10, 12.5 or 15 mm snap (Line 16, 20, 24; default) or 10, 12 or 15 mm magnets, or an open sleeve with a thumb notch. Shape: two curved panels (default) or a one-piece body with a straight, stiff back (flap case only).
+Case: a flap with a 10, 12.5 or 15 mm snap (Line 16, 20, 24; default) or 10, 12 or 15 mm magnets, or an open sleeve with a thumb notch. Shape: two curved panels (default) or a one-piece body with a straight, stiff back (flap case only). Trimming allowance along the shared edge is 2–10 mm, 1/8 in by default: glue the layers, then trim the edge and punch the seam. It can be turned off.
 
 ## How the glasses case is built
 

@@ -6,13 +6,13 @@
 
 ![Free leather journal and notebook cover pattern (PDF)](https://www.leathercompass.com/en/design/notebook-cover.png)
 
-Finished cover for a 5.83 × 8.27 × 0.59 in notebook: 13.02 × 9.01 in open, spine 0.69 in, flaps 2.98 in wide. Pieces: 4, leather: 1.2 sq ft.
+Finished cover for a 5.83 × 8.27 × 0.59 in notebook: 13.02 × 9.01 in open, spine 0.69 in, flaps 2.98 in wide. Pieces: 4, leather: 1.26 sq ft.
 
 | Piece | Size, in | Leather thickness | Cut |
 | --- | --- | --- | --- |
-| Outer panel | 13.02 × 9.01 | 4 oz | 1 |
-| Left flap | 2.98 × 9.01 | 3 oz | 1 |
-| Right flap | 2.98 × 9.01 | 3 oz | 1 |
+| Outer panel | 13.27 × 9.26 | 4 oz | 1 |
+| Left flap | 3.11 × 9.26 | 3 oz | 1 |
+| Right flap | 3.11 × 9.26 | 3 oz | 1 |
 | Pen loop | 2.1 × 0.8 | 3 oz | 1 |
 
 ![Free leather journal and notebook cover pattern (PDF): PDF](https://www.leathercompass.com/en/design/notebook-cover-pattern.png)
@@ -41,7 +41,7 @@ Finished cover for a 5.83 × 8.27 × 0.59 in notebook: 13.02 × 9.01 in open, sp
 
 Stitching iron: French (3.38 mm), Diamond (4 mm), Olive (3.85 mm), Round (3 mm). Default: French, 3.38 mm.
 
-Preset sizes: A5, A6, B6 (JIS), Leuchtturm1917 A5, Moleskine Pocket, Large and XL, Field Notes. Stitching runs all the way around or along the flaps only. The pen loop is on by default and can be turned off; a strap with a 10, 12.5 or 15 mm snap (Line 16, 20, 24) is optional.
+Preset sizes: A5, A6, B6 (JIS), Leuchtturm1917 A5, Moleskine Pocket, Large and XL, Field Notes. Stitching runs all the way around or along the flaps only. The pen loop is on by default and can be turned off; a strap with a 10, 12.5 or 15 mm snap (Line 16, 20, 24) is optional. Trimming allowance along the shared edge is 2–10 mm, 1/8 in by default: glue the layers, then trim the edge and punch the seam. It can be turned off.
 
 ## How the notebook cover is built
 

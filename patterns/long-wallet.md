@@ -6,21 +6,21 @@
 
 ![Free leather long wallet pattern (PDF)](https://www.leathercompass.com/en/design/long-wallet.png)
 
-Finished long wallet: 7.63 × 3.38 in closed, body cut at 10.37 × 7.63 in, card slots: 12; bills up to 6.3 × 3.03 in lie flat. Pieces: 15, leather: 1.88 sq ft.
+Finished long wallet: 7.63 × 3.38 in closed, body cut at 10.37 × 7.63 in, card slots: 12; bills up to 6.3 × 3.03 in lie flat. Pieces: 15, leather: 1.98 sq ft.
 
 | Piece | Size, in | Leather thickness | Cut |
 | --- | --- | --- | --- |
-| Body with flap | 10.37 × 7.63 | 3 oz | 1 |
-| Flap lining | 2.13 × 7.63 | 2.5 oz | 1 |
-| Back wall panel | 3.38 × 7.63 | 2.5 oz | 1 |
-| Back wall slot 1 | 1.86 × 7.63 | 2 oz | 1 |
-| Back wall slot 2 | 1.86 × 7.63 | 2 oz | 1 |
-| Back wall slot 3 | 1.82 × 7.63 | 2 oz | 1 |
-| Divider, rear side | 3.38 × 7.63 | 2.5 oz | 1 |
-| Divider, front side | 3.38 × 7.63 | 2.5 oz | 1 |
-| Divider slot 1 | 1.86 × 7.63 | 2 oz | 1 |
-| Divider slot 2 | 1.86 × 7.63 | 2 oz | 1 |
-| Divider slot 3 | 1.82 × 7.63 | 2 oz | 1 |
+| Body with flap | 10.49 × 7.88 | 3 oz | 1 |
+| Flap lining | 2.24 × 7.88 | 2.5 oz | 1 |
+| Back wall panel | 3.5 × 7.88 | 2.5 oz | 1 |
+| Back wall slot 1 | 1.86 × 7.88 | 2 oz | 1 |
+| Back wall slot 2 | 1.86 × 7.88 | 2 oz | 1 |
+| Back wall slot 3 | 1.95 × 7.88 | 2 oz | 1 |
+| Divider, rear side | 3.5 × 7.88 | 2.5 oz | 1 |
+| Divider, front side | 3.5 × 7.88 | 2.5 oz | 1 |
+| Divider slot 1 | 1.86 × 7.88 | 2 oz | 1 |
+| Divider slot 2 | 1.86 × 7.88 | 2 oz | 1 |
+| Divider slot 3 | 1.95 × 7.88 | 2 oz | 1 |
 | Gusset 1 | 2.76 × 3.43 | 2 oz | 1 |
 | Gusset 2 | 2.76 × 3.43 | 2 oz | 1 |
 | Gusset 3 | 2.76 × 3.43 | 2 oz | 1 |
@@ -55,7 +55,7 @@ Finished long wallet: 7.63 × 3.38 in closed, body cut at 10.37 × 7.63 in, card
 
 Stitching iron: French (3.38 mm), Diamond (4 mm), Olive (3.85 mm), Round (3 mm). Default: French, 3.38 mm.
 
-Each row holds two cards. Inside there are two compartments with a divider, or one large one. The flap is pointed, rounded, straight or cut with angled corners, with a 10, 12.5 or 15 mm snap. The zippered pocket in the divider is optional and takes a #3, #4.5 or #5 zipper.
+Each row holds two cards. Inside there are two compartments with a divider, or one large one. The flap is pointed, rounded, straight or cut with angled corners, with a 10, 12.5 or 15 mm snap. The zippered pocket in the divider is optional and takes a #3, #4.5 or #5 zipper. Trimming allowance along the shared edge is 2–10 mm, 1/8 in by default: glue the layers, then trim the edge and punch the seam. It can be turned off.
 
 ## How the long wallet is built
 

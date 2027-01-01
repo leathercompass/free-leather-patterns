@@ -6,13 +6,13 @@
 
 ![Patrón gratis (PDF) de funda de cuero para libreta o cuaderno](https://www.leathercompass.com/es/design/notebook-cover.png)
 
-Funda terminada para una libreta de 148 × 210 × 15 mm: 331 × 229 mm abierta, lomo de 18 mm, solapas de 76 mm. Piezas: 4, cuero: 11,14 dm².
+Funda terminada para una libreta de 148 × 210 × 15 mm: 331 × 229 mm abierta, lomo de 18 mm, solapas de 76 mm. Piezas: 4, cuero: 11,89 dm².
 
 | Pieza | Tamaño, mm | Grosor del cuero | Cortar |
 | --- | --- | --- | --- |
-| Pieza exterior | 331 × 229 | 1,6 mm | 1 |
-| Solapa izquierda | 76 × 229 | 1,2 mm | 1 |
-| Solapa derecha | 76 × 229 | 1,2 mm | 1 |
+| Pieza exterior | 339 × 237 | 1,6 mm | 1 |
+| Solapa izquierda | 80 × 237 | 1,2 mm | 1 |
+| Solapa derecha | 80 × 237 | 1,2 mm | 1 |
 | Portabolígrafos | 53 × 20 | 1,2 mm | 1 |
 
 ![Patrón gratis (PDF) de funda de cuero para libreta o cuaderno: PDF](https://www.leathercompass.com/es/design/notebook-cover-pattern.png)
@@ -41,7 +41,7 @@ Funda terminada para una libreta de 148 × 210 × 15 mm: 331 × 229 mm abierta, 
 
 Cincel de costura: francés (3,38 mm), rombo (4 mm), oliva (3,85 mm), redondo (3 mm). Por defecto: francés, 3,38 mm.
 
-Medidas listas: A5, A6, B6 (JIS), Leuchtturm1917 A5, Moleskine Pocket, Large y XL, Field Notes. La costura va por todo el borde o solo en las solapas. El portabolígrafos viene activado y se puede quitar; el cierre con broche de 10, 12,5 o 15 mm es opcional.
+Medidas listas: A5, A6, B6 (JIS), Leuchtturm1917 A5, Moleskine Pocket, Large y XL, Field Notes. La costura va por todo el borde o solo en las solapas. El portabolígrafos viene activado y se puede quitar; el cierre con broche de 10, 12,5 o 15 mm es opcional. El margen de recorte a lo largo del borde común es de 2–10 mm, 4 mm por defecto: se pegan las capas y después se recorta el borde y se perfora la costura. Se puede desactivar.
 
 ## Cómo está hecha la funda para libreta
 

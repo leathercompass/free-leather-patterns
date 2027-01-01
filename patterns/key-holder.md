@@ -6,14 +6,14 @@
 
 ![Free leather key holder pattern (PDF)](https://www.leathercompass.com/en/design/key-holder.png)
 
-Finished key holder: 8.25 × 4.23 in open and 3.34 × 4.23 in closed, hooks: 6, keys up to 2.64 in long. Pieces: 4, leather: 0.43 sq ft.
+Finished key holder: 8.25 × 4.23 in open and 3.34 × 4.23 in closed, hooks: 6, keys up to 2.64 in long. Pieces: 4, leather: 0.47 sq ft.
 
 | Piece | Size, in | Leather thickness | Cut |
 | --- | --- | --- | --- |
-| Outer panel | 8.25 × 4.23 | 3 oz | 1 |
-| Left lining | 2.76 × 4.23 | 2.5 oz | 1 |
-| Center lining, key bar | 2.76 × 4.23 | 2.5 oz | 1 |
-| Flap lining | 0.9 × 4.23 | 2.5 oz | 1 |
+| Outer panel | 8.5 × 4.48 | 3 oz | 1 |
+| Left lining | 2.89 × 4.48 | 2.5 oz | 1 |
+| Center lining, key bar | 2.76 × 4.48 | 2.5 oz | 1 |
+| Flap lining | 1.03 × 4.48 | 2.5 oz | 1 |
 
 ![Free leather key holder pattern (PDF): PDF](https://www.leathercompass.com/en/design/key-holder-pattern.png)
 
@@ -38,7 +38,7 @@ Finished key holder: 8.25 × 4.23 in open and 3.34 × 4.23 in closed, hooks: 6, 
 
 Stitching iron: French (3.38 mm), Diamond (4 mm), Olive (3.85 mm), Round (3 mm). Default: French, 3.38 mm.
 
-Snap: 10, 12.5 or 15 mm (Line 16, 20, 24); the default is 12.5 mm. Key bar: 6 hooks (47 × 19 mm), 4 hooks (34 × 19 mm) or your own.
+Snap: 10, 12.5 or 15 mm (Line 16, 20, 24); the default is 12.5 mm. Key bar: 6 hooks (47 × 19 mm), 4 hooks (34 × 19 mm) or your own. Trimming allowance along the shared edge is 2–10 mm, 1/8 in by default: glue the layers, then trim the edge and punch the seam. It can be turned off.
 
 ## How the key holder is built
 

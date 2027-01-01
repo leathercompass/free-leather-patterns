@@ -6,12 +6,12 @@
 
 ![Patrón gratis (PDF) de etiqueta de equipaje de cuero](https://www.leathercompass.com/es/design/luggage-tag.png)
 
-Etiqueta terminada: 67 × 115 mm. Admite una tarjeta de hasta 89 × 55 mm y la correa abarca asas de 100 mm a 140 mm de contorno. Piezas: 4, cuero: 1,94 dm².
+Etiqueta terminada: 67 × 115 mm. Admite una tarjeta de hasta 89 × 55 mm y la correa abarca asas de 100 mm a 140 mm de contorno. Piezas: 4, cuero: 2,14 dm².
 
 | Pieza | Tamaño, mm | Grosor del cuero | Cortar |
 | --- | --- | --- | --- |
-| Frente | 67 × 115 | 1,6 mm | 1 |
-| Trasera | 67 × 115 | 1,6 mm | 1 |
+| Frente | 75 × 119 | 1,6 mm | 1 |
+| Trasera | 75 × 119 | 1,6 mm | 1 |
 | Correa | 16 × 259 | 2 mm | 1 |
 | Trabilla | 8 × 52 | 1,6 mm | 1 |
 
@@ -33,7 +33,7 @@ Etiqueta terminada: 67 × 115 mm. Admite una tarjeta de hasta 89 × 55 mm y la c
 
 Cincel de costura: francés (3,38 mm), rombo (4 mm), oliva (3,85 mm), redondo (3 mm). Por defecto: francés, 3,38 mm.
 
-Tarjeta: de EE. UU. y europea a la vez (por defecto), una de las dos o medida propia. Arriba: biselada, arco, con hombros o rectángulo. Dirección: en ventana o bajo lengüeta. Correa: con hebilla de 13, 16 o 19 mm o lazo sin herrajes. Bolsillo para AirTag: opcional.
+Tarjeta: de EE. UU. y europea a la vez (por defecto), una de las dos o medida propia. Arriba: biselada, arco, con hombros o rectángulo. Dirección: en ventana o bajo lengüeta. Correa: con hebilla de 13, 16 o 19 mm o lazo sin herrajes. Bolsillo para AirTag: opcional. El margen de recorte a lo largo del borde común es de 2–10 mm, 4 mm por defecto: se pegan las capas y después se recorta el borde y se perfora la costura. Se puede desactivar.
 
 ## Cómo está hecha la etiqueta de equipaje
 

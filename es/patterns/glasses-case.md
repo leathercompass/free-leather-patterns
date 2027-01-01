@@ -6,12 +6,12 @@
 
 ![Patrón gratis (PDF) de funda para gafas de cuero](https://www.leathercompass.com/es/design/glasses-case.png)
 
-Funda para gafas de 140 × 45 × 35 mm: vacía, 190 × 89 mm; con las gafas dentro, unos 158 × 56 × 40 mm. Piezas: 2, cuero: 3,56 dm².
+Funda para gafas de 140 × 45 × 35 mm: vacía, 190 × 89 mm; con las gafas dentro, unos 158 × 56 × 40 mm. Piezas: 2, cuero: 3,8 dm².
 
 | Pieza | Tamaño, mm | Grosor del cuero | Cortar |
 | --- | --- | --- | --- |
-| Panel delantero | 190 × 62 | 1,8 mm | 1 |
-| Panel trasero con solapa | 190 × 148 | 1,8 mm | 1 |
+| Panel delantero | 198 × 66 | 1,8 mm | 1 |
+| Panel trasero con solapa | 198 × 152 | 1,8 mm | 1 |
 
 ![Patrón gratis (PDF) de funda para gafas de cuero: PDF](https://www.leathercompass.com/es/design/glasses-case-pattern.png)
 
@@ -32,7 +32,7 @@ Funda para gafas de 140 × 45 × 35 mm: vacía, 190 × 89 mm; con las gafas dent
 
 Cincel de costura: francés (3,38 mm), rombo (4 mm), oliva (3,85 mm), redondo (3 mm). Por defecto: francés, 3,38 mm.
 
-Funda: con solapa y broche de 10, 12,5 o 15 mm (por defecto), con imanes de 10, 12 o 15 mm o abierta, con hueco para el dedo. Forma: dos paneles curvos (por defecto) o cuerpo de una pieza con la trasera recta y rígida (solo con solapa).
+Funda: con solapa y broche de 10, 12,5 o 15 mm (por defecto), con imanes de 10, 12 o 15 mm o abierta, con hueco para el dedo. Forma: dos paneles curvos (por defecto) o cuerpo de una pieza con la trasera recta y rígida (solo con solapa). El margen de recorte a lo largo del borde común es de 2–10 mm, 4 mm por defecto: se pegan las capas y después se recorta el borde y se perfora la costura. Se puede desactivar.
 
 ## Cómo está hecha la funda para gafas
 

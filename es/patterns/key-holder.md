@@ -6,14 +6,14 @@
 
 ![Patrón gratis (PDF) de llavero de cuero](https://www.leathercompass.com/es/design/key-holder.png)
 
-Portallaves terminado: 210 × 107 mm abierto y 85 × 107 mm cerrado, ganchos: 6, llaves de hasta 67 mm de largo. Piezas: 4, cuero: 4 dm².
+Portallaves terminado: 210 × 107 mm abierto y 85 × 107 mm cerrado, ganchos: 6, llaves de hasta 67 mm de largo. Piezas: 4, cuero: 4,46 dm².
 
 | Pieza | Tamaño, mm | Grosor del cuero | Cortar |
 | --- | --- | --- | --- |
-| Pieza exterior | 210 × 107 | 1,2 mm | 1 |
-| Interior izquierda | 70 × 107 | 1 mm | 1 |
-| Interior con la barra | 70 × 107 | 1 mm | 1 |
-| Interior de la solapa | 23 × 107 | 1 mm | 1 |
+| Pieza exterior | 218 × 115 | 1,2 mm | 1 |
+| Interior izquierda | 74 × 115 | 1 mm | 1 |
+| Interior con la barra | 70 × 115 | 1 mm | 1 |
+| Interior de la solapa | 27 × 115 | 1 mm | 1 |
 
 ![Patrón gratis (PDF) de llavero de cuero: PDF](https://www.leathercompass.com/es/design/key-holder-pattern.png)
 
@@ -38,7 +38,7 @@ Portallaves terminado: 210 × 107 mm abierto y 85 × 107 mm cerrado, ganchos: 6,
 
 Cincel de costura: francés (3,38 mm), rombo (4 mm), oliva (3,85 mm), redondo (3 mm). Por defecto: francés, 3,38 mm.
 
-Broche de 10, 12,5 o 15 mm; por defecto, 12,5 mm. Barra de 6 ganchos (47 × 19 mm), de 4 (34 × 19 mm) o la tuya.
+Broche de 10, 12,5 o 15 mm; por defecto, 12,5 mm. Barra de 6 ganchos (47 × 19 mm), de 4 (34 × 19 mm) o la tuya. El margen de recorte a lo largo del borde común es de 2–10 mm, 4 mm por defecto: se pegan las capas y después se recorta el borde y se perfora la costura. Se puede desactivar.
 
 ## Cómo está hecho el portallaves
 

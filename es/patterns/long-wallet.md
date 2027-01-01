@@ -6,21 +6,21 @@
 
 ![Patrón gratis (PDF) de billetera larga de cuero](https://www.leathercompass.com/es/design/long-wallet.png)
 
-Billetera larga terminada: 194 × 86 mm cerrada, cuerpo de 263 × 194 mm extendido, ranuras para tarjetas: 12; los billetes de hasta 160 × 77 mm van sin doblar. Piezas: 15, cuero: 17,49 dm².
+Billetera larga terminada: 194 × 86 mm cerrada, cuerpo de 263 × 194 mm extendido, ranuras para tarjetas: 12; los billetes de hasta 160 × 77 mm van sin doblar. Piezas: 15, cuero: 18,58 dm².
 
 | Pieza | Tamaño, mm | Grosor del cuero | Cortar |
 | --- | --- | --- | --- |
-| Cuerpo con solapa | 263 × 194 | 1,2 mm | 1 |
-| Forro de la solapa | 54 × 194 | 1 mm | 1 |
-| Panel del fondo | 86 × 194 | 1 mm | 1 |
-| Ranura 1, fondo | 47 × 194 | 0,8 mm | 1 |
-| Ranura 2, fondo | 47 × 194 | 0,8 mm | 1 |
-| Ranura 3, fondo | 46 × 194 | 0,8 mm | 1 |
-| Separador, cara trasera | 86 × 194 | 1 mm | 1 |
-| Separador, cara delantera | 86 × 194 | 1 mm | 1 |
-| Ranura 1, separador | 47 × 194 | 0,8 mm | 1 |
-| Ranura 2, separador | 47 × 194 | 0,8 mm | 1 |
-| Ranura 3, separador | 46 × 194 | 0,8 mm | 1 |
+| Cuerpo con solapa | 267 × 202 | 1,2 mm | 1 |
+| Forro de la solapa | 58 × 202 | 1 mm | 1 |
+| Panel del fondo | 90 × 202 | 1 mm | 1 |
+| Ranura 1, fondo | 47 × 202 | 0,8 mm | 1 |
+| Ranura 2, fondo | 47 × 202 | 0,8 mm | 1 |
+| Ranura 3, fondo | 50 × 202 | 0,8 mm | 1 |
+| Separador, cara trasera | 90 × 202 | 1 mm | 1 |
+| Separador, cara delantera | 90 × 202 | 1 mm | 1 |
+| Ranura 1, separador | 47 × 202 | 0,8 mm | 1 |
+| Ranura 2, separador | 47 × 202 | 0,8 mm | 1 |
+| Ranura 3, separador | 50 × 202 | 0,8 mm | 1 |
 | Fuelle 1 | 70 × 87 | 0,8 mm | 1 |
 | Fuelle 2 | 70 × 87 | 0,8 mm | 1 |
 | Fuelle 3 | 70 × 87 | 0,8 mm | 1 |
@@ -41,7 +41,7 @@ Billetera larga terminada: 194 × 86 mm cerrada, cuerpo de 263 × 194 mm extendi
 | Ranuras: hueco | 0–30 mm | 12 mm |
 | Boca de la ranura | Recta; Semicírculo; Onda; En V; Inclinada al centro; Inclinada a los extremos; Inclinada en zigzag | Recta |
 | Inclinación | 0–20 mm | 8 mm |
-| Hasta el borde | 0–25 mm | 2 mm |
+| Holgura arriba | 0–25 mm | 2 mm |
 | Holgura lateral | 6–10 mm | 6 mm |
 | Paso del cincel | 2,7–5 mm | 3,38 mm |
 | Desde el borde | 2–6 mm | 4 mm |
@@ -55,7 +55,7 @@ Billetera larga terminada: 194 × 86 mm cerrada, cuerpo de 263 × 194 mm extendi
 
 Cincel de costura: francés (3,38 mm), rombo (4 mm), oliva (3,85 mm), redondo (3 mm). Por defecto: francés, 3,38 mm.
 
-En cada fila caben dos tarjetas. Dentro hay dos compartimentos con separador o uno grande. La solapa es en punta, curva, recta o con esquinas cortadas, con broche de 10, 12,5 o 15 mm. El bolsillo con cremallera del separador es opcional y lleva cremallera n.º 3, 4,5 o 5.
+En cada fila caben dos tarjetas. Dentro hay dos compartimentos con separador o uno grande. La solapa es en punta, curva, recta o con esquinas cortadas, con broche de 10, 12,5 o 15 mm. El bolsillo con cremallera del separador es opcional y lleva cremallera n.º 3, 4,5 o 5. El margen de recorte a lo largo del borde común es de 2–10 mm, 4 mm por defecto: se pegan las capas y después se recorta el borde y se perfora la costura. Se puede desactivar.
 
 ## Cómo está hecha la billetera larga
 
