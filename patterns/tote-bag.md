@@ -6,13 +6,13 @@
 
 ![Free leather tote bag pattern (PDF)](https://www.leathercompass.com/en/design/tote-bag.png)
 
-Finished tote, width × height × depth: 12 × 10 × 3 in; capacity 5.9 L. Pieces: 5, leather: 3.1 sq ft.
+Finished tote, width × height × depth: 12 × 10 × 3 in; capacity 5.9 L. Pieces: 5, leather: 2.88 sq ft.
 
 | Piece | Size, in | Leather thickness | Cut |
 | --- | --- | --- | --- |
 | Bottom | 15.5 × 8.51 | 4.5 oz | 1 |
-| Panel | 15.5 × 8.97 | 4.5 oz | 2 |
-| Handle | 0.8 × 27.3 | 5 oz | 2 |
+| Panel | 15.5 × 8.09 | 4.5 oz | 2 |
+| Handle | 0.75 × 26.68 | 5 oz | 2 |
 
 ![Free leather tote bag pattern (PDF): PDF](https://www.leathercompass.com/en/design/tote-bag-pattern.png)
 
@@ -23,10 +23,10 @@ Finished tote, width × height × depth: 12 × 10 × 3 in; capacity 5.9 L. Piece
 | Width | 150–600 mm | 304.8 mm |
 | Height | 150–550 mm | 254 mm |
 | Depth | 40–250 mm | 76.2 mm |
-| Top hem | 20–50 mm | 31.75 mm |
+| Top hem | 8–20 mm | 9.53 mm |
 | Bottom height on the panels | 25–250 mm | 69.85 mm |
 | Handle length | 250–1,400 mm | 609.6 mm |
-| Handle width | 12–50 mm | 20.32 mm |
+| Handle width | 12–50 mm | 19.05 mm |
 | Side to handle | 16–290 mm | 76.2 mm |
 | Turned seam allowance | 4–12 mm | 6.35 mm |
 | Iron spacing | 2–7 mm | 4 mm |
@@ -36,14 +36,14 @@ Finished tote, width × height × depth: 12 × 10 × 3 in; capacity 5.9 L. Piece
 
 Stitching iron: French (3.38 mm), Diamond (4 mm), Olive (3.85 mm), Round (3 mm). Default: Diamond, 4 mm.
 
-Bottom: one piece with the body or a separate panel (can be a different leather). Handles: stitched or riveted. Optional patch pocket, inside or outside, and a recessed top zipper.
+Bottom: one piece with the body or a separate panel (can be a different leather). Handles: stitched or riveted. Optional patch pocket, inside or outside.
 
 ## How the tote bag is built
 
 The body is one strip of leather as wide as the bag plus its sides: front, bottom and back run in one piece. The bag is sewn with turned seams, right sides together, then turned right side out so the seams end up inside. The bottom is boxed: each side edge of the strip has a cut-out halfway along, and stitching its edges together makes the bottom corner.
 
-The top always has a hem: the strip runs past the top edge by the hem width, folds inward and is stitched all the way round near its cut edge, so there is no raw edge at the opening.
+The top always has a hem: the strip runs past the top edge by the hem width, folds inward and is stitched along the whole top near its cut edge, so there is no raw edge at the opening.
 
-By default the bottom is a separate strip with the same cut-outs: the front and back panels are glued under it and lap-stitched, and it can be cut from a different leather. A one-piece body with the bottom is the other option. Handles are stitched on with a U whose bottom row is the hem row, or riveted with two rivets per end, since a handle on a single rivet swivels. If the hem or the handle is too narrow for the rivets, the pattern maker widens them and tells you.
+By default the bottom is a separate strip with the same cut-outs: the front and back panels are glued under it and lap-stitched, and it can be cut from a different leather. A one-piece body with the bottom is the other option. Handles are attached below the hem: stitched with a box and an X inside it, or riveted with two rivets per end, since a handle on a single rivet swivels. If the handle is too narrow for its stitching or rivets, the pattern maker widens it and tells you.
 
-A patch pocket is stitched to one panel on three sides, inside or outside. The top zipper goes between two strips of body leather. The strips tuck under the cut edge of the hem and the hem row stitches through them, so the zipper sits below the top edge and the panel gets no extra seam.
+A patch pocket is stitched to one panel on three sides, inside or outside.

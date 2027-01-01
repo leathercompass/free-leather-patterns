@@ -1,7 +1,7 @@
 {
   "source": "https://www.leathercompass.com",
   "license": "CC-BY-4.0",
-  "updated": "2026-12-30",
+  "updated": "2027-01-01",
   "patterns": [
     {
       "id": "card-holder",
@@ -498,7 +498,7 @@
         "A4": "https://www.leathercompass.com/en/design/tote-bag-a4.pdf",
         "Letter": "https://www.leathercompass.com/en/design/tote-bag-letter.pdf"
       },
-      "default_result": "Finished tote, width × height × depth: 12 × 10 × 3 in; capacity 5.9 L. Pieces: 5, leather: 3.1 sq ft.",
+      "default_result": "Finished tote, width × height × depth: 12 × 10 × 3 in; capacity 5.9 L. Pieces: 5, leather: 2.88 sq ft.",
       "pieces": [
         {
           "Piece": "Bottom",
@@ -508,13 +508,13 @@
         },
         {
           "Piece": "Panel",
-          "Size, in": "15.5 × 8.97",
+          "Size, in": "15.5 × 8.09",
           "Leather thickness": "4.5 oz",
           "Cut": "2"
         },
         {
           "Piece": "Handle",
-          "Size, in": "0.8 × 27.3",
+          "Size, in": "0.75 × 26.68",
           "Leather thickness": "5 oz",
           "Cut": "2"
         }
@@ -537,8 +537,8 @@
         },
         {
           "Parameter": "Top hem",
-          "Range": "20–50 mm",
-          "Default": "31.75 mm"
+          "Range": "8–20 mm",
+          "Default": "9.53 mm"
         },
         {
           "Parameter": "Bottom height on the panels",
@@ -553,7 +553,7 @@
         {
           "Parameter": "Handle width",
           "Range": "12–50 mm",
-          "Default": "20.32 mm"
+          "Default": "19.05 mm"
         },
         {
           "Parameter": "Side to handle",
